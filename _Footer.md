@@ -1,1 +1,6 @@
-TP1 TP2 TP3 TP4 TP5 TP6
+[TP1](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1)
+[TP2](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2)
+[TP3](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3)
+[TP4](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP4)
+[TP5](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5)
+[TP6](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP6)
