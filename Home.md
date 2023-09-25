@@ -5,5 +5,5 @@ Nom Prénom|Pseudo GitHub|
 ----------|-------------|
 IV Anthony| Antho3004 |
 KALINOWSKA Arthur | a-kalin0 | 
-| |
+KINNEN Olivia | o-kinnen |
 SARAGOSSI Tatiana | tatianaephec |
