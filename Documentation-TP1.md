@@ -1,10 +1,25 @@
 # Contexte du TP1
 
-Date : 25 Septembre 2023.
-Vous trouverez le contenu du TP1 d'admin en cliquant sur ce [lien](https://moodle.ephec.be/course/view.php?id=15554).
+Date : 25 Septembre 2023.  
 
-# Documentation  
+Vous trouverez le contenu du TP1 d'admin en cliquant sur ce [lien](https://moodle.ephec.be/course/view.php?id=15554).  
 
-## Démarche à suivre 
+Dans ce premier TP, nous avons découvert l'hyperviseur ESXI et avons configuré une petite infrastructure réseau.
 
-## Sources
+# Documentation de l'infrastructure
+
+Si vous suivez les différentes étapes, vous devriez être capable de vous en sortir sans autre ressources que ce wiki. Bon amusement :) !
+
+## 1. Installation de l'hyperviseur VMWARE ESXI dans une VM en local
+
+## 2. Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs
+
+## 3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
+
+## 4. Création d'une 3e VM qui servira de routeur entre les 2 ports groups
+
+## 5. Déplacement du client dans un port group
+
+## 6. Déplacement du serveur web dans l'autre port group 
+
+## 7. Affichage de la page web du serveur depuis le client   
