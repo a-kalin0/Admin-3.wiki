@@ -89,7 +89,7 @@ Sélectionnez le disque que vous avez configuré précédemment et ensuite appuy
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5a1c5cb3-9d6a-4d68-a87a-7eea5788de3f)
 </details>
 
-1.10 **Choisissez un mot de passe pour le root**
+1.10 **Choisissez un mot de passe pour le root + Remarque**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
