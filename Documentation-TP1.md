@@ -96,6 +96,9 @@ Sélectionnez le disque que vous avez configuré précédemment et ensuite appuy
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7fa9b8f3-f37f-474f-a9cd-d881f3357c51)
 
+Attention, les paramètres du claviers peuvent être différents de ceux de l’OS hôte, ce qui veut dire que le mot de passe possédera peut-être d’autres caractères que ceux souhaités. 
+Pour éviter cela, ce qui vous bloquera pour les étapes suivantes, appuyez sur F12 et retapper bien le mot de mot de passe dans le champ “login Name” afin de vérifier que celui-ci est bien correct. Dans notre cas, le signe “@” avait été remplacé par un “_”...  
+
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/107287d0-6377-4133-8842-6f5be4c9f9d1)
 </details>
 
