@@ -12,6 +12,11 @@ Si vous suivez les différentes étapes, vous devriez être capable de vous en s
 
 ## 1. Installation de l'hyperviseur VMWARE ESXI dans une VM en local
 
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/736a3da9-5796-4ea3-b973-4bbe45ad9218)
+</details>
+
 ## 2. Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs
 
 ## 3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
