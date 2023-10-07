@@ -13,9 +13,16 @@ Si vous suivez les différentes étapes, vous devriez être capable de vous en s
 ## 1. Installation de l'hyperviseur VMWARE ESXI dans une VM en local
 
 <details>
+  <summary>Étape 1</summary> 
+
+test
+
+<details>
   <summary>Cliquez pour voir l'image</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/736a3da9-5796-4ea3-b973-4bbe45ad9218)
+
+</details>
 
 </details>
 
