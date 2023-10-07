@@ -10,20 +10,117 @@ Dans ce premier TP, nous avons découvert l'hyperviseur ESXI et avons configuré
 
 Si vous suivez les différentes étapes, vous devriez être capable de vous en sortir sans autre ressources que ce wiki. Bon amusement :) !
 
+
 ## 1. Installation de l'hyperviseur VMWARE ESXI dans une VM en local
 
+1.1 **Lancer VMWare et cliquer sur “create a new Virtual Machine”**
+  
 <details>
-  <summary>Étape 1</summary> 
+  <summary>Cliquez pour voir l'image</summary> 
 
-test
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/83686788-e8a0-4310-9a0f-0e46bc09f8bc)
+</details>
+
+1.2 **Sélectionner l’image “VMware-VMvisor-Installer-7.0U3n-21930508.x86_64.iso” après avoir cliquer sur “Browse”**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/736a3da9-5796-4ea3-b973-4bbe45ad9218)
-
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/866cde7e-36d0-448e-8815-daf4f68976d7)
 </details>
 
+1.3 **Renommer si vous le souhaitez votre machine virtuelle et choisissez la location de votre machine virtuelle. Puis cliquez sur “Next”**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/46d89646-5f97-487a-ac45-5453837f414d)
+</details>
+
+1.4 **spécifier la taille logique à donner au disque (142 Go)
+Remarque : choisissez bien la seconde option “Split virtual disk into multiples files”** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a5fbe961-bfd7-422d-a293-d2c5efe292b8)
+</details>
+
+1.5 **Une fois arrivé sur cette page, vous pouvez cliquez sur “Finish”**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/89ca65dd-821c-48d3-8f36-957cca5eb383)
+</details>
+
+1.6 **La machine virtuelle va se lancer et il chargera l'installation de ESXi**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d4595f44-28ed-43c7-9fa0-ee810462af2a)
+</details>
+
+1.7 **Une fois l’installation terminé, ESXi va démarrer ses services** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/dd27d944-889e-4b62-9c53-810d26c706ed)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/37853a64-3af2-49d5-b83b-219b65827b1a)
+</details>
+
+1.8 **Ensuite, il demandera de choisir un disque pour l’installation.
+Sélectionnez le disque que vous avez configuré précédemment et ensuite appuyez sur “Enter” pour continuer.**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/41a17d12-214e-4da8-8311-38b1aac17ddc)
+</details>
+
+1.9 **Sélectionnez le clavier approprié à votre PC**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5a1c5cb3-9d6a-4d68-a87a-7eea5788de3f)
+</details>
+
+1.10 **Choisissez un mot de passe pour le root**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7fa9b8f3-f37f-474f-a9cd-d881f3357c51)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/107287d0-6377-4133-8842-6f5be4c9f9d1)
+</details>
+
+1.11 **Confirmer l’installation en appuyant sur la touche F11**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/174c7e38-403e-4fb1-995a-f3a5d5150729)
+</details>
+
+1.12 **Redémarrer la VM en en choisissant l’option “Remove the installation media before rebooting” et appuyez sur enter.**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5d77098e-9dd1-4907-9326-f468bca56e84)
+</details>
+
+1.13 **Une fois la VM redémarrée , vous devrez arriver sur cette page et aller sur l’adresse IP qui est indiqué (pour notre cas sur “https://192.168.108.139/”) sur le navigateur de la machine hôte. (ne pas oublier le “/” à la fin, sinon le site est inaccessible).**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
 </details>
 
 ## 2. Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs
