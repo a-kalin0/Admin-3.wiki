@@ -204,8 +204,7 @@ Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correcte
 </details>
 
 2.10 **Si vous avez ce problème, vous devez aller dans les settings de votre machine virtuelle VMware Player pour ajouter un espace de stockage supplémentaire.
-allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings”
-**
+allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings”**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
@@ -252,13 +251,81 @@ allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
 </details>
 
-2.16 **Une fois cela fait, vous devez redémarrer votre VM pour activer  les modifications **
+2.16 **Une fois cela fait, vous devez redémarrer votre VM pour activer  les modifications**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
 </details>
+
+2.17 **Une fois la VM redémarrée, retournez sur le site pour augmenter la capacité**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+2.18 **Sélectionnez l’espace de stockage que vous avez créé précédemment et cliquez sur “suivant”**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+2.19 **Vous devrez plus d’avoir d’erreur en arrivant sur cette partie
+Cliquez dans l’onglet “Lecteur de CD/DVD 1” et choisissez le fichier iso qui s’affiche.**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+2.20 **Cliquez sur “Terminer” pour créer la machine virtuelle**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+### Installation de Centos7
+
+
+
+### Installation des packages
+
+**Pour le client : Passez en Super utilisateur en tapant dans l'invite de commande “su -” et entrez le mot de passe.**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+**Ensuite avant de continuer, vérifiez votre connectivité vers internet, sinon, vous serez bloqué par la suite.**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+**Tapez la commande “Yum install net-tools” afin d'installer les outils nécessaires pour la suite.**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+**Pour tester la connection avec le serveur, il faut installer un navigateur web pour ce faire taper cette commande “yum install lynx”
+
+Pour le serveur : Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”
+Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 
 ## 3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
