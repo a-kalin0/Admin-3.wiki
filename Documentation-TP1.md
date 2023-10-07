@@ -362,9 +362,7 @@ Activez bien “ethernet” pour le serveur et pour le routeur :**
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
 </details>
 
-**Pour tester la connection avec le serveur, il faut installer un navigateur web pour ce faire taper cette commande “yum install lynx”
-
-Pour le serveur : Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”
+**Pour tester la connection avec le serveur, il faut installer un navigateur web pour ce faire taper cette commande “yum install lynx” Pour le serveur : Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”
 Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 
