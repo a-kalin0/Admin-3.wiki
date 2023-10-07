@@ -26,7 +26,7 @@ Si vous suivez les différentes étapes, vous devriez être capable de vous en s
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/866cde7e-36d0-448e-8815-daf4f68976d7)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/46d89646-5f97-487a-ac45-5453837f414d)
 </details>
 
 1.3 **Renommer si vous le souhaitez votre machine virtuelle et choisissez la location de votre machine virtuelle. Puis cliquez sur “Next”**
@@ -34,7 +34,7 @@ Si vous suivez les différentes étapes, vous devriez être capable de vous en s
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/46d89646-5f97-487a-ac45-5453837f414d)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/866cde7e-36d0-448e-8815-daf4f68976d7)
 </details>
 
 1.4 **spécifier la taille logique à donner au disque (142 Go)
