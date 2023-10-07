@@ -294,7 +294,47 @@ Cliquez dans l’onglet “Lecteur de CD/DVD 1” et choisissez le fichier iso q
 
 ### Installation de Centos7
 
+**Choisissez une des machines virtuelles et procéder à l’installation.
+Important : Activez bien la connexion dans la partie “Réseau et nom d’hôte” car sinon, cela posera problème pour la suite**
 
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+**cliquez sur “Destination de l’installation” afin de choisir la VM de VMWare**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+**Choisissez un nom d’utilisateur et un mot de passe**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+**Une fois fait, vous pouvez refaire les mêmes étapes pour votre seconde machine virtuelle qui sera le serveur et votre troisième, le routeur.
+Activez bien “ethernet” pour le serveur et pour le routeur :** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
+
+**Ensuite redémarrer la VM:** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+</details>
 
 ### Installation des packages
 
