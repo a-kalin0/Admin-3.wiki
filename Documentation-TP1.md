@@ -419,10 +419,7 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </summary>
 
-## Déplacement du client dans un port group
-
 </details>
-
 
 
 ## 6. Déplacement du serveur web dans l'autre port group
@@ -433,9 +430,10 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 #### Voir les étapes
 
-</summary> 
+</summary>
 
 </details>
+
 
 
 ## 7. Affichage de la page web du serveur depuis le client
