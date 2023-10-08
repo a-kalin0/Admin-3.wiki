@@ -138,166 +138,180 @@ Pour éviter cela, ce qui vous bloquera pour les étapes suivantes, appuyez sur 
 
 
 
-
 ## 2. Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs
 
-<details>
-<summary>
 
-#### Cliquez sur le triangle blanc pour voir les étapes
 
-</summary>
-
-2.1 **Une fois l’adresse IP entrée dans votre navigateur, vous devez arriver sur cette page et vous connecter avec les mêmes identifiants que ceux créés à l’étape précédente.
-Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correctement tapé le bon mot de passe. Si la connexion ne fonctionne toujours pas, il est probable que vous ayez tapé un mot de passe différent de celui souhaité. Dans ce cas-là, recommencer l’étape précédente de création de mot de passe.**
   
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.1 Une fois l’adresse IP entrée dans votre navigateur, vous devez arriver sur cette page et vous connecter avec les mêmes identifiants que ceux créés à l’étape précédente.
+Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correctement tapé le bon mot de passe. Si la connexion ne fonctionne toujours pas, il est probable que vous ayez tapé un mot de passe différent de celui souhaité. Dans ce cas-là, recommencer l’étape précédente de création de mot de passe.
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/59c514e3-b7bc-4111-b94e-f97ceb0af2a5)
 </details>
 
-2.2 **Comme le site de connexion à ESXi n’est pas sécurisé par le protocole HTTPS, cet avertissement apparaîtra lors de la connexion. N’en tenez pas compte et continuez la procédure.**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.2 Comme le site de connexion à ESXi n’est pas sécurisé par le protocole HTTPS, cet avertissement apparaîtra lors de la connexion. N’en tenez pas compte et continuez la procédure.
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/8b13dba5-9e79-49c9-a143-b2b3ba05ee21)
 </details>
 
-2.3 **Quand vous êtes connecté, vous arriverez sur cette page**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.3 Quand vous êtes connecté, vous arriverez sur cette page
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a5231ca5-4f95-43ef-875b-d5770bcf93d2)
 </details>
 
-2.4 **Cherchez sur la barre de recherche datastore 1. Une fois ici, cliquez sur “Explorateur de banque de données”** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.4 Cherchez sur la barre de recherche datastore 1. Une fois ici, cliquez sur “Explorateur de banque de données” 
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d5bef83d-cfa5-4076-93c6-209cc093929f)
 </details>
 
-2.5 **Une fois ici, cliquez sur “Explorateur de banque de données”**
+
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.5 Une fois ici, cliquez sur “Explorateur de banque de données”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/89ca65dd-821c-48d3-8f36-957cca5eb383)
 </details>
 
-2.6 **Cliquez sur "Créer un répertoire"**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.6 Cliquez sur "Créer un répertoire"
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5fe50e76-d9b7-4ce0-ac83-7ed8d75ee00f)
 </details>
 
-2.7 **Sélectionnez le répertoire que vous avez créé précédemment**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.7 Sélectionnez le répertoire que vous avez créé précédemment
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/b2ca3339-7a6d-4429-b4fd-abaf831ad5ae)
 </details>
 
-2.8 **Cliquez sur Télécharger et sélectionnez l’image Centos7 téléchargée sur votre ordinateur. Cliquez sur Fermer. Allez maintenant dans Machine virtuelle. On peut maintenant créer une machine virtuelle, cliquez sur “Créer/Enregistrer une machine virtuelle”** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.8 Cliquez sur Télécharger et sélectionnez l’image Centos7 téléchargée sur votre ordinateur. Cliquez sur Fermer. Allez maintenant dans Machine virtuelle. On peut maintenant créer une machine virtuelle, cliquez sur “Créer/Enregistrer une machine virtuelle”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c539d747-d3f5-41b3-88a1-4326941f4fb2)
 </details>
 
-2.9 **Donnez lui un nom, l’OS “Centos 7” et un disque de stockage**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.9 Donnez lui un nom, l’OS “Centos 7” et un disque de stockage
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7d855385-a58b-4a46-a908-c024cf6318b3)
 </details>
 
-2.10 **Une fois la configuration terminé, Il est possible que vous avez ce message d’erreur**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.10 Une fois la configuration terminé, Il est possible que vous avez ce message d’erreur
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/8be7bd8c-d98c-413e-8aed-a917e27d47c5)
 </details>
 
-2.11 **Si vous avez ce problème, vous devez aller dans les settings de votre machine virtuelle VMware Player pour ajouter un espace de stockage supplémentaire.
-allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings”**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.11 Si vous avez ce problème, vous devez aller dans les settings de votre machine virtuelle VMware Player pour ajouter un espace de stockage supplémentaire.
+allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/119f872a-6c7e-4f0a-b95b-f7876627351d)
 </details>
 
-2.12 **Ensuite cliquer sur “Hardware” et puis allez cliquer en bas sur “add” → “Hard Disk” → “next”**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.12 Ensuite cliquer sur “Hardware” et puis allez cliquer en bas sur “add” → “Hard Disk” → “next”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2ec8920b-a851-4847-81ba-883728198fb2)
 </details>
 
-2.13 **Dans la fenêtre qui s’affiche, sélectionnez SCSI qui est l’option recommandée puis “next”**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.13 Dans la fenêtre qui s’affiche, sélectionnez SCSI qui est l’option recommandée puis “next”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/037210b4-5a63-49c0-b6a0-1542d386aded)
 </details>
 
-2.14 **Selectionnez “Create a new virtual disk”**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.14 Selectionnez “Create a new virtual disk”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ac99cb64-883a-4434-a0cf-e0cf4bf93385)
 </details>
 
-2.15 **Choisissez une taille de stockage suffisant (par exemple 48 GB)**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.15 Choisissez une taille de stockage suffisant (par exemple 48 GB)
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f78912db-4b53-46d1-a3a8-d885e4c37807)
 </details>
 
-2.16 **Et cliquez sur “Finish”**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.16 Et cliquez sur “Finish”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/8ed6863f-59c8-4adb-b482-87f75dcf2c7a)
 </details>
 
-2.17 **Une fois cela fait, vous devez redémarrer votre VM pour activer  les modifications**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.17 Une fois cela fait, vous devez redémarrer votre VM pour activer les modifications
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
 </details>
 
-2.18 **Une fois la VM redémarrée, retournez sur le site pour augmenter la capacité**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.18 Une fois la VM redémarrée, retournez sur le site pour augmenter la capacité
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ee94ffe1-9fd0-4723-9768-82706239940c)
 </details>
 
-2.19 **Sélectionnez l’espace de stockage que vous avez créé précédemment et cliquez sur “suivant”**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.19 Sélectionnez l’espace de stockage que vous avez créé précédemment et cliquez sur “suivant”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2cfb98b8-6f7e-4c4d-ab48-4466ea2ffae2)
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/197967a6-dbda-4ad8-bdd6-c3e83c31bdb2)
@@ -305,99 +319,113 @@ allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings
 
 </details>
 
-2.20 **Vous devrez plus d’avoir d’erreur en arrivant sur cette partie
-Cliquez dans l’onglet “Lecteur de CD/DVD 1” et choisissez le fichier iso qui s’affiche.**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.20 Vous devrez plus d’avoir d’erreur en arrivant sur cette partie
+Cliquez dans l’onglet “Lecteur de CD/DVD 1” et choisissez le fichier iso qui s’affiche.
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e8cd24aa-fc29-4eeb-ba62-ef7b0a33ec39)
 </details>
 
-2.21 **Cliquez sur “Terminer” pour créer la machine virtuelle**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.21 Cliquez sur “Terminer” pour créer la machine virtuelle
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a6993322-71cd-4b57-8023-6e41ba90c382)
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/813fa750-3d10-41b9-9fa0-59afdac33ff3)
 </details>
 
+
 ### Installation de Centos7
 
-**Choisissez une des machines virtuelles et procéder à l’installation.
-Important : Activez bien la connexion dans la partie “Réseau et nom d’hôte” car sinon, cela posera problème pour la suite**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.22 Choisissez une des machines virtuelles et procéder à l’installation.
+Important : Activez bien la connexion dans la partie “Réseau et nom d’hôte” car sinon, cela posera problème pour la suite
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/94c2a90e-1872-494d-9c5a-5e9b9491f398)
 </details>
 
-**cliquez sur “Destination de l’installation” afin de choisir la VM de VMWare**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.23 cliquez sur “Destination de l’installation” afin de choisir la VM de VMWare
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/af099fd2-f38f-499f-88ed-e81dff6a916f)
 </details>
 
-**Choisissez un nom d’utilisateur et un mot de passe**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.24 Choisissez un nom d’utilisateur et un mot de passe
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/78bb63b9-e39d-4ddf-b16d-5682f875a5ac)
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/865cd984-acc7-4458-95d9-a76481be9af9)
 </details>
 
-**Une fois fait, vous pouvez refaire les mêmes étapes pour votre seconde machine virtuelle qui sera le serveur et votre troisième, le routeur.
-Activez bien “ethernet” pour le serveur et pour le routeur :** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.25 Une fois fait, vous pouvez refaire les mêmes étapes pour votre seconde machine virtuelle qui sera le serveur et votre troisième, le routeur.
+Activez bien “ethernet” pour le serveur et pour le routeur
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6e8fb23b-c4c6-4387-a8e4-5cff0a428ae2)
 </details>
 
-**Ensuite redémarrer la VM:** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.26 Ensuite redémarrer la VM
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7a7f9419-b2e6-4cb4-81ba-d1717348e1f3)
 </details>
 
+
 ### Installation des packages
 
-**Pour le client :  
-Passez en Super utilisateur en tapant dans l'invite de commande “su -” et entrez le mot de passe.  
-Puis installer les différents outils qui seront nécessaires en ligne de commande :**
-  
-- **yum update**  
-- **yum install net-tools**  
-- **yum install bind-utils**  
-- **yum install traceroute**  
-- **yum install nano**  
-
-**Il faudra tester la connectivité vers internet au préalable sinon, vous serez bloqué par la suite**
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+2.27 Pour le client :  
+Passez en Super utilisateur en tapant dans l'invite de commande “su -” et entrez le mot de passe.  
+Puis installer les différents outils qui seront nécessaires en ligne de commande :
+  
+- yum update  
+- yum install net-tools
+- yum install bind-utils 
+- yum install traceroute 
+- yum install nano
+
+Il faudra tester la connectivité vers internet au préalable sinon, vous serez bloqué par la suite.
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e7a522c7-1dd1-4192-be1f-c3c29e89261a)
 </details>
 
-**Pour le serveur :  
-Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”.  
-Pour démarrer le service taper cette commande “systemctl start httpd”**
 
+<details>
+<summary>
+2.28 Pour le serveur :  
+Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”.  
+Pour démarrer le service taper cette commande “systemctl start httpd”
+</summary> 
 </details>
 
 
 
 ## 3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
  
+
 
 <details>
 <summary>
