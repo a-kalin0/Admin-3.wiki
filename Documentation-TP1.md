@@ -373,12 +373,42 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </details>
 
-## 3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
+<details>
 
-## 4. Création d'une 3e VM qui servira de routeur entre les 2 ports groups
+<summary>3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)</summary>
 
-## 5. Déplacement du client dans un port group
+## Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
 
-## 6. Déplacement du serveur web dans l'autre port group 
+</details>
 
-## 7. Affichage de la page web du serveur depuis le client   
+<details>
+
+<summary>4. Création d'une 3e VM qui servira de routeur entre les 2 ports groups</summary>
+
+## Création d'une 3e VM qui servira de routeur entre les 2 ports groups
+
+</details>
+
+<details>
+
+<summary>5. Déplacement du client dans un port group</summary>
+
+## Déplacement du client dans un port group
+
+</details>
+
+<details>
+
+<summary>6. Déplacement du serveur web dans l'autre port group</summary> 
+
+## Déplacement du serveur web dans l'autre port group
+
+</details>
+
+<details>
+
+<summary>7. Affichage de la page web du serveur depuis le client </summary>  
+
+## Affichage de la page web du serveur depuis le client
+
+</details>
