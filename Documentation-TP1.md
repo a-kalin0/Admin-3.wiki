@@ -193,89 +193,88 @@ Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correcte
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5fe50e76-d9b7-4ce0-ac83-7ed8d75ee00f)
 </details>
 
-2.7 **On peut maintenant créer une machine virtuelle, cliquez sur “Créer/Enregistrer une machine virtuelle”** 
+2.7 **Sélectionnez le répertoire que vous avez créé précédemment**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/dd27d944-889e-4b62-9c53-810d26c706ed)
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/37853a64-3af2-49d5-b83b-219b65827b1a)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/b2ca3339-7a6d-4429-b4fd-abaf831ad5ae)
 </details>
 
-2.8 **Donnez lui un nom, l’OS “Centos 7” et un disque de stockage**
+2.8 **Cliquez sur Télécharger et sélectionnez l’image Centos7 téléchargée sur votre ordinateur. Cliquez sur Fermer. Allez maintenant dans Machine virtuelle. On peut maintenant créer une machine virtuelle, cliquez sur “Créer/Enregistrer une machine virtuelle”** 
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/41a17d12-214e-4da8-8311-38b1aac17ddc)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c539d747-d3f5-41b3-88a1-4326941f4fb2)
 </details>
 
-2.9 **Une fois la configuration terminé, Il est possible que vous avez ce message d’erreur**
+2.9 **Donnez lui un nom, l’OS “Centos 7” et un disque de stockage**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5a1c5cb3-9d6a-4d68-a87a-7eea5788de3f)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7d855385-a58b-4a46-a908-c024cf6318b3)
 </details>
 
-2.10 **Si vous avez ce problème, vous devez aller dans les settings de votre machine virtuelle VMware Player pour ajouter un espace de stockage supplémentaire.
+2.10 **Une fois la configuration terminé, Il est possible que vous avez ce message d’erreur**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/8be7bd8c-d98c-413e-8aed-a917e27d47c5)
+</details>
+
+2.11 **Si vous avez ce problème, vous devez aller dans les settings de votre machine virtuelle VMware Player pour ajouter un espace de stockage supplémentaire.
 allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings”**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/119f872a-6c7e-4f0a-b95b-f7876627351d)
 </details>
 
-2.11 **Ensuite cliquer sur “Hardware” et puis allez cliquer en bas sur “add” → “Hard Disk” → “next”**
+2.12 **Ensuite cliquer sur “Hardware” et puis allez cliquer en bas sur “add” → “Hard Disk” → “next”**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/174c7e38-403e-4fb1-995a-f3a5d5150729)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2ec8920b-a851-4847-81ba-883728198fb2)
 </details>
 
-2.12 **Dans la fenêtre qui s’affiche, sélectionnez SCSI qui est l’option recommandée puis “next”**
+2.13 **Dans la fenêtre qui s’affiche, sélectionnez SCSI qui est l’option recommandée puis “next”**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5d77098e-9dd1-4907-9326-f468bca56e84)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/037210b4-5a63-49c0-b6a0-1542d386aded)
 </details>
 
-2.13 **Selectionnez “Create a new virtual disk”**
+2.14 **Selectionnez “Create a new virtual disk”**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ac99cb64-883a-4434-a0cf-e0cf4bf93385)
 </details>
 
-2.14 **Choisissez une taille de stockage suffisant (par exemple 48 GB)**
+2.15 **Choisissez une taille de stockage suffisant (par exemple 48 GB)**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f78912db-4b53-46d1-a3a8-d885e4c37807)
 </details>
 
-2.15 **Et cliquez sur “Finish”**
+2.16 **Et cliquez sur “Finish”**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/8ed6863f-59c8-4adb-b482-87f75dcf2c7a)
 </details>
 
-2.16 **Une fois cela fait, vous devez redémarrer votre VM pour activer  les modifications**
-
-<details>
-  <summary>Cliquez pour voir l'image</summary> 
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
-</details>
-
-2.17 **Une fois la VM redémarrée, retournez sur le site pour augmenter la capacité**
+2.17 **Une fois cela fait, vous devez redémarrer votre VM pour activer  les modifications**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
@@ -283,29 +282,41 @@ allez sur l’onglet “player” → “Manage“-->”Virtual Machine Settings
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
 </details>
 
-2.18 **Sélectionnez l’espace de stockage que vous avez créé précédemment et cliquez sur “suivant”**
+2.18 **Une fois la VM redémarrée, retournez sur le site pour augmenter la capacité**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ee94ffe1-9fd0-4723-9768-82706239940c)
 </details>
 
-2.19 **Vous devrez plus d’avoir d’erreur en arrivant sur cette partie
+2.19 **Sélectionnez l’espace de stockage que vous avez créé précédemment et cliquez sur “suivant”**
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2cfb98b8-6f7e-4c4d-ab48-4466ea2ffae2)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/197967a6-dbda-4ad8-bdd6-c3e83c31bdb2)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/15842a6e-2ea1-43d3-8ccc-242a26900137)
+
+</details>
+
+2.20 **Vous devrez plus d’avoir d’erreur en arrivant sur cette partie
 Cliquez dans l’onglet “Lecteur de CD/DVD 1” et choisissez le fichier iso qui s’affiche.**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e8cd24aa-fc29-4eeb-ba62-ef7b0a33ec39)
 </details>
 
-2.20 **Cliquez sur “Terminer” pour créer la machine virtuelle**
+2.21 **Cliquez sur “Terminer” pour créer la machine virtuelle**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a6993322-71cd-4b57-8023-6e41ba90c382)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/813fa750-3d10-41b9-9fa0-59afdac33ff3)
 </details>
 
 ### Installation de Centos7
@@ -316,7 +327,7 @@ Important : Activez bien la connexion dans la partie “Réseau et nom d’hôte
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/94c2a90e-1872-494d-9c5a-5e9b9491f398)
 </details>
 
 **cliquez sur “Destination de l’installation” afin de choisir la VM de VMWare**
@@ -324,7 +335,7 @@ Important : Activez bien la connexion dans la partie “Réseau et nom d’hôte
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/af099fd2-f38f-499f-88ed-e81dff6a916f)
 </details>
 
 **Choisissez un nom d’utilisateur et un mot de passe**
@@ -332,7 +343,8 @@ Important : Activez bien la connexion dans la partie “Réseau et nom d’hôte
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/78bb63b9-e39d-4ddf-b16d-5682f875a5ac)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/865cd984-acc7-4458-95d9-a76481be9af9)
 </details>
 
 **Une fois fait, vous pouvez refaire les mêmes étapes pour votre seconde machine virtuelle qui sera le serveur et votre troisième, le routeur.
@@ -341,7 +353,7 @@ Activez bien “ethernet” pour le serveur et pour le routeur :**
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6e8fb23b-c4c6-4387-a8e4-5cff0a428ae2)
 </details>
 
 **Ensuite redémarrer la VM:** 
@@ -349,37 +361,32 @@ Activez bien “ethernet” pour le serveur et pour le routeur :**
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7a7f9419-b2e6-4cb4-81ba-d1717348e1f3)
 </details>
 
 ### Installation des packages
 
-**Pour le client : Passez en Super utilisateur en tapant dans l'invite de commande “su -” et entrez le mot de passe.**
+**Pour le client :  
+Passez en Super utilisateur en tapant dans l'invite de commande “su -” et entrez le mot de passe.  
+Puis installer les différents outils qui seront nécessaires en ligne de commande :**
+  
+- **yum update**  
+- **yum install net-tools**  
+- **yum install bind-utils**  
+- **yum install traceroute**  
+- **yum install nano**  
+
+**Il faudra tester la connectivité vers internet au préalable sinon, vous serez bloqué par la suite**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e7a522c7-1dd1-4192-be1f-c3c29e89261a)
 </details>
 
-**Ensuite avant de continuer, vérifiez votre connectivité vers internet, sinon, vous serez bloqué par la suite.**
-
-<details>
-  <summary>Cliquez pour voir l'image</summary> 
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
-</details>
-
-**Tapez la commande “Yum install net-tools” afin d'installer les outils nécessaires pour la suite.**
-
-<details>
-  <summary>Cliquez pour voir l'image</summary> 
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
-</details>
-
-**Pour tester la connection avec le serveur, il faut installer un navigateur web pour ce faire taper cette commande “yum install lynx” Pour le serveur : Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”
-Pour le démarrer le service taper cette commande “systemctl start httpd”**
+**Pour le serveur :  
+Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”.  
+Pour démarrer le service taper cette commande “systemctl start httpd”**
 
 </details>
 
@@ -392,6 +399,24 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 #### Voir les étapes
 
 </summary>
+
+**Retourner sur le site ESXi et aller dans l’onglet “Mise en réseaux des machines virtuelles” et cliquer sur “Ajouter un groupe de ports”** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/dd05ada9-a594-43b0-ac8e-d7ca7f5aef21)
+</details>
+
+**Donnez lui un Nom et un ID** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/bbeafa71-f632-420c-a112-26db352c07e2)
+</details>
+
+**Créer 2 ports group, Vlan10 et Vlan20 dans notre cas**
 
 </details>
 
@@ -406,6 +431,41 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </summary>
 
+**Créer une troisième machine virtuelle comme pour les 2 autres mais qui fera office de routeur cette fois-ci.** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3d193bd6-27bf-4c03-be1c-1ddc3099cd90)
+</details>
+
+**On ajoute 2 adaptateurs réseau qui permettra de communiquer entre les Vlans** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/b6f61835-88be-41bf-9477-d604ab22e219)
+</details>
+
+**Pour activer le routage IP sur centos vous pouvez ajouter la ligne “net.ipv4.ip_forward = 1” dans le fichier /etc/sysctl.conf.  
+Si cette ligne existe déjà avec la valeur mise a ‘0’, changez la valeur.  Enregistrez vos modifications et fermer le fichier.** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/60a7ad46-9835-470a-a462-f2d29ce41db9)
+</details>
+
+**Lancez la commande sysctl -p /etc/sysctl.conf** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c46684c2-02aa-43d4-8151-7d557b6f16b4)
+</details>
+
+**Redémarrez le service network service network restart** 
+
 </details>
 
 
@@ -419,6 +479,39 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </summary>
 
+**Aller dans les paramètres de la machines virtuelle “Client” et sélectionner “Vlan10” dans “Adaptateur réseau 1”** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6c8e1fd2-44da-449c-abb2-66a13b0bc4e2)
+</details>
+
+
+**Ensuite entrer dans la machine virtuelle et taper la commande “mntui”** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/60e3b757-13c4-4ba7-8765-21991554f9a2)
+</details>
+
+**Sélectionner “modifier la connection” => “ens192” => “modifier”** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/63f39173-8fb8-43da-b054-8ed377703a07)
+</details>
+
+**On va mettre l’adresse 192.168.10.1/24 dans ipv4 et mettre 192.168.10.254 pour la passerelle** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/1b588665-edac-4356-a1ba-c3f160118be2)
+</details>
+
 </details>
 
 
@@ -431,6 +524,14 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 #### Voir les étapes
 
 </summary>
+
+**Répétez la même opération que le point 5 sur le serveur en choisissant le Vlan20 et en mettant l’adresse 192.168.20.1/24 dans ipv4 et 192.168.20.254 pour la passerelle** 
+
+<details>
+  <summary>Cliquez pour voir l'image</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f19bf926-92f7-49f2-a042-284d41fd298c)
+</details>
 
 </details>
 
