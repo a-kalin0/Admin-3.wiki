@@ -395,150 +395,127 @@ Pour démarrer le service taper cette commande “systemctl start httpd”**
 </details>
 
 
+
 ## 3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
+ 
 
 <details>
 <summary>
-
-#### Voir les étapes
-
-</summary>
-
-**Retourner sur le site ESXi et aller dans l’onglet “Mise en réseaux des machines virtuelles” et cliquer sur “Ajouter un groupe de ports”** 
-
-<details>
-  <summary>Cliquez pour voir l'image</summary> 
+3.1 Retourner sur le site ESXi et aller dans l’onglet “Mise en réseaux des machines virtuelles” et cliquer sur “Ajouter un groupe de ports”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/dd05ada9-a594-43b0-ac8e-d7ca7f5aef21)
 </details>
 
-**Donnez lui un Nom et un ID** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+3.2 Donnez lui un Nom et un ID
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/bbeafa71-f632-420c-a112-26db352c07e2)
+
+Créer 2 ports group, Vlan10 et Vlan20 dans notre cas
 </details>
 
-**Créer 2 ports group, Vlan10 et Vlan20 dans notre cas**
-
-</details>
 
 
 ## 4. Création d'une 3e VM qui servira de routeur entre les 2 ports groups
 
-<details>
 
+<details>
 <summary>
-
-#### Cliquez sur le triangle blanc pour voir les étapes
-
-</summary>
-
-**Créer une troisième machine virtuelle comme pour les 2 autres mais qui fera office de routeur cette fois-ci.** 
-
-<details>
-  <summary>Cliquez pour voir l'image</summary> 
+4.1 Créer une troisième machine virtuelle comme pour les 2 autres mais qui fera office de routeur cette fois-ci.
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3d193bd6-27bf-4c03-be1c-1ddc3099cd90)
 </details>
 
-**On ajoute 2 adaptateurs réseau qui permettra de communiquer entre les Vlans** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+4.2 On ajoute 2 adaptateurs réseau qui permettra de communiquer entre les Vlans
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/b6f61835-88be-41bf-9477-d604ab22e219)
 </details>
 
-**Pour activer le routage IP sur centos vous pouvez ajouter la ligne “net.ipv4.ip_forward = 1” dans le fichier /etc/sysctl.conf.  
-Si cette ligne existe déjà avec la valeur mise a ‘0’, changez la valeur.  Enregistrez vos modifications et fermer le fichier.** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+4.3 Pour activer le routage IP sur centos vous pouvez ajouter la ligne “net.ipv4.ip_forward = 1” dans le fichier /etc/sysctl.conf.  
+Si cette ligne existe déjà avec la valeur mise a ‘0’, changez la valeur.  Enregistrez vos modifications et fermer le fichier.
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/60a7ad46-9835-470a-a462-f2d29ce41db9)
 </details>
-
-**Lancez la commande sysctl -p /etc/sysctl.conf** 
+ 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+4.4 Lancez la commande sysctl -p /etc/sysctl.conf
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c46684c2-02aa-43d4-8151-7d557b6f16b4)
 </details>
 
-**Redémarrez le service network service network restart** 
-
+ 
+<details>
+<summary>
+4.5 Redémarrez le service network service network restart
+</summary>
 </details>
 
 
 ## 5. Déplacement du client dans un port group
+ 
 
 <details>
-
 <summary>
-
-#### Cliquez sur le triangle blanc pour voir les étapes
-
-</summary>
-
-**Aller dans les paramètres de la machines virtuelle “Client” et sélectionner “Vlan10” dans “Adaptateur réseau 1”** 
-
-<details>
-  <summary>Cliquez pour voir l'image</summary> 
+5.1 Aller dans les paramètres de la machines virtuelle “Client” et sélectionner “Vlan10” dans “Adaptateur réseau 1”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6c8e1fd2-44da-449c-abb2-66a13b0bc4e2)
 </details>
 
 
-**Ensuite entrer dans la machine virtuelle et taper la commande “mntui”** 
-
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+5.2 Ensuite entrer dans la machine virtuelle et taper la commande “mntui”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/60e3b757-13c4-4ba7-8765-21991554f9a2)
 </details>
 
-**Sélectionner “modifier la connection” => “ens192” => “modifier”** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+5.3 Sélectionner “modifier la connection” => “ens192” => “modifier”
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/63f39173-8fb8-43da-b054-8ed377703a07)
 </details>
 
-**On va mettre l’adresse 192.168.10.1/24 dans ipv4 et mettre 192.168.10.254 pour la passerelle** 
 
 <details>
-  <summary>Cliquez pour voir l'image</summary> 
+<summary>
+5.4 On va mettre l’adresse 192.168.10.1/24 dans ipv4 et mettre 192.168.10.254 pour la passerelle
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/1b588665-edac-4356-a1ba-c3f160118be2)
-</details>
-
 </details>
 
 
 ## 6. Déplacement du serveur web dans l'autre port group
 
-<details>
 
+<details>
 <summary>
-
-#### Voir les étapes
-
-</summary>
-
-**Répétez la même opération que le point 5 sur le serveur en choisissant le Vlan20 et en mettant l’adresse 192.168.20.1/24 dans ipv4 et 192.168.20.254 pour la passerelle** 
-
-<details>
-  <summary>Cliquez pour voir l'image</summary> 
+6.1 Répétez la même opération que le point 5 sur le serveur en choisissant le Vlan20 et en mettant l’adresse 192.168.20.1/24 dans ipv4 et 192.168.20.254 pour la passerelle
+</summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f19bf926-92f7-49f2-a042-284d41fd298c)
 </details>
-
-</details>
-
 
 
 ## 7. Affichage de la page web du serveur depuis le client
