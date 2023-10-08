@@ -129,6 +129,8 @@ Pour éviter cela, ce qui vous bloquera pour les étapes suivantes, appuyez sur 
 </details>
 </details>
 
+***
+
 <details>
 <summary>2. Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs</summary>
 
@@ -373,6 +375,8 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </details>
 
+***
+
 <details>
 
 <summary>3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)</summary>
@@ -380,6 +384,8 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 ## Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
 
 </details>
+
+***
 
 <details>
 
@@ -389,6 +395,8 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </details>
 
+***
+
 <details>
 
 <summary>5. Déplacement du client dans un port group</summary>
@@ -397,6 +405,8 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </details>
 
+***
+
 <details>
 
 <summary>6. Déplacement du serveur web dans l'autre port group</summary> 
@@ -404,6 +414,8 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 ## Déplacement du serveur web dans l'autre port group
 
 </details>
+
+***
 
 <details>
 
