@@ -10,10 +10,13 @@ Dans ce premier TP, nous avons découvert l'hyperviseur ESXI et avons configuré
 
 Si vous suivez les différentes étapes, vous devriez être capable de vous en sortir sans autre ressources que ce wiki. Bon amusement :) !
 
-<details>
-<summary>1. Installation de l'hyperviseur VMWARE ESXI dans une VM en local</summary>  
+## 1. Installation de l'hyperviseur VMWARE ESXI dans une VM en local
 
-## Installation de l'hyperviseur VMWARE ESXI dans une VM en local
+<details>
+<summary>
+
+#### Voir les étapes
+</summary>
 
 1.1 **Lancer VMWare et cliquer sur “create a new Virtual Machine”**
   
@@ -127,14 +130,19 @@ Pour éviter cela, ce qui vous bloquera pour les étapes suivantes, appuyez sur 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/72a84f99-b567-447b-906f-eb2be266e327)
 </details>
+
 </details>
 
-***
+
+
+## 2. Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs
 
 <details>
-<summary>2. Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs</summary>
+<summary>
 
-## Installation de 2 VMs centos 7 ainsi que les packages appropriés pour leur rôle respectifs
+#### Voir les étapes
+
+</summary>
 
 2.1 **Une fois l’adresse IP entrée dans votre navigateur, vous devez arriver sur cette page et vous connecter avec les mêmes identifiants que ceux créés à l’étape précédente.
 Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correctement tapé le bon mot de passe. Si la connexion ne fonctionne toujours pas, il est probable que vous ayez tapé un mot de passe différent de celui souhaité. Dans ce cas-là, recommencer l’étape précédente de création de mot de passe.**
@@ -375,52 +383,70 @@ Pour le démarrer le service taper cette commande “systemctl start httpd”**
 
 </details>
 
-***
+
+## 3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
 
 <details>
+<summary>
 
-<summary>3. Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)</summary>
+#### Voir les étapes
+
+</summary>
 
 ## Configuration du vswitch de l'hyperviseur afin d'avoir 2 ports groups (VLANs)
 
 </details>
 
-***
+
 
 <details>
 
-<summary>4. Création d'une 3e VM qui servira de routeur entre les 2 ports groups</summary>
+## 4. Création d'une 3e VM qui servira de routeur entre les 2 ports groups
 
-## Création d'une 3e VM qui servira de routeur entre les 2 ports groups
+<summary>
+
+#### Voir les étapes
+
+</summary>
+
+
 
 </details>
 
-***
+
+## 5. Déplacement du client dans un port group
 
 <details>
 
-<summary>5. Déplacement du client dans un port group</summary>
+<summary></summary>
 
 ## Déplacement du client dans un port group
 
 </details>
 
-***
+
+
+## 6. Déplacement du serveur web dans l'autre port group
 
 <details>
 
-<summary>6. Déplacement du serveur web dans l'autre port group</summary> 
+<summary>
 
-## Déplacement du serveur web dans l'autre port group
+#### Voir les étapes
+
+</summary> 
 
 </details>
 
-***
+
+## 7. Affichage de la page web du serveur depuis le client
 
 <details>
 
-<summary>7. Affichage de la page web du serveur depuis le client </summary>  
+<summary>
 
-## Affichage de la page web du serveur depuis le client
+#### Voir les étapes
+
+</summary>  
 
 </details>
