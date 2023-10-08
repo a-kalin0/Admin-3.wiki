@@ -549,11 +549,23 @@ Si cette ligne existe déjà avec la valeur mise a ‘0’, changez la valeur.
 ## 7. Affichage de la page web du serveur depuis le client
 
 <details>
-
 <summary>
-
-#### Voir les étapes
-
+7.1 On va tout d’abord aller sur le routeur et configurer les adresses ips sur les interfaces avec la commande “nmtui”.  
+Il ne faudra pas modifier l’interface ens192 afin qu’elle garde la connectivité vers internet mais nous modifierons que les interfaces des vlans (ens224 et ens256)
 </summary>  
 
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/95287256-2075-4099-926f-7122324c7048)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/4cb4c321-d5a1-441c-87ab-a3c77a96b3c2)
 </details>
+
+
+<details>
+<summary>
+7.2 Une fois fait nous pouvons relancer le redémarrez le service avec la commande network service network restart
+Nous pouvons maintenant tester la connectivité entre le client et le serveur en faisant un ping.
+</summary>  
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
+</details>
+
+A COMPLETER
