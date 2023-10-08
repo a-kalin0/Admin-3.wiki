@@ -150,7 +150,7 @@ Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correcte
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/83686788-e8a0-4310-9a0f-0e46bc09f8bc)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/59c514e3-b7bc-4111-b94e-f97ceb0af2a5)
 </details>
 
 2.2 **Comme le site de connexion à ESXi n’est pas sécurisé par le protocole HTTPS, cet avertissement apparaîtra lors de la connexion. N’en tenez pas compte et continuez la procédure.**
@@ -158,7 +158,7 @@ Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correcte
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/46d89646-5f97-487a-ac45-5453837f414d)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/8b13dba5-9e79-49c9-a143-b2b3ba05ee21)
 </details>
 
 2.3 **Quand vous êtes connecté, vous arriverez sur cette page**
@@ -166,15 +166,15 @@ Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correcte
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/866cde7e-36d0-448e-8815-daf4f68976d7)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a5231ca5-4f95-43ef-875b-d5770bcf93d2)
 </details>
 
-2.4 **Cliquez ensuite sur Enregistrer une VM** 
+2.4 **Cherchez sur la barre de recherche datastore 1. Une fois ici, cliquez sur “Explorateur de banque de données”** 
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a5fbe961-bfd7-422d-a293-d2c5efe292b8)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d5bef83d-cfa5-4076-93c6-209cc093929f)
 </details>
 
 2.5 **Une fois ici, cliquez sur “Explorateur de banque de données”**
@@ -185,12 +185,12 @@ Si vous n’arrivez pas à vous connecter, vérifiez bien que vous avez correcte
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/89ca65dd-821c-48d3-8f36-957cca5eb383)
 </details>
 
-2.6 **Sélectionnez le répertoire que vous avez créé précédemment **
+2.6 **Cliquez sur "Créer un répertoire"**
 
 <details>
   <summary>Cliquez pour voir l'image</summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d4595f44-28ed-43c7-9fa0-ee810462af2a)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5fe50e76-d9b7-4ce0-ac83-7ed8d75ee00f)
 </details>
 
 2.7 **On peut maintenant créer une machine virtuelle, cliquez sur “Créer/Enregistrer une machine virtuelle”** 
