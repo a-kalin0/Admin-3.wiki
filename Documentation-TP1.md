@@ -416,8 +416,18 @@ Il faudra tester la connectivité vers internet au préalable sinon, vous serez 
 <details>
 <summary>
 2.28 Pour le serveur :  
-Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande “yum install httpd”.  
-Pour démarrer le service taper cette commande “systemctl start httpd”
+Le serveur devra héberger un site web pour cela il faut installer un serveur web en tapant cette commande :
+
+```
+yum install httpd
+```
+  
+Pour démarrer le service taper cette commande :
+
+```
+systemctl start httpd
+```
+
 </summary> 
 </details>
 
