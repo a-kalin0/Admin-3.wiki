@@ -550,7 +550,7 @@ Si cette ligne existe déjà avec la valeur mise a ‘0’, changez la valeur.
 
 <details>
 <summary>
-7.1 On va tout d’abord aller sur le routeur et configurer les adresses ips sur les interfaces avec la commande “nmtui”.  
+7.1 On va tout d’abord aller sur le routeur et configurer les adresses ips sur les interfaces avec la commande “mntui”.  
 Il ne faudra pas modifier l’interface ens192 afin qu’elle garde la connectivité vers internet mais nous modifierons que les interfaces des vlans (ens224 et ens256)
 </summary>  
 
