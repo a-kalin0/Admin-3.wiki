@@ -571,7 +571,7 @@ Nous pouvons maintenant tester la connectivité entre le client et le serveur en
 
 <details>
 <summary>
-7.3 Activation httpd sur serveur 
+7.3 Configuration httpd.conf et activation httpd sur serveur 
 </summary>  
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
