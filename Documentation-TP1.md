@@ -634,3 +634,4 @@ ou alors avec lynx : lynx http://192.168.20.1
 
 ## 9. Bibliographie
 
+source pour le point 2.27 : https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
