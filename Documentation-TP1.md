@@ -568,4 +568,31 @@ Nous pouvons maintenant tester la connectivité entre le client et le serveur en
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
 </details>
 
+
+<details>
+<summary>
+7.3 Activation httpd sur serveur 
+</summary>  
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
+</details>
+
+
+<details>
+<summary>
+7.4 Nat routeur et serveur
+</summary>  
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
+</details>
+
+
+<details>
+<summary>
+7.5 Test curl et lynx
+</summary>  
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
+</details>
+
 A COMPLETER
