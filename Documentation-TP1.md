@@ -626,11 +626,11 @@ ou alors avec lynx : lynx http://192.168.20.1
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6e80f962-9374-48aa-ac15-7d0c2902e2f8)
 </details>
 
-## Outils utilisés
+## 8. Outils utilisés
 
 - [Fichier d'installation de VMWare Workstation Player](https://www.vmware.com/fr/products/workstation-player/workstation-player-evaluation.html) 
 - [Fichier ISO d’installation de VMWare ESXi](https://customerconnect.vmware.com/fr/downloads/info/slug/datacenter_cloud_infrastructure/vmware_vsphere/7_0 )
 - [Fichier ISO d'installation de CentOS7](https://www.centos.org/download/)
 
-## Bibliographie
+## 9. Bibliographie
 
