@@ -581,26 +581,57 @@ Nous pouvons maintenant tester la connectivité entre le client et le serveur en
 
 <details>
 <summary>
-7.3 Configuration httpd.conf et activation httpd sur serveur 
+7.3 Configurer le fichier httpd.conf comme suite en allant dans cd /etc/httpd/conf, la seule chose à modifier est le nameserver qui doit être l'adresse de votre serveur
 </summary>  
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/44d735da-68be-4213-ac33-3ba469716568)
 </details>
 
 
 <details>
 <summary>
-7.4 Nat routeur et serveur
+7.4 Lancer le serveur en tapant la commande systemctl start httpd et vérifier si le serveur est bien lancé en tapant la commande systemctl status httpd
 </summary>  
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c3ff961c-3c53-471e-90cb-2a9bdf22747a)
 </details>
 
 
 <details>
 <summary>
-7.5 Test curl et lynx
+7.5 activez ensuite la NAT sur le routeur  en tapant les commandes suivantes:
+sudo iptables -t nat -A POSTROUTING -o ens192 -j MASQUERADE
+sudo firewall-cmd --zone=public --add-masquerade --permanent 
+sudo firewall-cmd --reload
 </summary>  
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/79d521bf-4572-448a-ab00-739d469719d0)
+</details>
+
+
+<details>
+<summary>
+7.6 Autoriser les requêtes HTTP extérieures vers le port 80:
+sudo firewall-cmd --add-port=80/tcp --permanent 
+sudo firewall-cmd --reload
+</summary>  
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/47466953-e7fd-4f10-b933-d75fdf2bbebc)
+
+ATTENTION si vous n’activez pas la NAT, vous ne saurez pas joindre le site depuis le client et vous verrez apparaître l’erreur suivante : 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7069418d-950a-4ce4-9ae7-c94c7242b711)
+</details>
+
+
+<details>
+<summary>
+7.7 Une fois cela fait, vous arriverez (enfin) à atteindre le site web à partir du client en tapant curl + [l’adresse ip de votre site web]
+par exemple : 
+curl 192.168.20.1
+ou alors avec lynx : lynx http://192.168.20.1
+</summary>  
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d2ce7d4a-072e-415f-ad2c-7c31dfb8e39e)
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6e80f962-9374-48aa-ac15-7d0c2902e2f8)
 </details>
