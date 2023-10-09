@@ -594,5 +594,3 @@ Nous pouvons maintenant tester la connectivité entre le client et le serveur en
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9c445b0c-322a-4787-9e02-fed91a209897)
 </details>
-
-A COMPLETER
