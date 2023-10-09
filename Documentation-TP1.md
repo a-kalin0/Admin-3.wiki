@@ -634,4 +634,7 @@ ou alors avec lynx : lynx http://192.168.20.1
 
 ## 9. Bibliographie
 
-source pour le point 2.27 : https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
+source pour le point 2.27 : H. Mills, [« How To Install the Apache Web Server on CentOS 7 »](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7). Consulté le: 9 octobre 2013. [En ligne]. 
+
+Source pour point 7 : Y. Sandfort, [« CentOS 7 - NAT Router basic configuration »](https://www.comdivision.com/blog/centos-7-nat-router-basic-configuration). Consulté le: 9 octobre 2023. [En ligne]. 
+
