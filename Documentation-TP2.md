@@ -33,6 +33,20 @@ Les stratégie de groupe permettent de gagner du temps lors des modifications su
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi 
 correspond chaque scope?**
 
+**Groupe de sécurité** :
+
+- Les groupes de sécurité peuvent constituer un moyen efficace d'accorder l'accès aux ressources à un réseau. Vous pouvez par exemple : 
+
+  - **Attribuer des autorisations utilisateur aux groupes de sécurité dans AD DS** : 
+Attribuer des autorisations utilisateur à un groupe de sécurité pour identifier ses membres Que peut-on faire au sein d'un domaine ou d'un groupe ? Les autorisations utilisateur sont automatiquement attribuées à certains groupes de sécurité lors de l'installation d'Active Directory pour aider les administrateurs à identifier le rôle administratif d'une personne dans le domaine.
+
+  - **Attribuer des autorisations à des groupes de sécurité pour des ressources** :
+Les autorisations n'est pas la même chose que les droits des utilisateurs, car elles sont accordées à des groupes de sécurité pour une ressource partagée. Elles déterminent qui peut accéder à cette ressource et à quel niveau, comme le contrôle total ou la lecture. Certaines autorisations préétablies sur des objets de domaine sont automatiquement attribuées pour accorder différents niveaux d'accès aux groupes de sécurité par défaut, comme les opérateurs de compte ou les administrateurs du domaine.
+
+    Ces groupes de sécurité sont répertoriés dans les listes de contrôle d'accès discrétionnaire (DACL), qui définissent les autorisations sur les ressources et les objets. Lorsque les administrateurs attribuent des autorisations pour des ressources telles que des partages de fichiers ou des imprimantes, ils doivent les attribuer à un groupe de sécurité plutôt qu'à des utilisateurs individuels. Les autorisations sont distribuées en une seule fois au groupe, plutôt que de manière répétée à chaque utilisateur individuel. Chaque compte ajouté à un groupe reçoit des droits attribués à ce groupe dans Active Directory, et l'utilisateur reçoit ainsi les autorisations définies pour ce groupe.
+
+    De plus, un groupe de sécurité peut être utilisé en tant qu'e-mail, cela veut dire que l'envoi d'un e-mail à ce groupe de sécurité envoie le message à tous les membres du groupe.
+
 ## 5. Ressources utilisées
 
 ## 6. Bibliographie
