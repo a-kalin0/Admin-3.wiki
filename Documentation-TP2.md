@@ -47,6 +47,14 @@ Les autorisations n'est pas la même chose que les droits des utilisateurs, car 
 
     De plus, un groupe de sécurité peut être utilisé en tant qu'e-mail, cela veut dire que l'envoi d'un e-mail à ce groupe de sécurité envoie le message à tous les membres du groupe.
 
+**Groupes de distribution** : 
+
+Le but principale des groupes de distribution sont l'envoi d'e-mails à des groupes d'utilisateurs via des applications de messagerie comme Exchange Server. 
+
+Par exemple, une entreprise pourrait créer une liste de distribution pour l'ensemble de ses employés, une autre pour les cadres, et même des listes distinctes pour chaque service. Ainsi, lorsque vous souhaitez envoyer un e-mail à l'un de ces groupes, il vous suffit de sélectionner la liste de distribution correspondante, plutôt que d'ajouter chaque destinataire individuellement. 
+
+Cette méthode permet d'économiser du temps et d'améliorer la précision du processus.
+
 ## 5. Ressources utilisées
 
 ## 6. Bibliographie
