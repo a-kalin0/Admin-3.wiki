@@ -22,11 +22,8 @@ Par conséquent, les unités d'organisation sont utilisées pour créer une hié
 
 **4.2. Qu’est-ce qu’une GPO? A quoi ça sert?**
 
-La stratégie de groupe est un ensemble d'outils intégrés à Windows Server qui permet au service informatique de gérer de manière centralisée les environnements utilisateur et les configurations des machines via l'application de stratégies. 
+La stratégie de groupe (également connue sous le nom de GPO pour Group Policy Object) est un ensemble d'outils intégrés à Windows Server qui permet au service informatique de gérer de manière centralisée les environnements utilisateur et les configurations des machines via l'application de stratégies. 
 Chaque stratégie possède ses propres paramètres, définis par l'administrateur système, qui sont ensuite appliqués aux postes de travail, aux serveurs ou aux utilisateurs.
-
-La stratégie de groupe est également connue sous le nom de GPO pour Group Policy Object 
-Par exemple, nous pourrions décider d'imposer une image d'arrière-plan sur toutes les machines d'un domaine Active Directory afin que les utilisateurs ne puissent pas modifier l'image.
 
 Grâce aux stratégies de groupe, vous pouvez obtenir une configuration cohérente sur différentes machines de votre groupe informatique ainsi qu'au niveau de l'environnement utilisateur. En effet, les stratégies de groupe peuvent être utilisées pour appliquer des paramètres à Windows lui-même ainsi que pour diriger les utilisateurs (pour leurs environnements, sessions), ou les deux.
 
