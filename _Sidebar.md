@@ -10,11 +10,17 @@
    - [8. Ressources utilisées](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1#8-ressources-utilisés)
    - [9. Bibliographie](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1#9-bibliographie)
 - [TP2](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2)
-   - [Point 1]
-- [Point 1]
-- [Point 1]
-- [Point 1]
+   - [Point 1]()
+   - [Point 2]()
+   - [Point 3]()
+   - [Point 4]()
+   - [Point 5]()
 - [TP3](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3)
+   - [Point 1]()
+   - [Point 2]()
+   - [Point 3]()
+   - [Point 4]()
+   - [Point 5]()
 - [TP4](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP4)
 - [TP5](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5)
 - [TP6](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP6)
