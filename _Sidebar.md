@@ -9,7 +9,7 @@
    - [7. Serveur web](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1#7-affichage-de-la-page-web-du-serveur-depuis-le-client)
    - [8. Ressources utilisées](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1#8-ressources-utilisés)
    - [9. Bibliographie](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1#9-bibliographie)
-- [TP2](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2 : Installation Windows Server)
+- [TP2 : Installation Windows Server](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2)
    - [Point 1]()
    - [Point 2]()
    - [Point 3]()
