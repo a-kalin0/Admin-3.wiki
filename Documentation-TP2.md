@@ -1,2 +1,141 @@
-À tous ceux qui voudraient copier ce wiki, allez vous faire voir :)
+# Contexte du TP2
 
+Date : 9 Octobre 2023.
+
+Vous trouverez le contenu du TP2 d'admin en cliquant sur ce [lien](https://moodle.ephec.be/course/view.php?id=15554).
+
+Dans ce second laboratoire, nous allons exploiter notre hyperviseur ESXi pour y installer un Windows Server et y configurer plusieurs services. 
+
+# Documentation de l'infrastructure
+
+## 1. Prise en main de l'ESXi1 du groupe
+
+### 1.1 Accès à l’ESXi :
+
+<details>
+<summary>
+1.1.1 Pour commencer ce TP, on va installer un VPN (OpenVPN)
+vous pouvez installer le VPN en cliquant sur un des liens en fonction de votre OS.
+
+- Pour Windows : https://openvpn.net/community-downloads/
+- Pour Mac : https://openvpn.net/client-connect-vpn-for-mac-os/
+- Pour Linux : https://openvpn.net/vpn-server-resources/connecting-to-access-server-with-linux/
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9a9b36f7-f769-4b5c-8cea-76b48d1cc7e1)
+</details>
+
+<details>
+<summary>
+1.1.2 Pour configurer maintenant le VPN, aller chercher l'icône du VPN (en bas à droite sur Windows) faites un clique droit et cliquer sur "configuration"
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/f62704e6-5181-4c1a-a6ca-e93a44d28f49)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/0e0ce535-39db-448f-903b-15edbb087418)
+</details>
+
+<details>
+<summary>
+1.1.3 Aller dans l’onglet "Avancé" et modifier la destination des fichiers de configurations et des Fichiers log
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/31914fe5-ad05-42f9-9a61-5f353ccf7d4f)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/d9f6bf04-87ee-4a38-b1c0-df460c4a3c07)
+</details>
+
+<details>
+<summary>
+1.1.4 Vous pouvez à présent vous connectez au VPN
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/1a09e63a-c15f-46e4-8129-4f9ab8ab7517)
+</details>
+
+<details>
+<summary>
+1.1.5 Entrer votre Utilisateur et votre mot de passe (le mot de passe se trouve dans le fichier Excel. Attention le fichier ne se trouve pas sur Moodle, pour l'avoir demander à un des professeurs)
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/02be846f-234a-4917-a9ce-0f276b5d103b)
+</details>
+
+<details>
+<summary>
+1.1.6 On va maintenant vérifier si le VPN fonctionne, si le VPN fonctionne correctement vous devriez arriver sur cette page.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/a5624ed0-5f6c-4581-b0d2-984d079db2b5)
+</details>
+
+<details>
+<summary>
+1.1.7 Aller sur ce lien : https://hyp-01.lssystem.be/ et entrer votre Nom d’utilisateur et votre mot de passe (le même que celui pour vous connecter au VPN)
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/807aa8cd-4e70-4122-bc60-dae191222a5c)
+</details>
+
+<details>
+<summary>
+1.1.8 Lancer votre machine virtuelle, veillez bien à choisir la machine virtuelle de votre groupe. Pour voir toutes les machines virtuelles, mettez vous en “Vue dossier”.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/45efac1a-bafa-4216-8a9c-696f13ffa45f)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/6e96cf86-673b-4c59-b58f-abda486ab40f)
+</details>
+
+<details>
+<summary>
+1.1.9 Vous pouvez lancer la machine virtuelle et une fois arrivez sur cette page. Entrer votre mot de passe pour vous connecter et laissez "root" pour le login name
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9d85c688-6ed1-419b-a32b-f284f687fcef)
+</details>
+
+<details>
+<summary>
+1.1.10 Vous devez ensuite modifier l’adresse IP dans votre machine virtuelle par l’adresse IP de votre groupe qui se trouve dans le fichier "infos-adressage-groupes" (le fichier se trouve sur Moodle) et la gateway qui se termine par .254
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3f2324ea-edb2-4880-b598-739634747d4f)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/2e6f9ef7-702f-4c19-a294-15bd0ccfa6f4)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/472c49dc-a4a2-4452-8086-79497a04179c)
+</details>
+
+<details>
+<summary>
+1.1.11 Une fois les modifications faites, redémarrer la machine virtuelle
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4b468e31-94ea-4c07-b8df-a536a9ba8abb)
+</details>
+
+<details>
+<summary>
+1.1.12 On peut maintenant accéder à l’interface de gestion de l’ESXi depuis un navigateur à l'adresse suivante "172.31.202.21" (pour nous) et le mot de passe par défaut est “Test1234!”
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7704eccb-8a6e-44c0-9215-f6dc92f22d03)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/572aad74-8e7c-46fb-abc3-e33afbaedba6)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/20322b45-f9de-468b-94c0-95a5b8472f83)
+</details>
+
+<details>
+<summary>
+1.1.13 Il est conseillé de changer le mot de passe. Pour ce faire, allez dans les paramètre de la machine virtuelle en appuyant sur “F2” et ensuite dans “Configure Password”
+Entrer votre nouveau mot de passe.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/d300df48-444c-4182-8bcc-24a102575682)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/151ef8b9-0d4d-4639-a66b-adb8e70c58c6)
+</details>
+
+### 1.2 [NEW] Modifier hostname et iqn:
