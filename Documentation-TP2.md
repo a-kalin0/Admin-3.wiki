@@ -239,3 +239,110 @@ Pour que vos VMs possèdent les bons VLANs IDs, on va configurer le Port Group c
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/dcf0d150-b2dc-4656-b92e-272faec93682)
 </details>
+
+<details>
+<summary>
+1.4.2 Changer “Authentification CHAP” pour utiliser CHAP. Votre login est l’ID de votre groupe (regardez dans l'adressage pour savoir votre groupe ID)
+et entrez le mot de passe correspondant
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/f0618956-fc77-4d90-855b-eb08f6f8c3ae)
+</details>
+
+<details>
+<summary>
+1.4.3 Il faut changer également le "Cibles dynmiques" de l’adaptateur pour qu’il pointe sur l’adresse IP correspondant au TrueNAS. Elle se termine par le .1 (donc 10.0.2.1) du subnet de votre ESXi SAN IP.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/2d905c34-0fc8-4fdd-83cd-0ab7965ce2f3)
+</details>
+
+<details>
+<summary>
+1.4.4 Créez ensuite un nouveau datastore sur l’espace de stockage du TrueNas en cliquant sur “Nouvelle banque de données”
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/a093cffa-ce6c-44c8-8cfe-e38926b457e5)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/b7bf35c5-a22c-4a61-b726-b28145adf496)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/e1e2fe6e-6917-4f25-bc0f-da8bc513124c)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/086487bd-2d92-4b5a-a85a-821470d351b7)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/68a60452-4479-4854-a3d9-1954b90d7073)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7b13690c-f4c3-4f27-ab1a-6b7fb776514f)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/5dfec218-c040-4d3f-92f8-331ab99f7ad4)
+</details>
+
+## 2. Installation d'un serveur Windows Server
+
+<details>
+<summary>
+2.1 Pour installer notre serveur Windows sur notre ESXi. On va d’abord créer une machine virtuelle en cliquant sur “Créer/Enregistrer une VM” et on va lui donner : 
+
+- 2 coeurs
+- 2Go de RAM
+- 50GO de disque dur
+
+et l’ISO disponible dans le datastore ISO (le fichier : SERVER_EVAL_x64FRE_en-us.iso) 
+
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/2164638f-97f8-46c5-8a8d-3ec61f2ef518)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/659dfa05-337c-48eb-80ae-655d808e5244)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9205cef0-d610-45df-aa51-221b5ff2c79e)
+</details>
+
+<details>
+<summary>
+2.2 Veuillez a bien choisir le datastore 1 pour installer les VM et vous pouvez continuer l'installation
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/26e3dcf1-2820-46d3-8a1c-7953f9adf06c)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/f4ea08b9-01e4-45bf-9970-0b171d194b37)
+</details>
+
+<details>
+<summary>
+2.3 Pour installer l’ISO sur notre machine virtuelle, aller sur la ligne "Support CD/DVD" et cliquer sur "Parcourir" et choisissez l’ISO "SERVER_EVAL_x64FRE_en-us.iso" 
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/667e21f8-fc94-479e-b8bf-8a7c79a006ee)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/2bb3d144-de56-47b1-b7d7-49e6d68b4eee)
+</details>
+
+<details>
+<summary>
+2.4 Avant de lancer la machine virtuelle, on va installer VMware Tools afin de faciliter l’intégration
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ce1b0e03-dd3e-4e47-9b85-5ae90d6dc095)
+</details>
+
+<details>
+<summary>
+2.5 Vous pouvez maintenant démarrer la VM en cliquant sur "Mettre en tension"
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/1aae1e0d-14c7-4100-8f7f-d3ccbcd78dee)
+</details>
+
+<details>
+<summary>
+2.6 En arrivant sur cet écran, Sélectionnez “EFI VMware Virtual SATA CDROM Drive (0.0)” afin de le lancer sur le disque SATA.
+Appuyer sur enter et appuyez encore 2X pour que le démarrage sur le disque se fasse.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/1d5fe975-209a-4ba0-8900-f046d12e2e5a)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/08976c98-b331-4dee-89f1-d22a8cb144b5)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/07094559-b910-4fa6-be96-6011ecf1578d)
+</details>
