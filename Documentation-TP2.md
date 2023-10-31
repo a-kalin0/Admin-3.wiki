@@ -189,3 +189,53 @@ Une fois fait, vous pouvez stopper le service TSH SSH
 </details>
 
 ### 1.3 Configuration réseau de l’ESXi : 
+
+Pour que vos VMs possèdent les bons VLANs IDs, on va configurer le Port Group correspondant dans notre ESXi.
+
+<details>
+<summary>
+1.3.1 Pour ce faire on va aller dans “Mise en réseau” -> choisissez VMs et aller dans “Modifier les paramètres”
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ade869ad-8baa-4b5b-bf8e-d59e02b52d86)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/085de6f6-ac54-44aa-809e-113fe7e8f548)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/6e1f76c8-b4c3-4d35-805c-6aa603ecc964)
+</details>
+
+<details>
+<summary>
+1.3.2 Vous verrez que son ID est par défaut 250. Remplacez donc cet ID par l’ID de VLAN qui vous a été attribué
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/24332ca8-c0ce-4a55-915b-0c5075ff0403)
+</details>
+
+<details>
+<summary>
+1.3.3 Ensuite, allez dans l’onglet “VMkernel NICs” et configurez le VMKernel attaché au Groupe de ports SAN avec l’adresse IP de la colonne “ESX1 SAN IP” (du fichier infos-adressage-groupes)
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/bf69e1f6-3abc-4a43-893c-6bd6423f0cc8)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/6013718a-1f61-486c-80fd-fdef50f2140e)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9729fe49-79f2-414b-b988-dd2f38b03b06)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/be9b47a1-fc32-4d7a-9e59-7f6e493d3587)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ce438249-07a7-4d1e-9bc7-dff37d130741)
+</details>
+
+### 1.4 Configuration du stockage distant : 
+
+<details>
+<summary>
+1.4.1 Allez dans le menu "Stockage" de votre ESXi, et ensuite dans l’onglet "adaptateurs". Vous y trouverez un adaptateur iSCSI.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/a14c06e6-78c5-49d9-be89-0bbcb1ba747e)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/dcf0d150-b2dc-4656-b92e-272faec93682)
+</details>
