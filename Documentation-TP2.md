@@ -508,3 +508,35 @@ Valider le changement de fuseau horaire en cliquant sur OK
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/12c1934e-865c-498c-8d9d-fa05a4b2ad10)
 </details>
+
+<details>
+<summary>
+2.26 Ensuite, cliquez sur le point 2 "Add roles and features"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/f4de0afd-98a8-4225-80ac-e6d6e605a09d)
+</details>
+
+<details>
+<summary>
+2.27 Une fois arrivée sur cette fenêtre, cliquez sur "Next"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7d3b0432-6d72-4700-bae1-5c83a6a0343e)
+</details>
+
+<details>
+<summary>
+2.28 Cochez la première option afin de configurer les features et cliquez sur "Next" 
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4963a0eb-72ea-4256-bd63-833c4948d27a)
+</details>
+
+<details>
+<summary>
+2.29 Dans la fenêtre qui s'ouvre, cliquez sur "Next"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/98fa914e-e9a9-4a87-8236-ab46e15ded25)
+</details>
