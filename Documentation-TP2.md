@@ -139,3 +139,53 @@ Entrer votre nouveau mot de passe.
 </details>
 
 ### 1.2 [NEW] Modifier hostname et iqn:
+
+<details>
+<summary>
+1.2.1 Pour modifier le hostname et iqn. Nous allons d'abord aller dans le GUI de notreESX puis allez dans Manage -> Service et démarrez le service TSM-SSH.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/8c169569-a1f2-4f76-9669-1b1cf2f6ac4c)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/79b2a512-7819-4e8f-a028-d80442b80b5e)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/b9351063-2d12-4de5-91ed-83e150854430)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/f6b431bc-9f93-4aa1-92b5-9716329020a8)
+</details>
+
+<details>
+<summary>
+1.2.2 Connectez vous en ssh à votre hote ESX.
+
+```
+ssh 172.31.202.21
+```
+Attention : l'adresse IP ne sera pas la même que la notre dans votre cas
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9a2f422f-e345-4e73-9e83-11db9ca8fccf)
+</details>
+
+<details>
+<summary>
+1.2.3 Changer le nom d’hote avec la commande suivante :  
+
+```
+esxcli system hostname set --host=[hostname]
+```
+
+Changer également le nom iqn de votre esx avec la commande suivante : 
+
+```
+esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware: [hostname]:1013172761:64
+```
+Une fois fait, vous pouvez stopper le service TSH SSH
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/b491afea-f0a5-4095-a817-27cbcc531c4e)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/2f9522ec-77fe-4035-9e05-c574059f1a9e)
+</details>
+
+### 1.3 Configuration réseau de l’ESXi : 
