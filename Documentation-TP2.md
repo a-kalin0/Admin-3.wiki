@@ -346,3 +346,165 @@ Appuyer sur enter et appuyez encore 2X pour que le démarrage sur le disque se f
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/07094559-b910-4fa6-be96-6011ecf1578d)
 </details>
+
+<details>
+<summary>
+2.7 Lors de l’installation, choisissez la version Standard de Windows Server avec l’option “Desktop Experience” pour pouvoir bénéficier d’une interface graphique dans le cadre du labo. Appuyez sur "Next"
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3c1cdfd5-1b17-497e-ad98-701a0dd957e3)
+</details>
+
+<details>
+<summary>
+2.8 Accepter les conditions d'utilisation et appuyez sur "Next"
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/04adcd54-177c-420e-a985-ac26141e9ed2)
+</details>
+
+<details>
+<summary>
+2.9 choisissez la seconde option afin de pouvoir personnaliser votre installation 
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/08d55f96-7335-424c-8330-7b9df5d732ff)
+</details>
+
+<details>
+<summary>
+2.10 Ensuite, on va installer le système d'exploitation sur le disque 0 de 50 Go qui est le seul disponible et appuyez sur "Next".
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/2986a83f-b307-401e-8503-fcbe56fd2b6a)
+</details>
+
+<details>
+<summary>
+2.11 Créez un mot de passe pour votre session et confirmez le
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/948d4e2d-ecbf-41ef-be37-e5bc094ad2bc)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c886c3f8-c4c2-4424-b608-a2a8a462653a)
+</details>
+
+<details>
+<summary>
+2.12 Pour que le clic des touches soit pris en compte, cliquez sur action --> console--> lancer la console distante et acceptez d'ouvrir dans VMWare.
+La machine s'ouvrira alors dans VMWare.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/de5df861-81ef-43f4-b5d0-1de57302826b)
+</details>
+
+<details>
+<summary>
+2.13 
+
+- Sur Windows, appuyez sur les touches CTRL + ALT + Suppr 
+- Sur Mac : appuyez sur Control + option + suppr
+REMARQUE: Une fois que vous arrivez sur la page de login, vous pouvez fermer la machine ouverte dans VMWare et revenir dans la VM ouverte dans ESXi sur votre navigateur.
+Entrez votre mot de passe créé lors de l'installation du serveur.
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3250d99a-6f80-48ed-9561-db80e36e9bb3)
+</details>
+
+<details>
+<summary>
+2.14 Lancer "Server Manager" et vous pouvez fermer le pop up qui apparaitra 
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/915df429-95a5-42aa-992f-3be37ed4e5a3)
+</details>
+
+<details>
+<summary>
+2.15 Cliquez sur "Configure this local server"
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/8a5952cb-e5b1-4100-8a88-c92551747cfe)
+</details>
+
+<details>
+<summary>
+2.16 Pour mettre une adresse ipv4 statique, cliquez sur ipv4 adressassigned by DHCP, IPV6 enable
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/8a014568-469c-4f92-840a-2990cfbd3cdf)
+</details>
+
+<details>
+<summary>
+2.17 Faites un clic droit sur le sous-menu "ethernet 0" et cliquez sur "properties"
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7a4bbd89-c745-4d52-8169-72e44206184d)
+</details>
+
+<details>
+<summary>
+2.18 Ensuite, cliquez sur "Internet Protocol Version 4 (TCP/IPV4)" et puis sur "properties"
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/38c4d1ac-46c4-4e66-adfd-ac18a5d5863b)
+</details>
+
+<details>
+<summary>
+2.19 Entrez l'adresse de votre subnet (disponible dans le plan d'adressage posté sur Moodle) dans le champs "IP adress" ainsi que son masque.
+Donnez la même adresse IP pour le champs Prefered server DNS et donnez le DNS de Google dans le champs Alternative DNS (8.8.8.8)
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/945584b7-013d-4348-b562-4026889e66e2)
+</details>
+
+<details>
+<summary>
+2.20 Cliquez ensuite sur close pour fermer la fenêtre actuelle
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4c0e4e36-0663-4f13-bdc7-79c84e47667d)
+</details>
+
+<details>
+<summary>
+2.21 Refermez ensuite la fenêtre Network Connections
+</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/b131ca5b-268a-48f6-9199-9db455506b3f)
+</details>
+
+<details>
+<summary>
+2.22 Pour changer le fuseau horaire, scroller vers la droite et cliquez sur le texte à coté situé à coté de Time Zone
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4cfcb2ff-93a0-4041-a0d6-7136cc0630b6)
+</details>
+
+<details>
+<summary>
+2.23 Cliquez sur Change time zone
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/940f0586-5948-473a-af67-81443b7a00f6)
+</details>
+
+<details>
+<summary>
+2.24 Cliquez ensuite sur le fuseau horaire de Bruxelles* (UTC +01:00 Brussels, Coenhague, Madrid, Paris) *
+Valider le changement de fuseau horaire en cliquant sur OK
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/382d18c0-24ee-4863-b36d-9d4abd5a82d5)
+</details>
+
+<details>
+<summary>
+2.25 Ensuite, pour continuer la configuration, cliquez sur Dashboard en haut à gauche
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/12c1934e-865c-498c-8d9d-fa05a4b2ad10)
+</details>
