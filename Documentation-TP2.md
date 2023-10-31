@@ -540,3 +540,242 @@ Valider le changement de fuseau horaire en cliquant sur OK
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/98fa914e-e9a9-4a87-8236-ab46e15ded25)
 </details>
+
+<details>
+<summary>
+2.30 
+
+Configurer (cocher) les rôles que votre serveur va tenir, et les “features” (consoles de gestion)
+qui vont avec :
+- Active Directory Domain Service
+- DNS Server
+- DHCP server
+- File Sharing
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/2f654490-6106-4861-b29b-75eb39660765)
+</details>
+
+<details>
+<summary>
+2.31 Validez les features déjà cochées
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c44e25b0-7d22-4e1d-ae02-64e533733bf8)
+</details>
+
+<details>
+<summary>
+2.32 Appuyez de nouveau sur "Next"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/fefe8514-c646-4b44-bd0c-d13ff65d39e7)
+</details>
+
+<details>
+<summary>
+2.32 Faites de même pour le serveur DNS et DHCP
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3a217ae8-f3e6-4017-b065-64da47b45f86)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/cd39886f-b7f6-4d15-9784-53f3743ba61d)
+</details>
+
+<details>
+<summary>
+2.33 Pour finaliser l'installation, cliquez sur "Install"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/36ed93ac-461f-44d2-89b2-2a9404ed1c28)
+</details>
+
+<details>
+<summary>
+2.34 Une fois l'installation fini. Promouvez votre serveur en tant que Domain Controller, en choisissant un nom de domaine dans le TLD .lab. Vous trouverez des détails sur cette partie dans le document de Mr. Batugowski sur l’Active Directory, disponible sur Moodle.
+Pour ce faire, cliquez sur le lien en dessous de active directory "Promote this server to a domain controller"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/10a669c7-5b1e-4ecc-af77-906acab2eb53)
+</details>
+
+<details>
+<summary>
+2.35 Cochez "add a new forest" et spécifiez un nom de domaine valide dans le TLD.lab
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3a271a59-ea5c-4297-9ad8-4b0fd8e7a43a)
+</details>
+
+<details>
+<summary>
+2.36 Choisissez un mot de passe pour le Directory Services Restore Mode et cliquez sur "Next"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c3f34446-fe8a-4e47-ad85-f42268278213)
+</details>
+
+<details>
+<summary>
+2.37 Validez le nom de domaine en appuyant sur "Next"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/0a4d9b28-e0ea-4063-aebc-ce8bbcb037ae)
+</details>
+
+<details>
+<summary>
+2.38 Validez l'emplacement de la base de données en appuyant sur "Next"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/0ec6167c-4279-41c5-ac8c-f77bc76b05e3)
+</details>
+
+<details>
+<summary>
+2.39 Validez les options en appuyant sur "Next"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/fc325818-e782-4c52-96de-3a260e91f025)
+</details>
+
+<details>
+<summary>
+2.40 Patientez le temps que le checking se fasse et cliquez sur "Install" afin de confirmer l'installation
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/093914e1-227f-4e26-b4c3-1159487eb6cd)
+</details>
+
+<details>
+<summary>
+2.41 Le serveur va ensuite redémarrer automatiquement après vous avoir avertis
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/64c79a16-ae32-4778-9dc5-4b03c9340f11)
+</details>
+
+<details>
+<summary>
+2.42 Pour vérifier l'installation, vous pouvez utiliser ces commandes dans l'invite de commande : 
+
+```
+dcdiag
+```
+
+```
+dcdiag /test:DNS
+```
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/5fadbbf4-e188-4a8d-ab69-ffc8d72c2e90)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9963c0c6-cc60-4a3e-893f-0293de7d654a)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/97e6f35c-670c-4313-8fcf-77a7d9ac6000)
+</details>
+
+<details>
+<summary>
+2.42 Pour explorer les différentes consoles (DHCP et DNS par exemple) Dans Server Manager et cliquer sur chacune d'elle en haut à gauche en dessous du menu Dashboard
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/41b0c6e1-81cd-4b85-8d5e-f36b9dd34a43)
+</details>
+
+## 3. Installation des autres VMs
+
+Il faudra également installer une VM Windows qui servira de poste client, et une VM Linux qui servira ultérieurement pour le monitoring.
+
+### 3.1 Installation de la VM client Linux : 
+<details>
+<summary>
+3.1.1 Créez une nouvelle VM dans le menu de l'ESXi
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/83b54a8d-5699-447b-953d-28d2cd968def)
+</details>
+
+<details>
+<summary>
+3.1.2 Suivez les mêmes étapes que pour la VM précédentes en prenant l'iso correspondant dans le datastore iso.
+
+REMARQUE: Nous créons bien des VM client mais les iso qui nous ont été fournis sont des iso de server.
+Ne soyez donc pas étonnées de voir des images de serveurs dans les captures suivantes. 
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c57fc3a4-199d-447b-bd76-2cd18ff50668)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/e57f78e5-f5a7-4894-9cb8-5244c6423395)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/5ca15cb3-b8ec-4220-b2a2-8a7e5647ee24)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/26515e3f-27b6-4dd5-9ac2-3d78180dc072)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/8bbcbe08-9570-4793-bdd6-8b38d5ab8d3b)
+</details>
+
+<details>
+<summary>
+3.1.3 Une fois la VM linux installée, vérifiez qu'elle fonctionne en la sélectionnant et en l'allumant en appuyant sur "mettre sous tension" 
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/6151fc28-851b-42fb-a643-427e633b033f)
+</details>
+
+<details>
+<summary>
+3.1.4 Vous pouvez éteindre éteindre la VM en cliquant sur "Mettre hors tension"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/6d70c2b0-94f4-452e-b414-1f2c1df09ce2)
+</details>
+
+### 3.2 Installation de la VM client Windows : 
+<details>
+<summary>
+3.2.1 Créez une nouvelle VM dans le menu de l'ESXi en cliquant sur "créer/enregistrer une machine virtuelle" et suivez les mêmes étapes que précédemment
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/240b2ccf-498e-4ac9-83ee-b3826cec1614)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/89995609-f364-49f8-9a64-12502eb271a2)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/09ed0a59-646a-4864-bb24-d31c834006e8)
+
+Attention : Choisissez bien le datastore créé pour contenir les VM
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ab966c86-cb7e-4bcf-9e98-7c1842f27da4)
+</details>
+
+<details>
+<summary>
+3.2.2 Provisionnez votre VM et ensuite vérifiez que la VM fonctionne en choisissant le disque de démarrage et patientez jusqu'à l'apparition de l'écran suivant avant de l'éteindre en appuyant sur "mettre hors tension
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/e2c071f0-170a-44c2-a87e-765684d44c5a)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ec40ff93-5949-40c9-ba8d-39aafca868e3)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ffc323c2-98be-49dd-b8af-2212a8385fff)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/691f91a1-0f03-415f-981f-351093f5b2c4)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/10ff454d-f90a-42f6-ba9e-aa7a7168f687)
+</details>
+
+<details>
+<summary>
+3.2.3 Une fois arrivez à cet écran, vous pouvez éteindre la VM.
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/1be82183-6d6a-4d20-9f53-2162ed483159)
+</details>
+
+## 4. Questions
+
+1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
+2. Qu’est-ce qu’une GPO? A quoi ça sert?
+3. Dans les User Groups, quelle est la différence entre un Security Group et un
+Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
+correspond chaque scope? 
