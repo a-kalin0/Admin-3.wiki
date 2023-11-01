@@ -775,12 +775,10 @@ Attention : Choisissez bien le datastore créé pour contenir les VM
 ## 4. Questions
 
 ### 1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
-_Les unités d’organisation (UO) dans un domaine managé Active Directory Domain Services (AD DS) vous permettent de regrouper logiquement des objets tels que des comptes d’utilisateur, des comptes de service ou des comptes d’ordinateur. Vous pouvez ensuite affecter des administrateurs à des unités d’organisation spécifiques et appliquer une stratégie de groupe, donc des paramètres de configuration ciblés._
-_Les domaines managés Domain Services incluent les deux UO intégrées suivantes :_
+Les unités d'organisation (UO) au sein d'un domaine géré par Active Directory Domain Services (AD DS) servent à regrouper de manière logique divers objets tels que des comptes d'utilisateurs, des comptes de service ou des comptes d'ordinateur. Ces UO permettent également l'attribution d'administrateurs spécifiques ainsi que l'application de stratégies de groupe, ce qui facilite le paramétrage de configuration ciblés. Deux UO intégrées sont comprises dans les domaines gérés par Domain Services :
 
-_- Ordinateurs AADDC : contient des objets ordinateur associés à tous les ordinateurs qui sont joints au domaine managé._
-
-_- Utilisateurs AADDC : comprend les utilisateurs et les groupes qui y sont synchronisés depuis le locataire Microsoft Entra._
+"Ordinateurs AADDC" : regroupe les objets ordinateur associés à tous les ordinateurs joints au domaine géré.
+"Utilisateurs AADDC" : inclut les utilisateurs et les groupes synchronisés à partir du locataire Microsoft Entra.
  _[1]_
  
 _Au sein d’un domaine, les objets (représentants des utilisateurs, des groupes, des contacts, des ordinateurs, etc.) sont organisées au sein d’Unité Organisationnelle ou OU (Organizational Unit), un peu comme les dossiers du système de fichiers permettent d’organiser les fichiers._ [2]
@@ -794,13 +792,17 @@ Les stratégies de groupe permettent d'assurer une uniformité de configuration 
 
 Ces stratégies sont appréciées des services informatiques car elles permettent de gagner du temps lorsqu'il faut effectuer des modifications à l'échelle d'un groupe de postes. En effet, les nouveaux paramètres vont être spécifiés dans une GPO et appliqués aux postes clients, évitant ainsi de procéder manuellement à des changements sur chaque poste individuellement. De plus, on peut facilement modifier les configuration.
 
-### 3. Dans les User Groups, quelle est la différence entre un Security Group et un
-Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
-correspond chaque scope? 
+### 3. Dans les User Groups, 
+#### 3.1 quelle est la différence entre un Security Group et un Distribution group? 
+* Un Seurity Group ou groupe de sécurité permettent de donner des droits sur des ressources domaines
+* Un Distribution group ou groupe de distribution n'est utile que si on installe un serveur mail (le groupe possède alors une adresse de mail, et tout message envoyé au groupe est distribué à tous ses membres). 
+[2]
+#### 3.2 Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope? 
 
 ## 5. Bibliographie
 
 * [1] Justinha, alexbuckgit, MicrosoftGuyJFlo, DCtheGeek, iainfoulds, et davidmu1, [« Créer une unité d’organisation (UO) dans un domaine managé Microsoft Entra Domain Services »](https://learn.microsoft.com/fr-fr/entra/identity/domain-services/create-ou). Consulté le: 1 novembre 2023. [En ligne]. 
 * [2] I. Batugowski, [« Active Directory »](https://moodle.ephec.be/mod/resource/view.php?id=438723), Haute-école Ephec, Note de cours, 2022 2021. Consulté le: 1 novembre 2023. [En ligne]. 
 * [3] F. Burnel, « Qu’est-ce qu’une stratégie de groupe ou GPO ? » Consulté le: 1 novembre 2023. [En ligne]. Disponible sur: https://www.it-connect.fr/chapitres/quest-ce-quune-strategie-de-groupe-ou-gpo/
+
 
