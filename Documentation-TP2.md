@@ -786,11 +786,11 @@ _Au sein d’un domaine, les objets (représentants des utilisateurs, des groupe
 ### 2. Qu’est-ce qu’une GPO? A quoi ça sert?
 Une stratégie de groupe, appelée également GPO pour Group Policy Object, est un ensemble d'outils inclus dans Windows Server. Son rôle principal est de permettre aux équipes informatiques de simplifier la gestion de l'environnement utilisateur et la configuration des appareils en centralisant l'application de diverses politiques.
 
-Chacune de ces stratégies comporte ses propres paramètres, préalablement définis par l'administrateur système, et ces paramètres sont  appliqués à différents postes de travail, serveurs ou utilisateurs. [3]
+Chacune de ces stratégies comporte ses propres paramètres, préalablement définis par l'administrateur système, et ces paramètres sont  appliqués à différents postes de travail, serveurs ou utilisateurs. 
 
 Les stratégies de groupe permettent d'assurer une uniformité de configuration à travers les diverses machines d'un parc informatique ainsi que dans l'environnement utilisateur. Elles peuvent être utilisées pour appliquer des paramètres à la fois sur Windows lui-même et sur l'utilisateur directement, impactant son environnement et sa session.
 
-Ces stratégies sont appréciées des services informatiques car elles permettent de gagner du temps lorsqu'il faut effectuer des modifications à l'échelle d'un groupe de postes. En effet, les nouveaux paramètres vont être spécifiés dans une GPO et appliqués aux postes clients, évitant ainsi de procéder manuellement à des changements sur chaque poste individuellement. De plus, on peut facilement modifier les configuration.
+Ces stratégies sont appréciées des services informatiques car elles permettent de gagner du temps lorsqu'il faut effectuer des modifications à l'échelle d'un groupe de postes. En effet, les nouveaux paramètres vont être spécifiés dans une GPO et appliqués aux postes clients, évitant ainsi de procéder manuellement à des changements sur chaque poste individuellement. De plus, on peut facilement modifier les configuration. [3]
 
 ### 3. Dans les User Groups, 
 #### 3.1 quelle est la différence entre un Security Group et un Distribution group? 
@@ -798,6 +798,11 @@ Ces stratégies sont appréciées des services informatiques car elles permetten
 * Un Distribution group ou groupe de distribution n'est utile que si on installe un serveur mail (le groupe possède alors une adresse de mail, et tout message envoyé au groupe est distribué à tous ses membres). 
 [2]
 #### 3.2 Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope? 
+Les groupes possèdent différents niveaux de portée, appelés Group Scope, au nombre de trois. Ces distinctions sont importantes au sein d'une forêt comportant plusieurs domaines :
+
+* Domain-local group (DLG) : peut contenir des utilisateurs ainsi que des groupes global/universal de tous les domaines de la forêt. Cependant, ses droits d'accès se limitent aux ressources du domaine dans lequel ils ont été définis.
+* Global group (GG) : n'inclut que des utilisateurs et des groupes global/universal de leur propre domaine. Néanmoins, il peut être utilisé pour attribuer des droits sur des ressources présentes dans tous les domaines de la forêt.
+* Universal group : peut rassembler des utilisateurs et des groupes provenant de tous les domaines et autorise l'accès aux ressources dans l'ensemble des domaines. [2]
 
 ## 5. Bibliographie
 
