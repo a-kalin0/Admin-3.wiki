@@ -138,7 +138,7 @@ Entrer votre nouveau mot de passe.
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/151ef8b9-0d4d-4639-a66b-adb8e70c58c6)
 </details>
 
-### 1.2 [NEW] Modifier hostname et iqn:
+### 1.2 Modifier hostname et iqn:
 
 <details>
 <summary>
