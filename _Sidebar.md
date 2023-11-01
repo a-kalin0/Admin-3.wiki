@@ -25,7 +25,6 @@
        - [4.3 Dans les User Groups,](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2#43-dans-les-user-groups)
            * [4.3.1 quelle est la différence entre un Security Group et un Distribution group?](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2#431-quelle-est-la-différence-entre-un-security-group-et-un-distribution-group)
            * [4.3.2 Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2#432-quels-sont-les-scopes-possible-dun-security-group-et-à-quoi-correspond-chaque-scope)
-
    - [5. Bibliographie](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2#5-bibliographie)
 - [TP3 : Active Directory](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3)
    - [Point 1]()
