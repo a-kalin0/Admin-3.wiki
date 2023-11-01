@@ -117,7 +117,7 @@ vous pouvez installer le VPN en cliquant sur un des liens en fonction de votre O
 
 <details>
 <summary>
-1.1.12 On peut maintenant accéder à l’interface de gestion de l’ESXi depuis un navigateur à l'adresse suivante "172.31.202.21" (pour nous) et le mot de passe par défaut est “Test1234!”
+1.1.12 On peut maintenant accéder à l’interface de gestion de l’ESXi depuis un navigateur à l'adresse suivante "172.31.202.21" (pour nous) en se connectant avec le mot de passe par défaut.
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7704eccb-8a6e-44c0-9215-f6dc92f22d03)
