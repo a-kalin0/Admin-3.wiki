@@ -320,7 +320,8 @@ et l’ISO disponible dans le datastore ISO (le fichier : SERVER_EVAL_x64FRE_en-
 
 <details>
 <summary>
-2.4 Avant de lancer la machine virtuelle, on va installer VMware Tools afin de faciliter l’intégration
+2.4 Avant de lancer la machine virtuelle, on va installer VMware Tools afin de faciliter l’intégration. 
+REMARQUE: il est possible que malgré l'installation des VMware Tools, un message continue à vous indiquer que ceux-ci ne sont pas installés. Si lors du clic droit sur la machine, dans _SE invité_, il vous propose de _démonter les VMware Tools_, c'est que l'installation s'est correctement déroulé malgré le message d'erreur affiché. 
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ce1b0e03-dd3e-4e47-9b85-5ae90d6dc095)
