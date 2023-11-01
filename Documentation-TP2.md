@@ -774,10 +774,20 @@ Attention : Choisissez bien le datastore créé pour contenir les VM
 
 ## 4. Questions
 
-1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
-2. Qu’est-ce qu’une GPO? A quoi ça sert?
-3. Dans les User Groups, quelle est la différence entre un Security Group et un
+### 1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
+_Les unités d’organisation (UO) dans un domaine managé Active Directory Domain Services (AD DS) vous permettent de regrouper logiquement des objets tels que des comptes d’utilisateur, des comptes de service ou des comptes d’ordinateur. Vous pouvez ensuite affecter des administrateurs à des unités d’organisation spécifiques et appliquer une stratégie de groupe, donc des paramètres de configuration ciblés._
+_Les domaines managés Domain Services incluent les deux UO intégrées suivantes :_
+_Ordinateurs AADDC : contient des objets ordinateur associés à tous les ordinateurs qui sont joints au domaine managé._
+_Utilisateurs AADDC : comprend les utilisateurs et les groupes qui y sont synchronisés depuis le locataire Microsoft Entra._ [1]
+
+_Au sein d’un domaine, les objets (représentants des utilisateurs, des groupes, des contacts, des ordinateurs, etc.) sont organisées au sein d’Unité Organisationnelle ou OU (Organizational Unit), un peu comme les dossiers du système de fichiers permettent d’organiser les fichiers._ [2]
+
+### 2. Qu’est-ce qu’une GPO? A quoi ça sert?
+### 3. Dans les User Groups, quelle est la différence entre un Security Group et un
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
 correspond chaque scope? 
 
 ## 5. Bibliographie
+
+* [1] Justinha, alexbuckgit, MicrosoftGuyJFlo, DCtheGeek, iainfoulds, et davidmu1, [« Créer une unité d’organisation (UO) dans un domaine managé Microsoft Entra Domain Services »](https://learn.microsoft.com/fr-fr/entra/identity/domain-services/create-ou). Consulté le: 1 novembre 2023. [En ligne]. 
+* [2] I. Batugowski, [« Active Directory »](https://moodle.ephec.be/mod/resource/view.php?id=438723), Haute-école Ephec, Note de cours, 2022 2021. Consulté le: 1 novembre 2023. [En ligne]. 
