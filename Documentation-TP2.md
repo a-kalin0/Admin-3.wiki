@@ -14,7 +14,7 @@ Dans ce second laboratoire, nous allons exploiter notre hyperviseur ESXi pour y 
 
 <details>
 <summary>
-1.1.1 Pour commencer ce TP, on va installer un VPN (OpenVPN)
+1.1.1 Pour commencer ce TP, on va installer un VPN (OpenVPN). Cela nous permettra de nous connecter au Firewault de l'infrastructure en ayant une adresse IP accepté par le pare-feu.
 vous pouvez installer le VPN en cliquant sur un des liens en fonction de votre OS.
 
 - Pour Windows : https://openvpn.net/community-downloads/
@@ -89,7 +89,7 @@ vous pouvez installer le VPN en cliquant sur un des liens en fonction de votre O
 
 <details>
 <summary>
-1.1.9 Vous pouvez lancer la machine virtuelle et une fois arrivez sur cette page. Entrer votre mot de passe pour vous connecter et laissez "root" pour le login name
+1.1.9 Vous pouvez lancer la machine virtuelle et une fois arrivez sur cette page, entrer votre mot de passe pour vous connecter et laissez "root" pour le login name
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9d85c688-6ed1-419b-a32b-f284f687fcef)
@@ -117,7 +117,7 @@ vous pouvez installer le VPN en cliquant sur un des liens en fonction de votre O
 
 <details>
 <summary>
-1.1.12 On peut maintenant accéder à l’interface de gestion de l’ESXi depuis un navigateur à l'adresse suivante "172.31.202.21" (pour nous) en se connectant avec le mot de passe par défaut.
+1.1.12 On peut maintenant accéder à l’interface de gestion de l’ESXi depuis un navigateur à l'adresse suivante "172.31.202.21" (pour notre groupe) en se connectant avec le mot de passe par défaut.
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7704eccb-8a6e-44c0-9215-f6dc92f22d03)
@@ -139,7 +139,7 @@ Entrer votre nouveau mot de passe.
 </details>
 
 ### 1.2 Modifier hostname et iqn:
-
+Afin d'améliorer la stabilité de l'infrastructure réseau, il nous a été demandé de modifier hostname et iqn. 
 <details>
 <summary>
 1.2.1 Pour modifier le hostname et iqn. Nous allons d'abord aller dans le GUI de notreESX puis allez dans Manage -> Service et démarrez le service TSM-SSH.
@@ -190,7 +190,7 @@ Une fois fait, vous pouvez stopper le service TSH SSH
 
 ### 1.3 Configuration réseau de l’ESXi : 
 
-Pour que vos VMs possèdent les bons VLANs IDs, on va configurer le Port Group correspondant dans notre ESXi.
+Pour que nos VMs possèdent les bons VLANs IDs, on va configurer le Port Group correspondant dans notre ESXi.
 
 <details>
 <summary>
@@ -229,7 +229,7 @@ Pour que vos VMs possèdent les bons VLANs IDs, on va configurer le Port Group c
 </details>
 
 ### 1.4 Configuration du stockage distant : 
-
+On va maintenant rajuter un datastore qui contiendra nos 3 VM que nous crééront au point 2 et 3.
 <details>
 <summary>
 1.4.1 Allez dans le menu "Stockage" de votre ESXi, et ensuite dans l’onglet "adaptateurs". Vous y trouverez un adaptateur iSCSI.
@@ -281,7 +281,7 @@ et entrez le mot de passe correspondant
 
 <details>
 <summary>
-2.1 Pour installer notre serveur Windows sur notre ESXi. On va d’abord créer une machine virtuelle en cliquant sur “Créer/Enregistrer une VM” et on va lui donner : 
+2.1 Pour installer notre serveur Windows sur notre ESXi, on va d’abord créer une machine virtuelle en cliquant sur “Créer/Enregistrer une VM” et on va lui donner : 
 
 - 2 coeurs
 - 2Go de RAM
@@ -300,7 +300,7 @@ et l’ISO disponible dans le datastore ISO (le fichier : SERVER_EVAL_x64FRE_en-
 
 <details>
 <summary>
-2.2 Veuillez a bien choisir le datastore 1 pour installer les VM et vous pouvez continuer l'installation
+2.2 Veillez a bien choisir le datastore créé précédemment (le _datastore 1_ dans notre cas) pour installer les VM et continuez ensuite l'installation
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/26e3dcf1-2820-46d3-8a1c-7953f9adf06c)
