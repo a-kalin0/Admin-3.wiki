@@ -10,7 +10,7 @@
    - [8. Ressources utilisées](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1#8-ressources-utilisés)
    - [9. Bibliographie](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP1#9-bibliographie)
 - [TP2 : Installation Windows Server](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2)
-   - [1. Prise en main de l'ESXi1 du groupe](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2)
+   - [1. Prise en main de l'ESXi1 du groupe](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP2#1-prise-en-main-de-lesxi1-du-groupe)
    - [Point 2]()
    - [Point 3]()
    - [Point 4]()
