@@ -774,7 +774,7 @@ Attention : Choisissez bien le datastore créé pour contenir les VM
 
 ## 4. Questions
 
-### 4.1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
+### 4.1 Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
 Les unités d'organisation (UO) au sein d'un domaine géré par Active Directory Domain Services (AD DS) servent à regrouper de manière logique divers objets tels que des comptes d'utilisateurs, des comptes de service ou des comptes d'ordinateur. Ces UO permettent également l'attribution d'administrateurs spécifiques ainsi que l'application de stratégies de groupe, ce qui facilite le paramétrage de configuration ciblés. Deux UO intégrées sont comprises dans les domaines gérés par Domain Services :
 
 "Ordinateurs AADDC" : regroupe les objets ordinateur associés à tous les ordinateurs joints au domaine géré.
@@ -783,7 +783,7 @@ Les unités d'organisation (UO) au sein d'un domaine géré par Active Directory
  
 _Au sein d’un domaine, les objets (représentants des utilisateurs, des groupes, des contacts, des ordinateurs, etc.) sont organisées au sein d’Unité Organisationnelle ou OU (Organizational Unit), un peu comme les dossiers du système de fichiers permettent d’organiser les fichiers._ [2]
 
-### 4.2. Qu’est-ce qu’une GPO? A quoi ça sert?
+### 4.2 Qu’est-ce qu’une GPO? A quoi ça sert?
 Une stratégie de groupe, appelée également GPO pour Group Policy Object, est un ensemble d'outils inclus dans Windows Server. Son rôle principal est de permettre aux équipes informatiques de simplifier la gestion de l'environnement utilisateur et la configuration des appareils en centralisant l'application de diverses politiques.
 
 Chacune de ces stratégies comporte ses propres paramètres, préalablement définis par l'administrateur système, et ces paramètres sont  appliqués à différents postes de travail, serveurs ou utilisateurs. 
@@ -792,7 +792,7 @@ Les stratégies de groupe permettent d'assurer une uniformité de configuration 
 
 Ces stratégies sont appréciées des services informatiques car elles permettent de gagner du temps lorsqu'il faut effectuer des modifications à l'échelle d'un groupe de postes. En effet, les nouveaux paramètres vont être spécifiés dans une GPO et appliqués aux postes clients, évitant ainsi de procéder manuellement à des changements sur chaque poste individuellement. De plus, on peut facilement modifier les configuration. [3]
 
-### 4.3. Dans les User Groups, 
+### 4.3 Dans les User Groups, 
 #### 4.3.1 quelle est la différence entre un Security Group et un Distribution group? 
 * Un Seurity Group ou groupe de sécurité permettent de donner des droits sur des ressources domaines
 * Un Distribution group ou groupe de distribution n'est utile que si on installe un serveur mail (le groupe possède alors une adresse de mail, et tout message envoyé au groupe est distribué à tous ses membres). 
