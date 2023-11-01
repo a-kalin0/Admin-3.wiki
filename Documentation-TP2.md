@@ -786,6 +786,13 @@ _- Utilisateurs AADDC : comprend les utilisateurs et les groupes qui y sont sync
 _Au sein d’un domaine, les objets (représentants des utilisateurs, des groupes, des contacts, des ordinateurs, etc.) sont organisées au sein d’Unité Organisationnelle ou OU (Organizational Unit), un peu comme les dossiers du système de fichiers permettent d’organiser les fichiers._ [2]
 
 ### 2. Qu’est-ce qu’une GPO? A quoi ça sert?
+Une stratégie de groupe, appelée également GPO pour Group Policy Object, est un ensemble d'outils inclus dans Windows Server. Son rôle principal est de permettre aux équipes informatiques de simplifier la gestion de l'environnement utilisateur et la configuration des appareils en centralisant l'application de diverses politiques.
+
+Chacune de ces stratégies comporte ses propres paramètres, préalablement définis par l'administrateur système, et ces paramètres sont  appliqués à différents postes de travail, serveurs ou utilisateurs. [3]
+
+Les stratégies de groupe permettent d'assurer une uniformité de configuration à travers les diverses machines d'un parc informatique ainsi que dans l'environnement utilisateur. Elles peuvent être utilisées pour appliquer des paramètres à la fois sur Windows lui-même et sur l'utilisateur directement, impactant son environnement et sa session.
+
+Ces stratégies sont appréciées des services informatiques car elles permettent de gagner du temps lorsqu'il faut effectuer des modifications à l'échelle d'un groupe de postes. En effet, les nouveaux paramètres vont être spécifiés dans une GPO et appliqués aux postes clients, évitant ainsi de procéder manuellement à des changements sur chaque poste individuellement. De plus, on peut facilement modifier les configuration.
 
 ### 3. Dans les User Groups, quelle est la différence entre un Security Group et un
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
@@ -795,3 +802,5 @@ correspond chaque scope?
 
 * [1] Justinha, alexbuckgit, MicrosoftGuyJFlo, DCtheGeek, iainfoulds, et davidmu1, [« Créer une unité d’organisation (UO) dans un domaine managé Microsoft Entra Domain Services »](https://learn.microsoft.com/fr-fr/entra/identity/domain-services/create-ou). Consulté le: 1 novembre 2023. [En ligne]. 
 * [2] I. Batugowski, [« Active Directory »](https://moodle.ephec.be/mod/resource/view.php?id=438723), Haute-école Ephec, Note de cours, 2022 2021. Consulté le: 1 novembre 2023. [En ligne]. 
+* [3] F. Burnel, « Qu’est-ce qu’une stratégie de groupe ou GPO ? » Consulté le: 1 novembre 2023. [En ligne]. Disponible sur: https://www.it-connect.fr/chapitres/quest-ce-quune-strategie-de-groupe-ou-gpo/
+
