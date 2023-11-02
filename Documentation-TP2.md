@@ -325,6 +325,8 @@ REMARQUE: il est possible que malgré l'installation des VMware Tools, un messag
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/ce1b0e03-dd3e-4e47-9b85-5ae90d6dc095)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/44ebe6fd-d4b8-4975-9ffc-f7855e159b2a)
 </details>
 
 <details>
