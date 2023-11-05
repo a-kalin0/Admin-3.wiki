@@ -812,7 +812,7 @@ Les groupes possèdent différents niveaux de portée, appelés Group Scope, au 
 ## 5. Bibliographie
 
 * [1] Justinha, alexbuckgit, MicrosoftGuyJFlo, DCtheGeek, iainfoulds, et davidmu1, [« Créer une unité d’organisation (UO) dans un domaine managé Microsoft Entra Domain Services »](https://learn.microsoft.com/fr-fr/entra/identity/domain-services/create-ou). Consulté le: 1 novembre 2023. [En ligne]. 
-* [2] I. Batugowski, [« Active Directory »](https://moodle.ephec.be/mod/resource/view.php?id=438723), Haute-école Ephec, PDF sur l'Active Directory, 2021 2022. Consulté le: 1 novembre 2023. [En ligne]. 
+* [2] I. Batugowski, [« Active Directory »](https://moodle.ephec.be/mod/resource/view.php?id=438723), Haute-école Ephec, PDF sur l'Active Directory, 2021-2022. Consulté le: 1 novembre 2023. [En ligne]. 
 * [3] F. Burnel, [« Qu’est-ce qu’une stratégie de groupe ou GPO ? »](https://www.it-connect.fr/chapitres/quest-ce-quune-strategie-de-groupe-ou-gpo/) Consulté le: 1 novembre 2023. [En ligne].  
 
 
