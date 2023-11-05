@@ -321,6 +321,7 @@ et l’ISO disponible dans le datastore ISO (le fichier : SERVER_EVAL_x64FRE_en-
 <details>
 <summary>
 2.4 Avant de lancer la machine virtuelle, on va installer VMware Tools afin de faciliter l’intégration. 
+
 REMARQUE: il est possible que malgré l'installation des VMware Tools, un message continue à vous indiquer que ceux-ci ne sont pas installés. Si lors du clic droit sur la machine, dans _SE invité_, il vous propose de _démonter les VMware Tools_, c'est que l'installation s'est correctement déroulé malgré le message d'erreur affiché. 
 </summary> 
 
@@ -407,6 +408,7 @@ La machine s'ouvrira alors dans VMWare.
 
 - Sur Windows, appuyez sur les touches CTRL + ALT + Suppr 
 - Sur Mac : appuyez sur Control + option + suppr
+
 REMARQUE: Une fois que vous arrivez sur la page de login, vous pouvez fermer la machine ouverte dans VMWare et revenir dans la VM ouverte dans ESXi sur votre navigateur.
 Entrez votre mot de passe créé lors de l'installation du serveur.
 </summary> 
@@ -703,8 +705,8 @@ Il faudra également installer une VM Windows qui servira de poste client, et un
 <summary>
 3.1.2 Suivez les mêmes étapes que pour la VM précédentes en prenant l'iso correspondant dans le datastore iso.
 
-REMARQUE: Nous créons bien des VM client mais les iso qui nous ont été fournis sont des iso de server.
-Ne soyez donc pas étonnées de voir des images de serveurs dans les captures suivantes. 
+REMARQUE: Nous créons bien des VM client mais les iso qui nous ont été fournis sont des iso de serveur.
+Ne soyez donc pas étonnés de voir des images de serveurs dans les captures suivantes. 
 </summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c57fc3a4-199d-447b-bd76-2cd18ff50668)
