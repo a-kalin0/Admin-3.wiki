@@ -121,8 +121,8 @@ doit être écrite et disponible sur votre repository.
 </details>
 
 <details>
-<summary>Tout d’abord, vous allez créer des “Organizational Units” (OU), qui sont comme des “répertoires” d’objets, avec une structure hiérarchique (une OU peut contenir soit des objets, soit d’autres OUs).
-Créez donc trois nouvelles OU :
+<summary>
+Créez trois nouvelles “Organizational Units” (OU) :
 utilisateurs - groupes
 ordinateurs</summary>
 
@@ -133,7 +133,7 @@ ordinateurs</summary>
 </details>
 
 <details>
-<summary>On voit bien nos 3OU nouvellement créé</summary>
+<summary>On voit bien nos 3 OU nouvellement créés</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f3ac4603-a39b-432c-a5e0-55e3d0a2a8f4)
 
