@@ -113,6 +113,41 @@ doit être écrite et disponible sur votre repository.
 
 ## Démarche à suivre 
 
+<details>
+<summary>Dans le Server Manager de votre serveur Windows, depuis le menu “Tools,  ouvrez la console “Active Directory Users and Computer”.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d73df41a-b8c0-4940-88f7-63fb08024bde)
+
+</details>
+
+<details>
+<summary>Tout d’abord, vous allez créer des “Organizational Units” (OU), qui sont comme des “répertoires” d’objets, avec une structure hiérarchique (une OU peut contenir soit des objets, soit d’autres OUs).
+Créez donc trois nouvelles OU :
+utilisateurs - groupes
+ordinateurs</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/401f99bd-1aa9-4aa7-b648-b6a91c7e2a5d)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/71d9d917-8d77-4414-920e-0fda96d30497)
+
+</details>
+
+<details>
+<summary>On voit bien nos 3OU nouvellement créé</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f3ac4603-a39b-432c-a5e0-55e3d0a2a8f4)
+
+</details>
+
+<details>
+<summary>Créez ensuite un utilisateur à votre nom dans l’OU utilisateurs</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ff49ac1a-462b-45b7-a9ee-e0ca3bfaaefc)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/33b3ee7c-bc07-4bbd-8995-2758a412d977)
+
+</details>
+
 
 
 ## Sources
