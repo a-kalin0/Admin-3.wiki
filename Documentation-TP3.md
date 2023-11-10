@@ -172,5 +172,26 @@ ordinateurs</summary>
 
 </details>
 
+<details>
+<summary>Cliquez sur "advanced"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/4fb7dec7-b2c5-4318-b011-9fc77991ca1b)
+
+</details>
+
+<details>
+<summary>Tapez le nom de votre groupe (étudiants dans notre cas) dans le champs situé à coté de starts with.
+Cliquez ensuite sur Find nowpuis sur OK</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f20b037f-2f79-47e9-87f3-c2b39d25fe5c)
+
+</details>
+
+<details>
+<summary>Vous devrez voir ce message de confirmation apparaitre à l'écran</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/b46852cd-af5c-45a0-8b0e-005ea4b145f3)
+
+</details>
 
 ## Sources
