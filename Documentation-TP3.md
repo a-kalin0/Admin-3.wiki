@@ -154,6 +154,13 @@ ordinateurs</summary>
 
 </details>
 
+<details>
+<summary>On créé un groupe “étudiants” dans l’OU groupes</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/16a512c9-d172-48bc-b098-5cb32155801a)
+
+</details>
+
 
 
 ## Sources
