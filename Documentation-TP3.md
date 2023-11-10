@@ -165,6 +165,12 @@ ordinateurs</summary>
 
 </details>
 
+<details>
+<summary>Ajoutez ensuite votre utilisateur dans le groupe “étudiants”.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/68003c8a-7097-4056-bcf7-b44c18788746)
+
+</details>
 
 
 ## Sources
