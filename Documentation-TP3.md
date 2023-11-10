@@ -67,6 +67,47 @@ automatiquement des comptes utilisateurs AD.
 tentatives de login erroné.
 • Sur base d’un CSV dont vous définissez et documentez la structure, modifier
 automatiquement des informations sur des comptes utilisateur.
+
+Automatisation 
+Une fois vos scripts réalisés, créez une tâche automatisée sur votre serveur pour que le 
+script de création des utilisateurs tourne automatiquement toutes les heures. Ce script devra 
+automatiquement récupérer le CSV à un emplacement défini par vos soins et créer les 
+utilisateurs définis par ce CSV.
+
+Ressources
+
+Python 
+• https://www.python-ldap.org/en/latest/index.html
+• https://blog.thomastoye.be/python-ldap-authentication-with-microsoft-active-directory46661bebc483
+• https://hub.packtpub.com/configuring-and-securing-python-ldap-applications-part-2/ 
+• https://pypi.org/project/pyad/
+PowerShell
+• https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server2008-R2-and-2008/ee617195(v=technet.10)
+• https://social.technet.microsoft.com/wiki/contents/articles/12031.active-directorypowershell-ad-module-properties.aspx
+• https://openclassrooms.com/fr/courses/6344196-planifiez-vos-taches-avec-des-script 
+s-powershell-sur-windows-server/6527998-automatisez-la-configuration-d-active-dire 
+ctory-avec-powershell
+• https://www.it-connect.fr/cours/administrer-active-directory-avec-powershell/
+Exemples
+Vous pouvez trouver deux exemples de scripts ici : https://github.com/shalin-ephec/admin3t/tree/master
+
+5. Délivrables
+
+Configuration AD
+Sur le wiki de votre Github, documentez les étapes de configuration de votre Active 
+Directory. Le document fourni doit permettre à un informaticien débutant de recréer la 
+même infrastructure que vous sans autre ressource que votre document. 
+Scripts
+- Chaque script doit être disponible sur votre repository Github. Le code doit être 
+conforme aux bonnes pratiques vues dans vos cours de programmation (propreté, 
+nommage des variables, commentaires, ...).
+- Si des aides à la programmation ont été utilisées, référencez-le explicitement et 
+détaillez cet usage. 
+- L’utilisation de chacun de vos scripts et des fichiers CSV d’input doit être clairement 
+documentée dans des procédures sur votre Wiki 
+- Une procédure pour créer de nouveaux utilisateurs en utilisant le script automatisé
+doit être écrite et disponible sur votre repository.
+
 ```
 # Documentation  
 
