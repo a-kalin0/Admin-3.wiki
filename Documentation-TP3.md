@@ -197,45 +197,50 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 </details>
 
 <details>
-<summary>Configurez lui le serveur AD comme serveur DNS</summary>
+<summary>
+Configurez lui le serveur AD comme serveur DNS
+</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/289b7a02-f5f7-424e-96e7-1cbb65d352d8)
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/a45191ac-bb20-4c0a-ad14-5b3b1cf69f3c)
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7b573e02-f616-4b7e-b907-0e541b5b72c7)
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/51885f82-d55a-4436-a0cc-d6094ee9f1b2)
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/96c69e45-59fd-4c70-bafc-748bf5f02ac1)
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/33a44b12-f000-4bce-b6bf-35c29d558163)
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/10651355-5211-441a-8191-929cbbc79c70)
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/d8308596-41eb-4ee6-925b-bafbf4bb2086)
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/413cbbeb-e013-440e-9817-6378c87c4236)
-
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/5d5e3705-8575-4849-a3db-2afbb4b0b154)
 </details>
 
 <details>
-<summary>Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur.</summary>
+<summary>
+Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur
+</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/bf36bd99-b5c7-4cc0-9bd1-ac3500196b51)
-
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/d935e005-f700-4bc0-8a7f-8c1238ede1d0)
 </details>
 
 <details>
-<summary>Allez dans le menu domain controller</summary>
+<summary>
+Allez dans le menu "domain controller"
+</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3ea2ea48-cb07-4b71-9d08-e377087e4281)
-
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/f29a7f2e-4af8-4885-a5aa-a1975df3cb39)
 </details>
 
 <details>
-<summary>Faite un glisser-déposer du "computer" vers l'OU "ordinateurs</summary>
+<summary>
+Faite un glisser déposer du "computer" vers l'OU "ordinateurs et cliquez sur 'Yes' pour confirmer
+</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/77e13b67-d0ce-4c96-b2b7-706859fb90d4)
-
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4dacad4d-0848-4ef2-b57e-475b9b0bc94d)
 </details>
 
 <details>
-<summary>Vous pouvez constater que le serveur AD a bein été déplacé dans l'OU computer"</summary>
+<summary>
+Vous pouvez constater que le serveur AD a bien été déplacé dans l'OU "computer"
+</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/43a0d6ea-d909-4974-8262-897a3400d3b6)
-
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c86285ee-1667-4b8b-9fe1-953afb58ddc0)
 </details>
 ## Sources
