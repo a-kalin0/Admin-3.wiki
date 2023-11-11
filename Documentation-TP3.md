@@ -141,12 +141,4 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c86285ee-1667-4b8b-9fe1-953afb58ddc0)
 </details>
 
-<details>
-<summary>
-1.15 Pour vérifier que l'on sait se connecter sur le poste client avec le compte d’administrateur de domaine, allez sur le serveur windows et choisissez un autre utilisateur et mettez le compte OU utilisateur créé précédemment ainsi que son mdp. (du point 1.4)
-En effet, ce dernier est normalement administrateur sur toutes les machines ajoutées au domaine. 
-</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c63970e9-06bd-4701-bff4-ded6f361422d)
-</details>
 ## Sources
