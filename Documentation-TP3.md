@@ -196,4 +196,46 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 
 </details>
 
+<details>
+<summary>Configurez lui le serveur AD comme serveur DNS</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/289b7a02-f5f7-424e-96e7-1cbb65d352d8)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7b573e02-f616-4b7e-b907-0e541b5b72c7)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/96c69e45-59fd-4c70-bafc-748bf5f02ac1)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/10651355-5211-441a-8191-929cbbc79c70)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/413cbbeb-e013-440e-9817-6378c87c4236)
+
+</details>
+
+<details>
+<summary>Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/bf36bd99-b5c7-4cc0-9bd1-ac3500196b51)
+
+</details>
+
+<details>
+<summary>Allez dans le menu domain controller</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3ea2ea48-cb07-4b71-9d08-e377087e4281)
+
+</details>
+
+<details>
+<summary>Faite un glisser-déposer du "computer" vers l'OU "ordinateurs</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/77e13b67-d0ce-4c96-b2b7-706859fb90d4)
+
+</details>
+
+<details>
+<summary>Vous pouvez constater que le serveur AD a bein été déplacé dans l'OU computer"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/43a0d6ea-d909-4974-8262-897a3400d3b6)
+
+</details>
 ## Sources
