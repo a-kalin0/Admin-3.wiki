@@ -111,7 +111,9 @@ doit être écrite et disponible sur votre repository.
 ```
 # Documentation  
 
-## Démarche à suivre 
+## Démarche à suivre
+
+### 1. Gestion de l’AD avec la console ADUC
 
 <details>
 <summary>Dans le Server Manager de votre serveur Windows, depuis le menu “Tools,  ouvrez la console “Active Directory Users and Computer”.</summary>
