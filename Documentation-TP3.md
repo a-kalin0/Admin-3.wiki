@@ -151,5 +151,13 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/12785c22-31d6-4fa0-a28a-346cd823ac6e)
 </details>
 
+<details>
+<summary>
+1.16
+</summary>
+
+
+</details>
+
 
 ## Sources
