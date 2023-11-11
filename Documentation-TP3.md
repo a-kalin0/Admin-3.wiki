@@ -141,4 +141,15 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c86285ee-1667-4b8b-9fe1-953afb58ddc0)
 </details>
 
+<details>
+<summary>
+1.15 pour pouvoir déverrouiller le compte, allez sur le serveur Windows dans l'OU utilisateur --> click droit "Properties" --> Dans l'onglet "account" --> cocher la case "unlock account". cliquez ensuite sur "apply"
+</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9fc716d8-3440-4446-994a-cc7828e9d19e)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/12785c22-31d6-4fa0-a28a-346cd823ac6e)
+</details>
+
+
 ## Sources
