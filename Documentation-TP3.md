@@ -98,15 +98,6 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 1.10 Configurez lui le serveur AD comme serveur DNS
 </summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/a45191ac-bb20-4c0a-ad14-5b3b1cf69f3c)
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/51885f82-d55a-4436-a0cc-d6094ee9f1b2)
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/33a44b12-f000-4bce-b6bf-35c29d558163)
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/d8308596-41eb-4ee6-925b-bafbf4bb2086)
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/5d5e3705-8575-4849-a3db-2afbb4b0b154)
 </details>
 
 <details>
@@ -114,49 +105,18 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 1.11 Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur
 </summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/d935e005-f700-4bc0-8a7f-8c1238ede1d0)
-</details>
-
-<details>
-<summary>
-1.12 Allez dans le menu "domain controller"
-</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/f29a7f2e-4af8-4885-a5aa-a1975df3cb39)
-</details>
-
-<details>
-<summary>
-1.13 Faite un glisser déposer du "computer" vers l'OU "ordinateurs et cliquez sur 'Yes' pour confirmer
-</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4dacad4d-0848-4ef2-b57e-475b9b0bc94d)
 </details>
 
 <details>
 <summary>
 1.14 Vous pouvez constater que le serveur AD a bien été déplacé dans l'OU "computer"
 </summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c86285ee-1667-4b8b-9fe1-953afb58ddc0)
-</details>
-
-<details>
-<summary>
-1.15 pour pouvoir déverrouiller le compte, allez sur le serveur Windows dans l'OU utilisateur --> click droit "Properties" --> Dans l'onglet "account" --> cocher la case "unlock account". cliquez ensuite sur "apply"
-</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9fc716d8-3440-4446-994a-cc7828e9d19e)
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/12785c22-31d6-4fa0-a28a-346cd823ac6e)
 </details>
 
 <details>
 <summary>
 1.16
 </summary>
-
-
 </details>
 
 
