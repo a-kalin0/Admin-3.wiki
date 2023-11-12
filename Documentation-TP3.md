@@ -107,17 +107,7 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 
 </details>
 
-<details>
-<summary>
-1.14 Vous pouvez constater que le serveur AD a bien été déplacé dans l'OU "computer"
-</summary>
-</details>
 
-<details>
-<summary>
-1.16
-</summary>
-</details>
 
 
 ## Sources
