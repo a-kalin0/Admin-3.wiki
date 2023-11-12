@@ -8,7 +8,7 @@ Dans ce troisième laboratoire, nous allons explorer le service Active Directory
 
 # Documentation  
 
-## Démarche à suivre
+## Marche à suivre
 
 ### 2. Gestion de l’AD avec la console ADUC
 
