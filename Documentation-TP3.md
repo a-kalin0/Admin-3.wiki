@@ -178,12 +178,37 @@ Cliquez sur ok et puis sur restart now
 
 <details>
 <summary>
-1.11 Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur
+1.11 Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur. Déplacez le dans l'OU "ordinateurs"
 </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/04d07bc9-a818-4633-ab0e-776d3c409ffb)
+
+Pour cela, faites un click droit sur move
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/584f468e-1453-4e39-bf10-5015354653ad)
+
+Cliquez sur l'OU ordinateurs et sur OK poru valider le déplacment.
 
 </details>
 
+<details>
+<summary>
+1.12 Vérifiez que vous savez vous connecter sur ce poste client avec votre compte d’administrateur de domaine : ce dernier est normalement administrateur sur toutes les machines ajoutées au domaine.
+</summary>
 
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5cd8cf90-7fc0-4673-bcfb-79dbf5359560)
+
+Pour cela retournez ensuite sur le client et cliquez sur "other user" qui est apparu.
+Dans le champs user name, mettez celui affiché lors de la connexion sur le serveur.
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/296704c1-3049-4a63-9ba5-3d677194f84f)
+
+Mettez ensuite votre mdp du serveur
+
+
+
+
+</details>
 
 
 ## Sources
