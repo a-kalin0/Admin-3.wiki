@@ -364,6 +364,24 @@ Ce n'est pas necessaire dans notre cas.
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e648fb6d-5146-4de3-9f08-8189215ed554)
 
+8) Allez dans computer Configuration --> Administrative Template--> Windows component (seconde capture écran) --> Remote Desktop Services -->Remote Destop Session Host --> Connections --> Allow users to connect remotely by using Remote Desktop Services
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2826f87a-7cd0-44c9-b359-d4a14baaf149)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7da0406e-7487-4ae8-8911-27229878939f)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2b8abae9-fdf6-42a7-90df-7141dc3b967a)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/511ac0ee-c5b4-4cf2-96ce-a31bb67aff3c)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/64484734-60cb-494f-b243-a4180b53a37e)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/fee86bfb-a1e5-43b0-b102-109ebebce438)
+
+9) Activez le paramètre en cochant enable puis sur Apply
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3cf75047-1625-4b40-a4e8-e77aed9496e0)
+
 
 </details>
 
