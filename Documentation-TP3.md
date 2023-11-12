@@ -316,6 +316,24 @@ Appuyez sur Apply --> OK
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/0234e610-0698-41d0-b4f0-57e9fbeecb1b)
 
+Passez ensuite sur le Client et allez dans la console (CMD dans al barre de recherche)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c04fa817-7b0f-4239-ab50-abcd038742aa)
+
+Tapez la commande suivante afin de vérifier que les GPO aient bien été appliqués:
+w32tm /query /status
+Ici, nous constatons que les 2 machines ne sont pas synchronisées
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/32a0655a-d5d8-4535-a06d-317936b5bf70)
+
+</details>
+
+<details>
+<summary>
+3.3 Nous allons maintenant configurer le Domain Controller et le poste client qfin qu'ils soient joignables en RDP depuis le poste utilisateur personnel à travers le VPN.
+</summary>
+
+
 
 </details>
 
