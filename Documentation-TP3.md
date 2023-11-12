@@ -95,8 +95,10 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 
 <details>
 <summary>
-1.10 Configurez lui le serveur AD comme serveur DNS
+1.10 Sur la machine serveur --> server manager -->DHCP--> dhcp manager
 </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5691885a-9277-436d-8f7e-eb712a78fdcf)
 
 </details>
 
