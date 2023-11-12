@@ -236,6 +236,26 @@ Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Li
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/315406ad-a83b-44ff-9855-5eb949e4df5b)
 
+6) Ensuite cliquez successivement sur Computer Configuration--> Polities --> Administrative Templates -->System--> sclller vers le bas jusque Windows Time Services --> Time Providers --> Configure Windows NTP Client
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/78425bec-fc4d-457c-b00d-f4a7775146b5)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/048512aa-9fc8-4ac4-b2f1-9f703237b796)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/8f889e88-11ea-4795-83ae-2507e08c527e)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e5c72bc9-308c-4c29-a87a-6c5118acf835)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/87e4838b-d0c1-45f4-8aeb-b0a83d759ac5)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9e0af2a4-84fd-4ea6-aebf-42212bfa8a70)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a071ad92-19cc-4601-8637-6bb0bd712633)
+
+7) Cochez l'option enabled afin d'activer le client NTP et laissez les valeurs par défaut et appyez sur Apply puis OK
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3ce99a98-4e08-4284-a7c9-2a788e488029)
+
 
 </details>
 
