@@ -333,6 +333,36 @@ Ici, nous constatons que les 2 machines ne sont pas synchronisées
 3.3 Nous allons maintenant configurer le Domain Controller et le poste client qfin qu'ils soient joignables en RDP depuis le poste utilisateur personnel à travers le VPN.
 </summary>
 
+1) Allez dans les paramètres de l'ordinateur dans menu Windows --> settings
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/aa4f4572-d3c3-4a92-b3fb-c5d9b4523fe9)
+
+2) Allez dans system
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ff87e55e-f30a-4acb-b7b7-52d22bd46c45)
+
+3) Descendez ensuite dans le menu de gauche jusqu'à Remote Deskop et cliquez dessus
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/0acf6e24-4ce0-4739-b5ea-9ddd4a80d329)
+
+4) Mettez le sur ON et confirmez le choix dans le pop up
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/dda4e7d1-d0a7-4f87-9deb-f233ba28e985)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2cb168e7-1fe5-4bb4-8aef-6fe1636fd1bc)
+
+5) Vous voyez dans les paramètres que le remote Deskop est maintenant activé sur le serveur.
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/4682df4f-de4c-4599-9d68-d72e85ade6c3)
+
+6) Nous pouvons paramétrez plus d'utiliseurs autorisés à se connecté si nous le souhaitons en cliquant sur User Account - Select user can remotely access this PC
+Ce n'est pas necessaire dans notre cas.
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/cbfa9436-d3c3-4282-bc37-d4282a4ccd39)
+
+7) Afin de configurer les paramètres de groupes locaux, allez dans la barre de recherche et tapez gpedit.msc
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e648fb6d-5146-4de3-9f08-8189215ed554)
 
 
 </details>
