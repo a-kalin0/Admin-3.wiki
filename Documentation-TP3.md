@@ -10,10 +10,10 @@ Dans ce troisième laboratoire, nous allons explorer le service Active Directory
 
 ## Démarche à suivre
 
-### 1. Gestion de l’AD avec la console ADUC
+### 2. Gestion de l’AD avec la console ADUC
 
 <details>
-<summary>1.1 Dans le Server Manager de votre serveur Windows, depuis le menu “Tools,  ouvrez la console “Active Directory Users and Computer”.</summary>
+<summary>2.1 Dans le Server Manager de votre serveur Windows, depuis le menu “Tools,  ouvrez la console “Active Directory Users and Computer”.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d73df41a-b8c0-4940-88f7-63fb08024bde)
 
@@ -21,7 +21,7 @@ Dans ce troisième laboratoire, nous allons explorer le service Active Directory
 
 <details>
 <summary>
-1.2 Créez trois nouvelles “Organizational Units” (OU) :
+2.2 Créez trois nouvelles “Organizational Units” (OU) :
 utilisateurs - groupes
 ordinateurs</summary>
 
@@ -32,14 +32,14 @@ ordinateurs</summary>
 </details>
 
 <details>
-<summary>1.3 On voit bien nos 3 OU nouvellement créés</summary>
+<summary>2.3 On voit bien nos 3 OU nouvellement créés</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f3ac4603-a39b-432c-a5e0-55e3d0a2a8f4)
 
 </details>
 
 <details>
-<summary>1.4 Créez ensuite un utilisateur à votre nom dans l’OU utilisateurs</summary>
+<summary>2.4 Créez ensuite un utilisateur à votre nom dans l’OU utilisateurs</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ff49ac1a-462b-45b7-a9ee-e0ca3bfaaefc)
 
@@ -54,7 +54,7 @@ ordinateurs</summary>
 </details>
 
 <details>
-<summary>1.5 On créé un groupe “étudiants” dans l’OU groupes</summary>
+<summary>2.5 On créé un groupe “étudiants” dans l’OU groupes</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/16a512c9-d172-48bc-b098-5cb32155801a)
 
@@ -65,21 +65,21 @@ ordinateurs</summary>
 </details>
 
 <details>
-<summary>1.6 Ajoutez ensuite votre utilisateur dans le groupe “étudiants”.</summary>
+<summary>2.6 Ajoutez ensuite votre utilisateur dans le groupe “étudiants”.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/68003c8a-7097-4056-bcf7-b44c18788746)
 
 </details>
 
 <details>
-<summary>1.7 Cliquez sur "advanced"</summary>
+<summary>2.7 Cliquez sur "advanced"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/4fb7dec7-b2c5-4318-b011-9fc77991ca1b)
 
 </details>
 
 <details>
-<summary>1.8 Tapez le nom de votre groupe (étudiants dans notre cas) dans le champs situé à coté de starts with.
+<summary>2.8 Tapez le nom de votre groupe (étudiants dans notre cas) dans le champs situé à coté de starts with.
 Cliquez ensuite sur Find nowpuis sur OK</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f20b037f-2f79-47e9-87f3-c2b39d25fe5c)
@@ -87,7 +87,7 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 </details>
 
 <details>
-<summary>1.9 Vous devrez voir ce message de confirmation apparaitre à l'écran</summary>
+<summary>2.9 Vous devrez voir ce message de confirmation apparaitre à l'écran</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/b46852cd-af5c-45a0-8b0e-005ea4b145f3)
 
@@ -95,7 +95,7 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 
 <details>
 <summary>
-1.10 Configurez lui le serveur AD comme serveur DNS
+2.10 Configurez lui le serveur AD comme serveur DNS
 </summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5691885a-9277-436d-8f7e-eb712a78fdcf)
@@ -178,7 +178,7 @@ Cliquez sur ok et puis sur restart now
 
 <details>
 <summary>
-1.11 Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur. Déplacez le dans l'OU "ordinateurs"
+2.11 Vous devriez alors pouvoir le retrouver dans la console ADUC du serveur. Déplacez le dans l'OU "ordinateurs"
 </summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/04d07bc9-a818-4633-ab0e-776d3c409ffb)
@@ -193,7 +193,7 @@ Cliquez sur l'OU ordinateurs et sur OK poru valider le déplacment.
 
 <details>
 <summary>
-1.12 Vérifiez que vous savez vous connecter sur ce poste client avec votre compte d’administrateur de domaine : ce dernier est normalement administrateur sur toutes les machines ajoutées au domaine.
+2.12 Vérifiez que vous savez vous connecter sur ce poste client avec votre compte d’administrateur de domaine : ce dernier est normalement administrateur sur toutes les machines ajoutées au domaine.
 </summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5cd8cf90-7fc0-4673-bcfb-79dbf5359560)
@@ -205,10 +205,21 @@ Dans le champs user name, mettez celui affiché lors de la connexion sur le serv
 
 Mettez ensuite votre mdp du serveur
 
+</details>
 
+### 3. Gestion de domaine
+
+<details>
+<summary>
+3.1 A l’aide des GPO, mettez en place une stratégie unifiée pour les paramètres NTP et
+pour une politique de complexité de mots de passe.
+</summary>
+
+1) Tappez "gpmc.msc" dans la barre de recherche du serveur et clquez sur  le document Bash "gpmc.msc"
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6a791a27-bb52-4816-9180-018ca4f72b9b)
 
 
 </details>
-
 
 ## Sources
