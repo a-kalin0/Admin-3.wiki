@@ -211,8 +211,7 @@ Mettez ensuite votre mdp du serveur
 
 <details>
 <summary>
-3.1 A l’aide des GPO, mettez en place une stratégie unifiée pour les paramètres NTP et
-pour une politique de complexité de mots de passe.
+3.1 A l’aide des GPO, mettez en place une stratégie unifiée pour les paramètres NTP.
 </summary>
 
 1) Tappez "gpmc.msc" dans la barre de recherche du serveur et clquez sur  le document Bash "gpmc.msc"
@@ -263,6 +262,38 @@ Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Li
 9) Cliquez ensuite la GPO créé (GPO groupes)
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/1bb99e62-5163-4275-98cd-daf3baec8180)
+
+
+</details>
+
+<details>
+<summary>
+3.2 On va maintenant mettre en place une stratégie unifiée pour la politique de complexité de mots de passe.
+</summary>
+
+1) Recliquez sur Edit sur la GPO groupe d'une des OU. La modification sera faites également sur les autres GPO liés.
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/338c00cf-e680-4fc3-be6e-f5e0cf9563a9)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/67ceb507-7f5b-4738-89e5-9c662cf7451b)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/242c18c0-a730-43c4-b609-6a058997abec)
+
+2) Cette fois, cliquez sur Windows setting
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7f7f3173-4841-4a04-a36c-f73d54c7c83e)
+
+3) Allez dans Security Settings
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6244f48c-d0c5-4e11-b4c6-73f4be09e4dc)
+
+4) Ensuite, cliquez sur Account Policies
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d905bc93-ac19-4848-8fda-9a84a6ac82a8)
+
+5) Allez dans Password Potlicy
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/03c0a4f5-5832-4f5b-ab05-c3c27144c993)
 
 
 </details>
