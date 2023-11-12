@@ -130,7 +130,49 @@ Définir le temps de prêt d'une adresse ip
 
 Cliquez sur finish
 
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/9d6ba9d2-85b3-4051-8f3c-3331b902d505)
 
+Ensuite, retournez sur le client et cliquez sur Non afin de ne pas partager les infos du client avec le réseau.
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/30bd5ef8-ce9d-495c-813f-3c5c303f9105)
+
+Dans la console (tapez cmd dans la barre de recherche), on voit bien que le client a reçu une adresse ip par dhcp et qu'il est dans le même domaine en tapant la commande ipconfig /all
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/b7446c79-b3cc-4329-a85b-29d945a840fa)
+
+Pour ajouter le client au domaine, allez dans l'explorateur de fichier, et cliquez sur le menu de droite sur "this pc"--> Properties
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e6fd8235-8ea0-4442-9aba-78f3a872fe0c)
+
+Descendre en bas à droite et renommez le pc en cliquant sur Rename this PC (advanced)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/d8569c09-af11-45b5-8a87-60917fd6ed95)
+
+Mettez lui un nom et cliquez sur Change
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/1f1d75c6-2018-4730-9ad7-c5fcc156f6b6)
+
+Cochez l'option Domain et renseignez-y votre nom de domaine (dans notre cas, 3TL2-7.lab)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c008372f-c39e-4398-9cf7-eab544907819)
+
+Dans le champs User name, mentionnez bien le  User logon name du user de l'OU qui a été crée auparavant et non le fullname
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/96c1cebb-8eed-4c64-84a9-38e7383a22fa)
+
+Sinon, vous aurez le message d'erreur suivant
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ecb49221-64a8-4f87-80c8-aee21ae8c925)
+
+Une fois le bon user logon name utilisé vous aurez la page suivante
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c679bc6f-b0b5-40d2-b7c9-95c296a1a07a)
+
+Cliquez sur ok et puis sur restart now
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/4ec53cb6-2cf2-4fa1-9ca3-1914c33b4921)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/606c5142-4413-4dd6-873b-2d50a5959bae)
 
 </details>
 
