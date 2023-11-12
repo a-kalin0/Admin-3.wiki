@@ -219,6 +219,23 @@ pour une politique de complexité de mots de passe.
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6a791a27-bb52-4816-9180-018ca4f72b9b)
 
+2) Déroulez le menu Forest : 3TL2-7.lab, déroulez le sous-menu Domain, puis déroulez 3TL2-7.lab
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2b9b9bf0-971c-43e2-b965-062a94fa92fa)
+
+3) Faites un clic droit sur les OU que vous avez créé précédemment.
+Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Link it there
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a88624ed-2ab3-42ce-9c5a-2df1abd52b43)
+
+4) Nommez le GPO que vous êtes en train de créer
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/93c83366-0e60-44c8-ac1c-3d62a11ab012)
+
+5) Elle apparait ensuite dans la liste de GPO
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/315406ad-a83b-44ff-9855-5eb949e4df5b)
+
 
 </details>
 
