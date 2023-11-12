@@ -95,10 +95,42 @@ Cliquez ensuite sur Find nowpuis sur OK</summary>
 
 <details>
 <summary>
-1.10 Sur la machine serveur --> server manager -->DHCP--> dhcp manager
+1.10 Configurez lui le serveur AD comme serveur DNS
 </summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5691885a-9277-436d-8f7e-eb712a78fdcf)
+
+Sur la machine serveur --> server manager -->DHCP--> dhcp manager
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5a83d3ed-747b-4d3b-b4a8-5e0f2245cd0b)
+
+Double-cliquez sur ipv4 dans le menu de gauche
+
+Cliquez sur new scope
+
+Suivez les indications affichées à l'écran
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/663dbd64-bc46-4f7b-8fed-cd91c7aea060)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e8b841db-5d4a-4f38-96c4-9d0cf199b6ba)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3d9bf8ed-8d0a-479e-800a-0ba5f2f3ed35)
+
+Définir la plage d'adresse
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/1e245242-6d5f-4f15-a4b4-d5ace812ffa1)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6c5f6f6a-553a-4ac3-9f30-c8e7f9d13208)
+
+Définir le temps de prêt d'une adresse ip
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/210dc614-0040-4057-a0bb-db2816b91528)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/fdb32a17-ae76-4735-9e24-74392543f3bd)
+
+Cliquez sur finish
+
+
 
 </details>
 
