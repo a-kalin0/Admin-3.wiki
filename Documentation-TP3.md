@@ -256,6 +256,14 @@ Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Li
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3ce99a98-4e08-4284-a7c9-2a788e488029)
 
+8) Pour les OU ordinateurs et utilisateurs, vous pouvez les liez au GPO nouvellement créé (dans notre cas, GPO groupes) en faisant un clic droit sur chaque OU et en cliquant sur Link an Existing GPO
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f556ec05-c177-457d-b0ea-0c08a4d6838a)
+
+9) Cliquez ensuite la GPO créé (GPO groupes)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/1bb99e62-5163-4275-98cd-daf3baec8180)
+
 
 </details>
 
