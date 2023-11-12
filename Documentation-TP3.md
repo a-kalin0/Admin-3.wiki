@@ -295,6 +295,17 @@ Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Li
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/03c0a4f5-5832-4f5b-ab05-c3c27144c993)
 
+6) Vous pouvez chosir les paramètres d'appliquez à votre meilleure convenance.
+Pour notre part, nous avons choisis d'appliquer les  paramètres suivants:
+
+la taille minimum du mot de passe
+cliquez sur Minimum password legth--> cochez Define this polity settings --> ensuite choisissez le nombre de caractère souhaités
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/68ffa1cd-4115-4000-8c15-bb3600391609)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/35adaa52-87db-46d5-a11d-3f25ec4b2669)
+
+
 
 </details>
 
