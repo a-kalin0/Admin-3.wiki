@@ -305,6 +305,16 @@ cliquez sur Minimum password legth--> cochez Define this polity settings --> ens
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/35adaa52-87db-46d5-a11d-3f25ec4b2669)
 
+Ensuite, nous avons modifier les exigences de complexité du mot de passe (Password must meet complexity requirements)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/36ef22a5-7250-4714-8e8e-b4353663bb44)
+
+Cliquez également sur Define this polity settings --> cochez enable,vous applliquerez alors les règles prédéfinis dans le sous-menu explain.
+Appuyez sur Apply --> OK
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7b33fed0-88e4-4aaa-b28b-ad2040d743ce)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114411228/0234e610-0698-41d0-b4f0-57e9fbeecb1b)
 
 
 </details>
