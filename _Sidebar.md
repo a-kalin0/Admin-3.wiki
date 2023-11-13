@@ -32,6 +32,7 @@
    - [3. Gestion de domaine](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#3-gestion-de-domaine)
    - [4. Scripting](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#4-scripting)
    - [5. Automatisation](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#5-automatisation)
+   - [6. Bibliographie](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#sources)
 - [TP4](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP4)
 - [TP5](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5)
 - [TP6](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP6)
