@@ -395,6 +395,10 @@ Ce n'est pas necessaire dans notre cas.
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/81334726-9da5-4797-8d5c-3b72981ed54d)
 
+Exemple de fichier CSV pour créer un compte utilisateur
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9f690cd0-0d5c-4d9d-9750-b00312daed06)
+
 </details>
 
 <details>
@@ -415,6 +419,11 @@ Ce n'est pas necessaire dans notre cas.
 <summary>4.4 Modification automatique des informations sur des comptes utilisateur.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3026b107-cc0c-499f-9846-66ee04ac42b6)
+
+Exemple de CSV pour modifier un compte utilisateur
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c9f761b0-6128-4b7b-86c6-3268ca8f51e6)
+
 </details>
 
 
