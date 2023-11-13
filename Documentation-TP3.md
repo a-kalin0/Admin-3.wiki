@@ -429,4 +429,71 @@ Exemple de CSV pour modifier un compte utilisateur
 
 ### 5. Automatisation
 
+<details>
+<summary>5.1 Pour pouvoir Automatisé nos scripts, nous allons créer une tâche automatisée en tapant "Task Scheduler"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/673f1e74-d599-4fcf-8823-c84be8a6ecf5)
+
+</details>
+
+<details>
+<summary>5.2 Aller sur "Create basic Task"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/bb07dc92-d908-43fd-8386-5ad4cdbacb6d)
+
+</details>
+
+<details>
+<summary>5.2 Donner un nom</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/881a4a5c-30bc-4478-885f-a9002655a0f4)
+
+</details>
+
+<details>
+<summary>5.3 Choisissez l'option 'Daily' pour qu'il s'enclenche chaque jour</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9a793ca4-9edc-46bd-b8d1-61b94069a00a)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/908a001c-965f-4cc5-a3fd-b9d709ffeea9)
+
+</details>
+
+<details>
+<summary>5.4 Dans Action "Start a program" et choisissez le chemin d'un de votre script</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/fb557c2c-0e02-4c65-9802-ea8c4c0440e8)
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/be16f2b8-5570-4617-9e5f-cc54eea38570)
+
+</details>
+
+<details>
+<summary>5.5 Vous pouvez maintenant sur "Finish"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/eb89822b-a6bc-4557-b603-4f61a8e82c30)
+
+</details>
+
+<details>
+<summary>5.6 Sur la tache que vous avez créer, faite un clique droit et cliquer sur "Properties"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c3efb190-9961-4109-9d1f-0ce7939ee129)
+
+</details>
+
+<details>
+<summary>5.7 Cliquer sur "Edit"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/baa80805-e2b2-4ac2-bd82-2a5670827e48)
+
+</details>
+
+<details>
+<summary>5.8 Changer la durée par "Indefinitely"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/fd31e4d1-6ae6-4c53-9527-982ff0d79418)
+
+</details>
+
 ## Sources
