@@ -10,6 +10,10 @@ Dans ce troisième laboratoire, nous allons explorer le service Active Directory
 
 ## Marche à suivre
 
+### 1. Prérequis
+
+
+
 ### 2. Gestion de l’AD avec la console ADUC
 
 <details>
@@ -382,7 +386,12 @@ Ce n'est pas necessaire dans notre cas.
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3cf75047-1625-4b40-a4e8-e77aed9496e0)
 
-
 </details>
+
+### 4. Scripting 
+
+
+
+### 5. Automatisation
 
 ## Sources
