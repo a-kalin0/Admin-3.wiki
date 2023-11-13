@@ -388,8 +388,34 @@ Ce n'est pas necessaire dans notre cas.
 
 </details>
 
-### 4. Scripting 
+### 4. Scripting
 
+<details>
+<summary>4.1 Création des comptes utilisateurs AD</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/81334726-9da5-4797-8d5c-3b72981ed54d)
+
+</details>
+
+<details>
+<summary>4.2 Désactivation des comptes utilisateurs AD</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/51a5e836-2a59-4dbd-a602-7c5dd4f567f5)
+
+</details>
+
+<details>
+<summary>4.3 Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4658eaa0-f9f9-405c-9aae-a08ea29ecd96)
+
+</details>
+
+<details>
+<summary>4.4 Modification automatique des informations sur des comptes utilisateur.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3026b107-cc0c-499f-9846-66ee04ac42b6)
+</details>
 
 
 ### 5. Automatisation
