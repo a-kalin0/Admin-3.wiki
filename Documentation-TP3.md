@@ -497,4 +497,6 @@ Exemple de CSV pour modifier un compte utilisateur
 
 </details>
 
+5.9. Refaites de même pour les 3 autres scripts 
+
 ## Sources
