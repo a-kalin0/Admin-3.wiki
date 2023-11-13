@@ -12,10 +12,8 @@ Dans ce troisième laboratoire, nous allons explorer le service Active Directory
 
 ### 1. Prérequis
 
-Pour ce laboratoire, assurez-vous d’avoir un serveur Windows configuré comme indiqué 
-dans le labo 2, ainsi qu’un poste Windows fonctionnel sur le même subnet. 
-Assurez-vous d’avoir également pris connaissance du document de présentation de l’Active 
-Directory rédigé par M. Batugowski, disponible sur le Moodle du cours. 
+Pour ce TP3, assurez-vous d’avoir un serveur Windows configuré comme indiqué dans le TP2, ainsi qu’un poste Windows fonctionnel sur le même subnet. 
+
 
 ### 2. Gestion de l’AD avec la console ADUC
 
