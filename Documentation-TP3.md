@@ -59,8 +59,69 @@ Pour ce faire, suivez les étapes suivantes:
 <details>
 <summary>1.5 Dans la console (tapez cmddans la barre de recheerche), on voit bien que le client a reçu une adresse ip par dhcp et qu'il est dans le même domaine en tapant la commande ipconfig /all </summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/71372332/70ac34f5-19e5-4eff-bc98-39c00bfa7e4d)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/8fce2895-cf48-4b98-a3e7-7f64e7520bb1)
 
+</details>
+
+1.6 Maintenant, nous allons ajouter le client au domaine afin que l'administrateur puisse prendre le contrôle du client par la suite.
+<details>
+<summary>1.6.1 Allez dans l'explorateur de fichier, et cliquez sur le menu de droite sur "this pc"--> properties</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/a2e6504f-42fe-4bc3-ac0c-47ada9fbbb3b)
+
+</details>
+
+<details>
+<summary>1.6.2 Descendre en bas à droite et renomez le pc en cliquant sur Rename this PC (advanced)</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/a9a6d7d3-f250-4724-8ee1-22401625567a)
+
+</details>
+
+<details>
+<summary>1.6.3 Mettez lui un nom et cliquez sur Change</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/4963eb97-4bb3-4daf-b17f-69a4b1678ea6)
+
+</details>
+
+<details>
+<summary>1.6.4 Cochez l'option Domain et renseignez-y votre nom de domaine (dans notre cas, 3TL2-7.lab)</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/9de37b1c-6347-4dd7-aa1f-573a496297df)
+
+</details>
+
+<details>
+<summary>1.6.5 ATTENTION : Dans le champs User name (image 1), mentionnez bien le <ins>User logon name du user de l'OU (image3)</ins></summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/90822647-21dc-4648-978a-a22d6d12b49e)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/c7843f39-de58-4bbc-a8a4-dbc5288c708f)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/a5961a6f-4038-446d-8bb2-15a2f155c8d8)
+</details>
+
+<details>
+<summary>sinon, vous aurez le message d'erreur suivant </summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/e83893c7-685f-4361-8df6-a78813139da0)
+</details>
+
+<details>
+<summary>1.6.6 Vous obtiendrez finalement le message de confirmation suivant :</summary> 
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/67cd5b44-d46b-4e45-8d5f-69a5a5d2f882)
+</details>
+
+<details>
+<summary>1.6.7 Le pop-up qui apparait vous annonce que le serveur va redémarrer afin d'appliquez les changements effectués, cliquez sur "ok"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/766eb4e5-a02e-4030-a48d-925149dad33c)
+</details>
+
+<details>
+<summary>1.6.8 Appyez sur "restart now" afin de redémarrer le serveur</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/4c3a0acd-a853-42de-8a6e-0466c65a4f35)
 </details>
 
 ### 2. Gestion de l’AD avec la console ADUC
