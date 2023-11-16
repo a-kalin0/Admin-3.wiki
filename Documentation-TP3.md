@@ -14,6 +14,54 @@ Dans ce troisième laboratoire, nous allons explorer le service Active Directory
 
 Pour ce TP3, assurez-vous d’avoir un serveur Windows configuré comme indiqué dans le TP2, ainsi qu’un poste Windows fonctionnel sur le même subnet. 
 
+REMARQUE : 
+Avant de commencer, assurez-vous d'avoir un pool DHCP fonctionnel.
+Pour ce faire, suivez les étapes suivantes: 
+
+<details>
+<summary>1.1 Allez sur le serveur dans le _server manager_ --> DHCP --> dhcp manager</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/90d30751-acf8-48c6-bde8-535281123a1f)
+
+</details>
+
+<details>
+<summary>1.2 Double-cliquez sur ipv4 ds le menu de gauche</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/6f4a8bd0-d1ab-4781-a250-0aedc7a7666c)
+
+</details>
+
+<details>
+<summary>1.3 Suivez les indications affichées à l'écran :</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/9dddd56a-73c2-409d-9414-95dbcefea389)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7da6a2d1-43df-41b2-8ed8-6ef6b6f8a145)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/a1cf846b-fde9-4442-935f-0b67ab91eaeb)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/2f1e9962-0f26-48b2-a4eb-2535e0a9ee8d)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/4d8b7e18-c6e8-40aa-939a-65e6a70af088)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/c40cb43d-2247-4a3c-b626-376592e0920b)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/2b7db3e9-1dc2-4ce4-a44e-9d687624fef6)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/fef6f6dc-3e05-4cd9-ad71-fea55b7d2028)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/a29e40e1-c6db-4eb9-a675-e34fcb4626d9)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/305cd236-d56f-4258-a9f7-4ef14debd696)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/07e4330f-f97e-45f3-a986-c00ee77ee7f5)
+
+</details>
+
+<details>
+<summary>1.4 Ensuite, retournez sur le client et cliquez sur _Non_ afin de ne pas partager les infos du client avec le réseau.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/b2c7f553-2b31-4687-9dfe-5623ade91f74)
+
+</details>
+
+<details>
+<summary>1.5 Dans la console (tapez cmddans la barre de recheerche), on voit bien que le client a reçu une adresse ip par dhcp et qu'il est dans le même domaine en tapant la commande ipconfig /all </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/70ac34f5-19e5-4eff-bc98-39c00bfa7e4d)
+
+</details>
 
 ### 2. Gestion de l’AD avec la console ADUC
 
