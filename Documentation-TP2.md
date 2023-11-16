@@ -458,12 +458,11 @@ Entrez votre mot de passe créé lors de l'installation du serveur.
 
 <details>
 <summary>
-2.19 Entrez l'adresse de votre subnet (disponible dans le plan d'adressage posté sur Moodle) dans le champs "IP adress" ainsi que son masque.
-Pour le champs Prefered server DNS mettez l'adresse IP de votre gateway et donnez le DNS de Google dans le champs Alternative DNS (8.8.8.8)
+2.19 Entrez l'adresse de votre subnet (disponible dans le plan d'adressage posté sur Moodle) dans le champs "IP adress" ainsi que son masque et sa gateway.
+Pour le champs Prefered server DNS, donnez la passerelle par défaut comme c'est lui qui jouera ce rôle ici.
 </summary> 
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/945584b7-013d-4348-b562-4026889e66e2)
-</details>
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/6cdd3f78-14bf-49ed-881c-9b348035340c)
 
 <details>
 <summary>
