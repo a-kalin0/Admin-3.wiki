@@ -548,6 +548,17 @@ Voici notre script également consultable sur notre repository:
 
 </details>
 
+<details>
+<summary>4.2 Sur base d’un CSV créé par nos soins  et dont la structure est documentée, nous avons désactivés
+automatiquement des comptes utilisateurs AD.</summary>
+
+Nous avons utilisé le même CSV. 
+
+Voici notre second script également consultable sur notre repository:
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7a5aa3b0-8efb-4674-86f7-7ee70063abc2)
+
+</details>
 ### 5. Automatisation
 
 <details>
