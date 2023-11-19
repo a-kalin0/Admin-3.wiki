@@ -558,7 +558,21 @@ Voici notre second script également consultable sur notre repository:
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7a5aa3b0-8efb-4674-86f7-7ee70063abc2)
 
+Nous lançons le script de la même façon que le premier.
 </details>
+
+<details>
+<summary>4.3 Sur base d’un CSV créé par nos soins  et dont la structure est documentée, nous avons débloqué facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné.</summary>
+
+Nous avons utilisé le même CSV. 
+
+Voici notre troisième script également consultable sur notre repository:
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7a9cefbc-2b27-4bbc-9d22-6fa39552c2e8)
+
+Nous lançons le script de la même façon que les 2 premiers.
+</details>
+
 ### 5. Automatisation
 
 <details>
