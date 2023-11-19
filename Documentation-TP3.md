@@ -301,7 +301,9 @@ Pour cela, faites un click droit sur move
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/584f468e-1453-4e39-bf10-5015354653ad)
 
-Cliquez sur l'OU ordinateurs et sur OK poru valider le déplacment.
+Cliquez sur l'OU ordinateurs et sur OK pour valider le déplacment.
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/29f04c99-f38c-42f5-9ecd-a47e981f2405)
 
 </details>
 
@@ -310,14 +312,15 @@ Cliquez sur l'OU ordinateurs et sur OK poru valider le déplacment.
 2.12 Vérifiez que vous savez vous connecter sur ce poste client avec votre compte d’administrateur de domaine : ce dernier est normalement administrateur sur toutes les machines ajoutées au domaine.
 </summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/5cd8cf90-7fc0-4673-bcfb-79dbf5359560)
+Retournez ensuite sur le client et cliquez sur "other user" qui est apparu.
 
-Pour cela retournez ensuite sur le client et cliquez sur "other user" qui est apparu.
-Dans le champs user name, mettez celui affiché lors de la connexion sur le serveur.
+Dans le champs user name, mettez celui affiché lors de la connexion sur le serveur (second screen).
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114411228/296704c1-3049-4a63-9ba5-3d677194f84f)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/fa947911-502f-4772-bfd0-090995deb987)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/b8493a0d-22ac-4542-90f2-3ecdea30b727)
 
-Mettez ensuite votre mdp du serveur
+Mettez ensuite votre mot de passe du serveur.
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/f9edcdf9-99ee-49c2-9b31-8c8b78940b6d)
 
 </details>
 
