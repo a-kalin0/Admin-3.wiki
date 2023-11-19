@@ -57,7 +57,7 @@ Pour ce faire, suivez les étapes suivantes:
 </details>
 
 <details>
-<summary>1.5 Dans la console (tapez cmddans la barre de recheerche), on voit bien que le client a reçu une adresse ip par dhcp et qu'il est dans le même domaine en tapant la commande ipconfig /all </summary>
+<summary>1.5 Dans la console (tapez cmd dans la barre de recherche), on voit bien que le client a reçu une adresse ip par dhcp et qu'il est dans le même domaine en tapant la commande ipconfig /all </summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/8fce2895-cf48-4b98-a3e7-7f64e7520bb1)
 
@@ -101,7 +101,7 @@ Pour ce faire, suivez les étapes suivantes:
 </details>
 
 <details>
-<summary>sinon, vous aurez le message d'erreur suivant </summary> 
+<summary>Sinon, vous aurez le message d'erreur suivant </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/e83893c7-685f-4361-8df6-a78813139da0)
 </details>
@@ -113,13 +113,13 @@ Pour ce faire, suivez les étapes suivantes:
 </details>
 
 <details>
-<summary>1.6.7 Le pop-up qui apparait vous annonce que le serveur va redémarrer afin d'appliquez les changements effectués, cliquez sur "ok"</summary>
+<summary>1.6.7 Le pop-up qui apparait vous annonce que le serveur va redémarrer afin d'appliquer les changements effectués, cliquez sur "ok"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/766eb4e5-a02e-4030-a48d-925149dad33c)
 </details>
 
 <details>
-<summary>1.6.8 Appyez sur "restart now" afin de redémarrer le serveur</summary>
+<summary>1.6.8 Appuyez sur "restart now" afin de redémarrer le serveur</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/4c3a0acd-a853-42de-8a6e-0466c65a4f35)
 </details>
