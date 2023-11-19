@@ -531,43 +531,22 @@ Ce n'est pas necessaire dans notre cas.
 </details>
 
 ### 4. Scripting
+Afin de faciliter les opérations de gestion des utilisateurs liées à l’Active Directory, nous avons créé et mis en œuvre des scripts permettant d’automatiser une série de tâches d’administration système.
+Les opérations à automatiser sont les suivantes :
 
 <details>
-<summary>4.1 Création des comptes utilisateurs AD</summary>
+<summary>4.1 Sur base d’un CSV créé par nos soins  et dont la structure est documentée, nous avons créé
+automatiquement des comptes utilisateurs Active Directory.</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/81334726-9da5-4797-8d5c-3b72981ed54d)
+Voici le CSV utilisé : 
 
-Exemple de fichier CSV pour créer un compte utilisateur
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/675676e8-10fd-46b1-b8e0-a0d654574b7d)
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/9f690cd0-0d5c-4d9d-9750-b00312daed06)
+Voici notre script également consultable sur notre repository:
 
-</details>
-
-<details>
-<summary>4.2 Désactivation des comptes utilisateurs AD</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/51a5e836-2a59-4dbd-a602-7c5dd4f567f5)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/e46f4d1f-6d6e-4176-ac1b-2ad658f6d15e)
 
 </details>
-
-<details>
-<summary>4.3 Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4658eaa0-f9f9-405c-9aae-a08ea29ecd96)
-
-</details>
-
-<details>
-<summary>4.4 Modification automatique des informations sur des comptes utilisateur.</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/3026b107-cc0c-499f-9846-66ee04ac42b6)
-
-Exemple de CSV pour modifier un compte utilisateur
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/c9f761b0-6128-4b7b-86c6-3268ca8f51e6)
-
-</details>
-
 
 ### 5. Automatisation
 
