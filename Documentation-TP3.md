@@ -496,6 +496,38 @@ Ce n'est pas necessaire dans notre cas.
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3cf75047-1625-4b40-a4e8-e77aed9496e0)
 
+10) Sur votre pc personnel tapez "remote desktop" et cliquez sur "Connexion Bureau A distance"
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/cfaa8c40-4101-43c8-800c-f80e04090569)
+
+11) Sur ce menu, tapez l'adresse assigné au serveur windows
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/b3696258-c4a3-45bb-a1b8-8db0b3c6c2d2)
+
+12) Ensuite dans "nom d'utilisateur", tapez votre nom de session d'administrateur et connectez-vous
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/28f63f6f-bdfa-4b1c-b08e-c77d42539651)
+
+13) Ensuite confirmez la connexion
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/a08e6b18-3b7c-4e1c-bee3-d47c809a0891)
+
+14) Tapez ensuite votre mot de passe administrateur
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/dd31caeb-623d-4c80-840e-2700264c38cd)
+
+15) Confirmez de nouveau la connexion
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/bae179c4-dc68-4e9c-96bc-a12276791a87)
+
+16) Et vous voici connecté au serveur
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/59c8fc8c-6bad-4e53-922b-64a206c86b38)
+
+17) En répétant les mêmes étapes à partir du point 10 pour se connecter au client en utilisant les informations de connexion du client et vous serez connecté au client
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/9a65c52c-3473-43a0-a4fd-c0967e0f3fde)
+
 </details>
 
 ### 4. Scripting
