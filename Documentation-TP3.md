@@ -576,6 +576,11 @@ Voici notre troisième script également consultable sur notre repository:
 Nous lançons le script de la même façon que les 2 premiers.
 </details>
 
+<details>
+<summary>4.4 Sur base d’un CSV créé par nos soins  et dont la structure est documentée, nous avons modifié automatiquement des informations sur des comptes utilisateur..</summary>
+
+</details>
+
 ### 5. Automatisation
 
 <details>
