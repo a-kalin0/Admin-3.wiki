@@ -2,7 +2,7 @@
 
 Date : 27 Novembre 2023.
 
-Vous trouverez le contenu du TP4 d'admin en cliquant sur ce [lien]().
+Vous trouverez le contenu du TP4 d'admin en cliquant sur ce [lien](https://moodle.ephec.be/course/view.php?id=15554).
 
 # Introduction
 
