@@ -535,6 +535,9 @@ Ce n'est pas necessaire dans notre cas.
 
 ### 4. Scripting
 Afin de faciliter les opérations de gestion des utilisateurs liées à l’Active Directory, nous avons créé et mis en œuvre des scripts permettant d’automatiser une série de tâches d’administration système.
+REMARQUE : les scripts visibles dans les captures d'écran ci-dessous ne sont pas les scripts définitif. 
+Si vous souhaitez les consultez, veuillez vous référer au scripts posté dans l'onglet _code_ de notre github présent via [ce lien](https://github.com/a-kalin0/Admin-3).
+
 Les opérations à automatiser sont les suivantes :
 
 <details>
