@@ -580,7 +580,10 @@ Nous lançons le script de la même façon que les 2 premiers.
 </details>
 
 <details>
-<summary>4.4 Sur base d’un CSV créé par nos soins  et dont la structure est documentée, nous avons modifié automatiquement des informations sur des comptes utilisateur..</summary>
+<summary>4.4 Sur base d’un CSV créé par nos soins  et dont la structure est documentée, nous avons modifié automatiquement des informations sur des comptes utilisateur.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/a1d4abb8-9106-4aaf-bb55-d4006024144d)
+
 
 </details>
 
