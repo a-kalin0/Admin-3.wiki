@@ -326,33 +326,41 @@ Mettez ensuite votre mot de passe du serveur.
 
 ### 3. Gestion de domaine
 
-<details>
-<summary>
 3.1 A l’aide des GPO, mettez en place une stratégie unifiée pour les paramètres NTP.
-</summary>
 
-1) Tappez "gpmc.msc" dans la barre de recherche du serveur et clquez sur  le document Bash "gpmc.msc"
+<details>
+<summary>3.1.1 Tappez "gpmc.msc" dans la barre de recherche du serveur et clquez sur  le document Bash "gpmc.msc"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/6a791a27-bb52-4816-9180-018ca4f72b9b)
 
-2) Déroulez le menu Forest : 3TL2-7.lab, déroulez le sous-menu Domain, puis déroulez 3TL2-7.lab
+</details>
+<details>
+<summary>3.1.2 Déroulez le menu "Forest : 3TL2-7.lab", déroulez le sous-menu "Domain", puis déroulez "3TL2-7.lab"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2b9b9bf0-971c-43e2-b965-062a94fa92fa)
 
-3) Faites un clic droit sur les OU que vous avez créé précédemment.
+</details>
+<details>
+<summary>3.1.3 Faites un clic droit sur les OU que vous avez créé précédemment.</summary>
 Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Link it there
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a88624ed-2ab3-42ce-9c5a-2df1abd52b43)
 
-4) Nommez le GPO que vous êtes en train de créer
+</details>
+<details>
+<summary>3.1.4 Nommez le GPO que vous êtes en train de créer</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/93c83366-0e60-44c8-ac1c-3d62a11ab012)
 
-5) Elle apparait ensuite dans la liste de GPO
+</details>
+<details>
+<summary>3.1.5 Elle apparait ensuite dans la liste de GPO</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/315406ad-a83b-44ff-9855-5eb949e4df5b)
 
-6) Ensuite cliquez successivement sur Computer Configuration--> Polities --> Administrative Templates -->System--> sclller vers le bas jusque Windows Time Services --> Time Providers --> Configure Windows NTP Client
+</details>
+<details>
+<summary>3.1.6 Ensuite cliquez successivement sur Computer Configuration--> Polities --> Administrative Templates -->System--> sclller vers le bas jusque Windows Time Services --> Time Providers --> Configure Windows NTP Client</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/78425bec-fc4d-457c-b00d-f4a7775146b5)
 
@@ -368,27 +376,29 @@ Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Li
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/a071ad92-19cc-4601-8637-6bb0bd712633)
 
-7) Cochez l'option enabled afin d'activer le client NTP et laissez les valeurs par défaut et appyez sur Apply puis OK
+</details>
+<details>
+<summary>3.1.7 Cochez l'option "enabled" afin d'activer le client NTP et laissez les valeurs par défaut et appyez sur "Apply" puis "OK"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3ce99a98-4e08-4284-a7c9-2a788e488029)
 
-8) Pour les OU ordinateurs et utilisateurs, vous pouvez les liez au GPO nouvellement créé (dans notre cas, GPO groupes) en faisant un clic droit sur chaque OU et en cliquant sur Link an Existing GPO
+</details>
+<details>
+<summary>3.1.8 Pour les OU ordinateurs et utilisateurs, vous pouvez les liez au GPO nouvellement créé (dans notre cas, GPO groupes) en faisant un clic droit sur chaque OU et en cliquant sur "Link an Existing GPO"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/f556ec05-c177-457d-b0ea-0c08a4d6838a)
 
-9) Cliquez ensuite la GPO créé (GPO groupes)
+</details>
+<details>
+<summary>3.1.9 Cliquez ensuite sur la GPO créé (GPO groupes)</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/1bb99e62-5163-4275-98cd-daf3baec8180)
 
-
 </details>
-
 <details>
-<summary>
 3.2 On va maintenant mettre en place une stratégie unifiée pour la politique de complexité de mots de passe.
-</summary>
 
-1) Recliquez sur Edit sur la GPO groupe d'une des OU. La modification sera faites également sur les autres GPO liés.
+<summary>3.2.1 Recliquez sur Edit sur la GPO groupe d'une des OU. La modification sera faites également sur les autres GPO liés.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/338c00cf-e680-4fc3-be6e-f5e0cf9563a9)
 
@@ -396,6 +406,7 @@ Tout d'abord, cliquez sur l'OU "groupes" --> Create a GPO in this domain, and Li
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/242c18c0-a730-43c4-b609-6a058997abec)
 
+</details>
 2) Cette fois, cliquez sur Windows setting
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7f7f3173-4841-4a04-a36c-f73d54c7c83e)
