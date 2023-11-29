@@ -507,13 +507,13 @@ Ici, nous constatons que les 2 machines ne sont pas synchronisées
 
 </details>
 <details>
-<summary>6) Nous pouvons paramétrer plus d'utiliseurs autorisés à se connecter si nous le souhaitons en cliquant sur "User Account - Select user can remotely access this PC".Ce n'est pas necessaire dans notre cas.</summary>
+<summary>3.3.6 Nous pouvons paramétrer plus d'utiliseurs autorisés à se connecter si nous le souhaitons en cliquant sur "User Account - Select user can remotely access this PC".Ce n'est pas necessaire dans notre cas.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/cbfa9436-d3c3-4282-bc37-d4282a4ccd39)
 
 </details>
 <details>
-<summary>7) Afin de configurer les paramètres de groupes locaux, allez dans la barre de recherche et tapez "gpedit.msc"</summary>
+<summary>3.3.7 Afin de configurer les paramètres de groupes locaux, allez dans la barre de recherche et tapez "gpedit.msc"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e648fb6d-5146-4de3-9f08-8189215ed554)
 
