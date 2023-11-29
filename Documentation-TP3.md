@@ -473,43 +473,53 @@ Ici, nous constatons que les 2 machines ne sont pas synchronisées
 
 </details>
 
-<details>
-<summary>
 3.3 Nous allons maintenant configurer le Domain Controller et le poste client qfin qu'ils soient joignables en RDP depuis le poste utilisateur personnel à travers le VPN.
-</summary>
-
-1) Allez dans les paramètres de l'ordinateur dans menu Windows --> settings
+<details>
+<summary>3.3.1 Allez dans les paramètres de l'ordinateur dans menu Windows --> settings</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/aa4f4572-d3c3-4a92-b3fb-c5d9b4523fe9)
 
-2) Allez dans system
+</details>
+<details>
+<summary>3.3.2 Allez dans system</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/ff87e55e-f30a-4acb-b7b7-52d22bd46c45)
 
-3) Descendez ensuite dans le menu de gauche jusqu'à Remote Deskop et cliquez dessus
+</details>
+<details>
+<summary>3.3.3 Descendez ensuite dans le menu de gauche jusqu'à Remote Deskop et cliquez dessus
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/0acf6e24-4ce0-4739-b5ea-9ddd4a80d329)
 
-4) Mettez le sur ON et confirmez le choix dans le pop up
+</details>
+<details>
+<summary>3.3.4 Mettez le sur ON et confirmez le choix dans le pop up</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/dda4e7d1-d0a7-4f87-9deb-f233ba28e985)
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2cb168e7-1fe5-4bb4-8aef-6fe1636fd1bc)
 
-5) Vous voyez dans les paramètres que le remote Deskop est maintenant activé sur le serveur.
+</details>
+<details>
+<summary>3.3.5 Vous voyez dans les paramètres que le remote Deskop est maintenant activé sur le serveur.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/4682df4f-de4c-4599-9d68-d72e85ade6c3)
 
-6) Nous pouvons paramétrez plus d'utiliseurs autorisés à se connecté si nous le souhaitons en cliquant sur User Account - Select user can remotely access this PC
-Ce n'est pas necessaire dans notre cas.
+</details>
+<details>
+<summary>6) Nous pouvons paramétrez plus d'utiliseurs autorisés à se connecter si nous le souhaitons en cliquant sur "User Account - Select user can remotely access this PC".Ce n'est pas necessaire dans notre cas.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/cbfa9436-d3c3-4282-bc37-d4282a4ccd39)
 
-7) Afin de configurer les paramètres de groupes locaux, allez dans la barre de recherche et tapez gpedit.msc
+</details>
+<details>
+<summary>7) Afin de configurer les paramètres de groupes locaux, allez dans la barre de recherche et tapez "gpedit.msc"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/e648fb6d-5146-4de3-9f08-8189215ed554)
 
-8) Allez dans computer Configuration --> Administrative Template--> Windows component (seconde capture écran) --> Remote Desktop Services -->Remote Destop Session Host --> Connections --> Allow users to connect remotely by using Remote Desktop Services
+</details>
+<details>
+<summary>3.3.8 Allez dans "computer Configuration" --> "Administrative Template"--> "Windows component" (seconde capture écran) --> "Remote Desktop Services" -->"Remote Destop Session Host" --> "Connections" --> "Allow users to connect remotely by using Remote Desktop Services"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/2826f87a-7cd0-44c9-b359-d4a14baaf149)
 
@@ -523,39 +533,57 @@ Ce n'est pas necessaire dans notre cas.
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/fee86bfb-a1e5-43b0-b102-109ebebce438)
 
-9) Activez le paramètre en cochant enable puis sur Apply
+</details>
+<details>
+<summary>3.3.9 Activez le paramètre en cochant "enable" puis sur "Apply"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/3cf75047-1625-4b40-a4e8-e77aed9496e0)
 
-10) Sur votre pc personnel tapez "remote desktop" et cliquez sur "Connexion Bureau A distance"
+</details>
+<details>
+<summary>3.3.10 Sur votre pc personnel tapez "remote desktop" et cliquez sur "Connexion Bureau A distance"</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/cfaa8c40-4101-43c8-800c-f80e04090569)
 
-11) Sur ce menu, tapez l'adresse assigné au serveur windows
+</details>
+<details>
+<summary>11) Sur ce menu, tapez l'adresse assigné au serveur windows</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/b3696258-c4a3-45bb-a1b8-8db0b3c6c2d2)
 
-12) Ensuite dans "nom d'utilisateur", tapez votre nom de session d'administrateur et connectez-vous
+</details>
+<details>
+<summary>3.3.12 Ensuite dans "nom d'utilisateur", tapez votre nom de session d'administrateur et connectez-vous</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/28f63f6f-bdfa-4b1c-b08e-c77d42539651)
 
-13) Ensuite confirmez la connexion
+</details>
+<details>
+<summary>3.3.13 Ensuite confirmez la connexion</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/a08e6b18-3b7c-4e1c-bee3-d47c809a0891)
 
-14) Tapez ensuite votre mot de passe administrateur
+</details>
+<details>
+<summary>3.3.14 Tapez ensuite votre mot de passe administrateur</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/dd31caeb-623d-4c80-840e-2700264c38cd)
 
-15) Confirmez de nouveau la connexion
+</details>
+<details>
+<summary>3.3.15 Confirmez de nouveau la connexion</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/bae179c4-dc68-4e9c-96bc-a12276791a87)
 
-16) Et vous voici connecté au serveur
+</details>
+<details>
+<summary>3.3.16 Et vous voici connecté au serveur</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/59c8fc8c-6bad-4e53-922b-64a206c86b38)
 
-17) En répétant les mêmes étapes à partir du point 10 pour se connecter au client en utilisant les informations de connexion du client et vous serez connecté au client
+</details>
+<details>
+<summary>3.3.17 En répétant les mêmes étapes à partir du point 10 pour se connecter au client en utilisant les informations de connexion du client et vous serez connecté au client<summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/9a65c52c-3473-43a0-a4fd-c0967e0f3fde)
 
