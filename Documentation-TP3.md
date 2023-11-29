@@ -444,7 +444,7 @@ Pour notre part, nous avons choisis d'appliquer les  paramètres suivants:
 
 </details>
 <details>
-<summary>b) Ensuite, nous avons modifier les exigences de complexité du mot de passe ("Password must meet complexity requirements")<summary>
+<summary>b) Ensuite, nous avons modifier les exigences de complexité du mot de passe ("Password must meet complexity requirements")</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/36ef22a5-7250-4714-8e8e-b4353663bb44)
 
