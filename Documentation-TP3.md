@@ -436,21 +436,22 @@ Pour notre part, nous avons choisis d'appliquer les  paramètres suivants:
 
  - La taille minimum du mot de passe
 <details>
-<summary>a)Cliquez sur "Minimum password length"--> cochez "Define this polity settings" --> ensuite choisissez le nombre de caractère souhaités</summary>
+<summary>Cliquez sur "Minimum password length"--> cochez "Define this polity settings" --> ensuite choisissez le nombre de caractère souhaités</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/68ffa1cd-4115-4000-8c15-bb3600391609)
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/35adaa52-87db-46d5-a11d-3f25ec4b2669)
 
 </details>
+- Les exigences de complexité du mot de passe 
 <details>
-<summary>b) Ensuite, nous avons modifier les exigences de complexité du mot de passe ("Password must meet complexity requirements")</summary>
+<summary>  Cliquez sur "Password must meet complexity requirements" </summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/36ef22a5-7250-4714-8e8e-b4353663bb44)
 
 </details>
 <details>
-<summary>c) Cliquez également sur Define this polity settings, cochez "enable",vous applliquerez alors les règles prédéfinis dans le sous-menu explain. Ensuite, appuyez sur Apply --> OK</summary>
+<summary> Cliquez également sur Define this polity settings, cochez "enable",vous applliquerez alors les règles prédéfinis dans le sous-menu explain. Ensuite, appuyez sur Apply --> OK</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/7b33fed0-88e4-4aaa-b28b-ad2040d743ce)
 
@@ -458,14 +459,14 @@ Pour notre part, nous avons choisis d'appliquer les  paramètres suivants:
 
 </details>
 <details>
-<summary>d)Passez ensuite sur le client et allez dans la console (tapper "CMD" dans la barre de recherche)</summary>
+<summary>Passez ensuite sur le client et allez dans la console (tapper "CMD" dans la barre de recherche)</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/c04fa817-7b0f-4239-ab50-abcd038742aa)
 
 </details>
 <details>
-<summary>e)Tapez la commande suivante afin de vérifier que les GPO aient bien été appliqués:</summary>
-w32tm /query /status
+<summary>Tapez la commande suivante afin de vérifier que les GPO aient bien été appliqués:</summary>
+"w32tm /query /status"
 Ici, nous constatons que les 2 machines ne sont pas synchronisées
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/32a0655a-d5d8-4535-a06d-317936b5bf70)
