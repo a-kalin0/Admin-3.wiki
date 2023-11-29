@@ -583,7 +583,7 @@ Ici, nous constatons que les 2 machines ne sont pas synchronisées
 
 </details>
 <details>
-<summary>3.3.17 En répétant les mêmes étapes à partir du point 10 pour se connecter au client en utilisant les informations de connexion du client et vous serez connecté au client.<summary>
+<summary>3.3.17 En répétant les mêmes étapes à partir du point 10 pour se connecter au client en utilisant les informations de connexion du client et vous serez connecté au client.</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/9a65c52c-3473-43a0-a4fd-c0967e0f3fde)
 
