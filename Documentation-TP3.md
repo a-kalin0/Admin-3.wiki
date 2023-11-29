@@ -547,7 +547,7 @@ Ici, nous constatons que les 2 machines ne sont pas synchronisées
 
 </details>
 <details>
-<summary>11) Sur ce menu, tapez l'adresse assigné au serveur windows</summary>
+<summary>3.3.11 Sur ce menu, tapez l'adresse assigné au serveur windows</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/b3696258-c4a3-45bb-a1b8-8db0b3c6c2d2)
 
