@@ -23,7 +23,16 @@ Dans un premier temps, vous aurez besoin de permettre à un utilisateur n’ayan
 2.1 Créez un groupe de sécurité nommé ‘HR’ et mettez y au moins un utilisateur.
 
 <details>
-<summary>2.1.1 Blabla</summary>
+<summary>2.1.1 Allez dans dans "active directory User and computer" -->dans le dossier groupe--> New --> Group</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/aae65701-744a-48a5-bff1-131e1dd56ea2)
+
+</details>
+
+<details>
+<summary>2.1.2 Nommez le groupe "HR" et laissez les paramètres par défaut comme on nous demande de créer un groupe de sécurité et que cette option est déjà cochée.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/92320485/c93c2d48-ea6b-49a9-926e-29adf13e59f2)
 
 </details>
 
