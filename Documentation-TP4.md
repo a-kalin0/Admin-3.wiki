@@ -20,31 +20,31 @@ Pour ce laboratoire, assurez-vous d’avoir un serveur Windows configuré comme 
 
 Dans un premier temps, vous aurez besoin de permettre à un utilisateur n’ayant pas accès à votre Active Directory de transmettre des informations à celui-ci. A cet effet.
 
-• Créez un groupe de sécurité nommé ‘HR’ et mettez y au moins un utilisateur.
+2.1 Créez un groupe de sécurité nommé ‘HR’ et mettez y au moins un utilisateur.
 
 <details>
-<summary>2.1 Blabla</summary>
+<summary>2.1.1 Blabla</summary>
 
 </details>
 
-• Configurez votre Active Directory pour avoir un dossier partagé dont tout utilisateur du groupe HR peut modifier le contenu.
+2.2 Configurez votre Active Directory pour avoir un dossier partagé dont tout utilisateur du groupe HR peut modifier le contenu.
 
 <details>
-<summary>2.x Blabla</summary>
+<summary>2.2.1 Blabla</summary>
 
 </details>
 
-• Placez deux fichiers dans ce dossier : creation.csv et suppression.csv
+2.3 Placez deux fichiers dans ce dossier : creation.csv et suppression.csv
 
 <details>
-<summary>2.x Blabla</summary>
+<summary>2.3.1 Blabla</summary>
 
 </details>
 
-• Créez une GPO qui crée automatiquement un disque réseau U: associé à ce dossier partagé, pour tout les utilisateurs du domaine étant membre du groupe ‘HR’.
+2.4 Créez une GPO qui crée automatiquement un disque réseau U: associé à ce dossier partagé, pour tout les utilisateurs du domaine étant membre du groupe ‘HR’.
 
 <details>
-<summary>2.x Blabla</summary>
+<summary>2.4.1 Blabla</summary>
 
 </details>
 
@@ -52,24 +52,31 @@ Dans un premier temps, vous aurez besoin de permettre à un utilisateur n’ayan
 
 Maintenant que les membres de l’équipe HR sont capables d’accéder aux fichiers creation.csv et suppression.csv et d’en modifier le contenu, il va être nécessaire d’utiliser ces fichier pour créer/supprimer automatiquement les utilisateurs associés.
 
-• Validez que vos script fonctionnent avec leur fichier csv associés.
+3.1 Validez que vos script fonctionnent avec leur fichier csv associés.
 
 <details>
-<summary>3.x Blabla</summary>
+<summary>3.1.1 Blabla</summary>
 
 </details>
 
-• Paramétrez votre Active Directory pour lancer les script de création et de suppression d’utilisateurs automatiquement toutes les heures sur base du contenu des fichiers présents dans le dossier partagé.
+3.2 Paramétrez votre Active Directory pour lancer les script de création et de suppression d’utilisateurs automatiquement toutes les heures sur base du contenu des fichiers présents dans le dossier partagé.
 
 <details>
-<summary>3.x Blabla</summary>
+<summary>3.2.1 Blabla</summary>
 
 </details>
 
 ### 4. Aller plus loin
 
-- Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’. Quelle est la différence entre ces trois niveaux de privilèges?
+4.1  Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’. Quelle est la différence entre ces trois niveaux de privilèges?
 
-- Il est possible de paramétrer le partage de fichiers au travers de l’explorateur de fichier Windows ou du gestionnaire de serveur. Quel est la différence entre ces deux méthodes? 
+* Lecture seule : Permet à l'utilisateur de visualiser les fichiers et dossiers mais pas de les modifier.
+* Lecture et écriture : Donne l'autorisation de visualiser et de modifier les fichiers et dossiers.
+* Full access : Donne tous les droits, y compris la modification des permissions et la suppression des fichiers.
+
+4.2  Il est possible de paramétrer le partage de fichiers au travers de l’explorateur de fichier Windows ou du gestionnaire de serveur. Quel est la différence entre ces deux méthodes? 
+
+* Via l'explorateur de fichiers Windows : C'est une méthode simple et rapide pour partager des fichiers, adaptée pour les utilisateurs moins expérimentés.
+* Via le gestionnaire de serveur : Offre plus d'options et de contrôle, idéal pour des environnements de serveur où une gestion fine des accès et des permissions est nécessaire.
 
 ## Sources
