@@ -40,4 +40,3 @@
    - [4. Aller plus loin](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP4#prérequis)
    - [5. Bibliographie](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP4#prérequis)
 - [TP5](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5)
-- [TP6](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP6)
