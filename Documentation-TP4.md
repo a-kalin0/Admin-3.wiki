@@ -22,11 +22,31 @@ Dans un premier temps, vous aurez besoin de permettre à un utilisateur n’ayan
 
 • Créez un groupe de sécurité nommé ‘HR’ et mettez y au moins un utilisateur.
 
+<details>
+<summary>2.1 Blabla</summary>
+
+</details>
+
 • Configurez votre Active Directory pour avoir un dossier partagé dont tout utilisateur du groupe HR peut modifier le contenu.
+
+<details>
+<summary>2.x Blabla</summary>
+
+</details>
 
 • Placez deux fichiers dans ce dossier : creation.csv et suppression.csv
 
+<details>
+<summary>2.x Blabla</summary>
+
+</details>
+
 • Créez une GPO qui crée automatiquement un disque réseau U: associé à ce dossier partagé, pour tout les utilisateurs du domaine étant membre du groupe ‘HR’.
+
+<details>
+<summary>2.x Blabla</summary>
+
+</details>
 
 ### 3. Exécution automatique du script
 
@@ -34,7 +54,17 @@ Maintenant que les membres de l’équipe HR sont capables d’accéder aux fich
 
 • Validez que vos script fonctionnent avec leur fichier csv associés.
 
+<details>
+<summary>3.x Blabla</summary>
+
+</details>
+
 • Paramétrez votre Active Directory pour lancer les script de création et de suppression d’utilisateurs automatiquement toutes les heures sur base du contenu des fichiers présents dans le dossier partagé.
+
+<details>
+<summary>3.x Blabla</summary>
+
+</details>
 
 ### 4. Aller plus loin
 
