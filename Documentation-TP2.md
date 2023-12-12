@@ -463,6 +463,7 @@ Pour le champs Prefered server DNS, donnez la passerelle par défaut comme c'est
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/6cdd3f78-14bf-49ed-881c-9b348035340c)
+</details>
 
 <details>
 <summary>
