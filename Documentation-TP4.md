@@ -270,3 +270,7 @@ Maintenant que les membres de l’équipe HR sont capables d’accéder aux fich
 * Via le gestionnaire de serveur : Offre plus d'options et de contrôle, idéal pour des environnements de serveur où une gestion fine des accès et des permissions est nécessaire.
 
 ## Sources
+
+* [How to share folders based on Group Permissions - Active Directory (AD) | Windows Server 2022 / 2019](https://www.youtube.com/watch?v=_DwzlJS6XYA&ab_channel=NetITGeeks)
+
+* [How to network Drive mapping automatically create on active directory users in OU method](https://www.youtube.com/watch?v=N0BIqICzUZo&ab_channel=Selvasolutions)
