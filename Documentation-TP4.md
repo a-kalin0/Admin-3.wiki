@@ -101,7 +101,7 @@ Le message suivant s'affichera si tout s'est bien déroulé
 
 2.3 Placez deux fichiers dans ce dossier : creation.csv et suppression.csv
 
-Ces fichiers ont déjà été crée normalement lors du labo 3 dans le point (Scripting)[https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#4-scripting]
+* Ces fichiers ont déjà été crée normalement lors du labo 3 dans le point [Scripting](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#4-scripting)
 
 2.4 Créez une GPO qui crée automatiquement un disque réseau U: associé à ce dossier partagé, pour tout les utilisateurs du domaine étant membre du groupe ‘HR’.
 
@@ -254,7 +254,7 @@ Maintenant que les membres de l’équipe HR sont capables d’accéder aux fich
 
 3.2 Paramétrez votre Active Directory pour lancer les script de création et de suppression d’utilisateurs automatiquement toutes les heures sur base du contenu des fichiers présents dans le dossier partagé.
 
-Cette étape a normalement déjà été faite si vous avez fait le labo 3 dans le point (Automatisation)[https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#5-automatisation]
+* Cette étape a normalement déjà été faite si vous avez fait le labo 3 dans le point [Automatisation](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP3#5-automatisation)
 
 ### 4. Aller plus loin
 
