@@ -14,6 +14,7 @@ Vous trouverez quelques informations qui pourront vous être utiles dans le cadr
 
 ## Configuration du deuxième hôte
 Dans Proxmox, vous devriez trouver un deuxième hote esx. Celui-ci aura l’identifiant 4[GG]2 où GG est votre numéro de groupe. Par exemple si vous êtes le groupe 21 votre esx sera l’esx 4212.
+
 Configurez cet ESX :
 
 ### 1. Au travers de la console proxmox
