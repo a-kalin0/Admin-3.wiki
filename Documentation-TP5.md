@@ -151,21 +151,15 @@ Vous arriverez sur la page suivante
 </details>
 
 <details>
-<summary>2.10.1 Activez l’authentification CHAP</summary>
+<summary>2.10.1 Activez l’authentification CHAP et liez le VMKernel attaché au port group SAN</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/26cd7804-b87a-4590-b332-66698e8c9b6c)
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/b2ad9f17-9444-40dc-be9e-9b27218777dc)
 </details>
 
 <details>
-<summary>2.10.2 Liez le VMKernel attaché au port group SAN</summary>
+<summary>2.10.2 Introduisez l’IP ad-hoc dan le champ ‘dynamic discovery’</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/76730d82-cde9-4001-9ea4-b73fc64a2cf9)
-</details>
-
-<details>
-<summary>2.10.3 Introduisez l’IP ad-hoc dan le champ ‘dynamic discovery’</summary>
-
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/52e11dcd-5387-459d-8ea6-8a939cd1cc70)
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/4d705d1c-e65f-4d42-8035-3518a937f9c9)
 </details>
 
 
