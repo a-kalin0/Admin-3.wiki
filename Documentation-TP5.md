@@ -146,30 +146,28 @@ Vous arriverez sur la page suivante
 <details>
 <summary>2.10 Créez un adaptateur de stockage iSCSI, pour ce faire cliquer sur iSCSI logiciel</summary>
 
-</details>
-
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/a957ee43-36a3-422c-ac07-30c302c34e33)
+
+</details>
 
 <details>
 <summary>2.10.1 Activez l’authentification CHAP</summary>
 
-</details>
-
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/26cd7804-b87a-4590-b332-66698e8c9b6c)
+</details>
 
 <details>
 <summary>2.10.2 Liez le VMKernel attaché au port group SAN</summary>
 
-</details>
-
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/76730d82-cde9-4001-9ea4-b73fc64a2cf9)
+</details>
 
 <details>
 <summary>2.10.3 Introduisez l’IP ad-hoc dan le champ ‘dynamic discovery’</summary>
 
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/52e11dcd-5387-459d-8ea6-8a939cd1cc70)
 </details>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/52e11dcd-5387-459d-8ea6-8a939cd1cc70)
 
 ### 3. Connectez vous sur la console vCenter1 avec vos identifiants labo
 
