@@ -165,6 +165,18 @@ Vous arriverez sur la page suivante
 
 ### 3. Connectez vous sur la console vCenter1 avec vos identifiants labo
 
+<details>
+<summary>3.1 Pour vous connectez au vCenter1, déconnectez vous et créez une entrée dans votre host file pour l'URL vcenter.ephec-ti.labo vers 172.31.91.100</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/815ed540-24a3-4049-b094-2da63774e098)
+</details>
+
+<details>
+<summary>3.2 Au moyen d'un navigateur web rendez-vous sur https://vcenter.ephec-ti.labo/, connectez vous avec vos identifiant labo (les mêmes que ceux utilisés pour vous connecter au Proxmox)</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7ec96ac9-41df-44dd-90f1-dfbec0454563)
+</details>
+
 ### 4. Créez un cluster dans le Datacenter ‘Labo’ et ajoutez-y vos ESX
 
 ### 5. Activez le vMotion sur le vmKernel ‘Management Network’
