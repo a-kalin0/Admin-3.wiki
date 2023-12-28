@@ -181,6 +181,12 @@ Vous arriverez sur la page suivante
 
 ### 5. Activez le vMotion sur le vmKernel ‘Management Network’
 
+<details>
+<summary>5.1 Dans les 2VM, allez dans mise en réseau --> NIC VMkernel--> clique droit sur le groupe de port Managment network. Cliquez sur modifier les paramètres et activez le vMotion en cochant la case vMotion dans la section services</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/114412816/028e41db-f395-4851-a8c6-5f06760ac6c0)
+</details>
+
 ### 6. Validez que vous pouvez migrer vos VM d’un hôte à l’autre
 
 # Sources
