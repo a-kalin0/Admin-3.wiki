@@ -171,8 +171,9 @@ Vous arriverez sur la page suivante
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/815ed540-24a3-4049-b094-2da63774e098)
 </details>
 
+Au moyen d'un navigateur web rendez-vous sur le [Vcenter](https://vcenter.ephec-ti.labo/) 
 <details>
-<summary>3.2 Au moyen d'un navigateur web rendez-vous sur https://vcenter.ephec-ti.labo/ et connectez vous avec vos identifiant labo (les mêmes que ceux utilisés pour vous connecter au Proxmox)</summary>
+<summary>3.2 ...et connectez vous avec vos identifiant labo (les mêmes que ceux utilisés pour vous connecter au Proxmox)</summary>
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114412816/7ec96ac9-41df-44dd-90f1-dfbec0454563)
 </details>
