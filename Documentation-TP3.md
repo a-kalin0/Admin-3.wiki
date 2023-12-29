@@ -21,8 +21,9 @@ Pour ce faire, suivez les étapes suivantes:
 <details>
 <summary>1.1 Allez sur le serveur dans le _server manager_ --> DHCP --> dhcp manager</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/71372332/90d30751-acf8-48c6-bde8-535281123a1f)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/c4a29948-932d-4ea6-a2ca-4e1f39cc9932)
 
+Ensuite faite un clique droit et cliquez sur _new scope_
 </details>
 
 <details>
