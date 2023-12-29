@@ -23,11 +23,11 @@ Pour ce faire, suivez les étapes suivantes:
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/c4a29948-932d-4ea6-a2ca-4e1f39cc9932)
 
-Ensuite faite un clique droit et cliquez sur _new scope_
 </details>
 
 <details>
 <summary>1.2 Double-cliquez sur ipv4 ds le menu de gauche</summary>
+Ensuite faite un clique droit et cliquez sur _new scope_
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/6f4a8bd0-d1ab-4781-a250-0aedc7a7666c)
 
