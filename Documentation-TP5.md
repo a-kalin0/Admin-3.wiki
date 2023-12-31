@@ -182,6 +182,62 @@ Au moyen d'un navigateur web rendez-vous sur le [Vcenter](https://vcenter.ephec-
 </details>
 
 ### 4. Créez un cluster dans le Datacenter ‘Labo’ et ajoutez-y vos ESX
+<details>
+<summary> 4.1 Allez le menu "Centres de données" </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/a5049bd9-56d8-4e4b-81b3-c9bac13e3286)
+
+</details>
+
+<details>
+<summary>4.2 Clisuez sur le datacenter "Labo"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7acf617f-7065-4def-ac44-8a188720887b)
+
+</details>
+
+<details>
+<summary>4.3 Cliquez sur le bouton "ACTION" --> "Nouveau cluster"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/651cbd0a-fe54-4e6b-a9e7-84314b252178)
+
+</details>
+
+<details>
+<summary>4.4 Donnez un nom à votre cluster et activez les options si vous le jugez nécessaires </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/402c6f34-83bd-44d2-a401-2da05e9ca891)
+
+</details>
+
+<details>
+<summary>4.5 Valider la configuration du cluster </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/02d09da2-6a03-4ee2-aa97-d590a9c13a24)
+
+</details>
+
+<details>
+<summary>4.6 faites un click droit dans le menu de gauche sur votre cluster que vous venez de créer et cliquez sur "ajouter des hotes"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/9fe883ca-539c-40a6-b51c-91f5bc2ddb3c)
+
+</details>
+
+<details>
+<summary>4.7 "Cliquez sur "ajouter un hote" </summary>
+Indiquez-y l'adresse ip, le nom d'utilisateur et le mot de passe de vos 2VM dans la première fenêtre.
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/750b9158-580c-4987-b093-91c84c008f02)
+
+... et acceptez l'alerte de sécurité et cochez toutes les empreintes : 
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/88b8ceb8-f4a1-49a1-b319-bd6e1a7f575d)
+
+Cliquez sur "suivant" et puis sur "Terminer"
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/d56dbac6-2189-40d6-8329-50ddf41d3a6b)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/5fd73a42-5d94-49f8-862f-d713035b7ff8)
+
+</details>
 
 ### 5. Activez le vMotion sur le vmKernel ‘Management Network’
 
