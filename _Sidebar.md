@@ -27,7 +27,7 @@
    - [3. Exécution automatique du script](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP4#prérequis)
    - [4. Aller plus loin](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP4#prérequis)
 - [TP5](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5)
-   - [1. Configuration du deuxième hôte au travers la console proxmox](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5#1-au-travers-de-la-console-proxmox)
+   - [1. Configuration du deuxième hôte](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5#1-au-travers-de-la-console-proxmox)
    - [2. Connection au GUI de l'ESX](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5#2-connectez-vous-sur-le-gui-de-votre-esx-et-effectuez-les-configurations-suivantes)
    - [3. Connection au vCenter](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5#3-connectez-vous-sur-la-console-vcenter1-avec-vos-identifiants-labo)
    - [4. Création du cluster](https://github.com/a-kalin0/Admin-3/wiki/Documentation-TP5#3-connectez-vous-sur-la-console-vcenter1-avec-vos-identifiants-labo)
