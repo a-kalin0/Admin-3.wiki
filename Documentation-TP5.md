@@ -141,6 +141,7 @@ Vous arriverez sur la page suivante
 <details>
 <summary>2.9 Créez un VMKernel dans le port group SAN avec l’IP ad-hoc dans notre cas c'est le 10.0.2.121</summary>
 Allez dans _NIC VMkernel_ --> _ajouter un NIC VMkernel_
+
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/10f70f3b-8b54-4011-86c6-e32d6473c5bf)
 
 </details>
