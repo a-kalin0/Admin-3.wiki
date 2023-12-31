@@ -89,7 +89,8 @@ Vous arriverez sur la page suivante
 
 <details>
 <summary>2.2 Créez un vSwitch VMs ayant comme uplink vmnic3</summary>
-
+2.2.1 Pour cela, allez dans _Mise en réseau_ --> _commutateur virtuel_ --> _ajouter un commutateur virtuel standard_
+2.2.2 Mettez comme nom du switch _VMs_ et choissisez le vmnic3 
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/d91cf54a-dde4-4cfd-bd9e-dcc40923b4bf)
 
 </details>
