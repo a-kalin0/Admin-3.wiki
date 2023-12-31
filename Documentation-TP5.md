@@ -62,7 +62,7 @@ Cochez le 3ème choix pour ensuite mettre l'adresse ipv4 en statique
 <details>
 <summary>1.2 Changez le nom d’hôte de votre esx pour lui donner le nom de la VM (esxGG2 où GG est votre numéro de groupe), pour cela allez dans "Configure Management Network" -> "DNS Configuration"</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/92320485/6c546081-58cb-4ee4-a67e-a61175a83213)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/dcfacedc-d0eb-43d9-ba79-6a1f2dd75973)
 
 Changez le hostname et appuyez sur "Enter"
 
@@ -91,6 +91,7 @@ Vous arriverez sur la page suivante
 <summary>2.2 Créez un vSwitch VMs ayant comme uplink vmnic3</summary>
 2.2.1 Pour cela, allez dans _Mise en réseau_ --> _commutateur virtuel_ --> _ajouter un commutateur virtuel standard_
 2.2.2 Mettez comme nom du switch _VMs_ et choissisez le vmnic3 
+
 ![image](https://github.com/a-kalin0/Admin-3/assets/92320485/d91cf54a-dde4-4cfd-bd9e-dcc40923b4bf)
 
 </details>
