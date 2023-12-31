@@ -242,11 +242,31 @@ Cliquez sur "suivant" et puis sur "Terminer"
 ### 5. Activez le vMotion sur le vmKernel ‘Management Network’
 
 <details>
-<summary>5.1 Dans les 2VM, allez dans mise en réseau --> NIC VMkernel--> clique droit sur le groupe de port Managment network. Cliquez sur modifier les paramètres et activez le vMotion en cochant la case vMotion dans la section services</summary>
+<summary>5.1 Dans le menu de gauche, allez dans le cluster et cliquez sur une de vos 2 VM --> "Configurer" --> "adaptateur VMkernel"</summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/114412816/028e41db-f395-4851-a8c6-5f06760ac6c0)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/3e9d0b7f-08d9-4702-b512-50fd7ec313bd)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/d676a78d-a0b3-4a00-80db-7332f5e6f9ec)
+
+</details>
+<details>
+<summary>5.2 A coté du VMkernel "Management Network"(vmk0) --> cliquez sur les 3 petits points --> "modifier" </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7180359f-d06f-40df-99d6-4fbd4776e3ee)
+
 </details>
 
+<details>
+<summary>5.3 Cochez le service "vMotion" </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/76675cfe-1c67-44ee-aa6b-886830826fca)
+
+</details>
+<details>
+<summary>5.4 Faites de même pour la seconde VM </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/76675cfe-1c67-44ee-aa6b-886830826fca)
+
+</details>
 ### 6. Validez que vous pouvez migrer vos VM d’un hôte à l’autre
 
 # Sources
