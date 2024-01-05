@@ -298,9 +298,73 @@ Cliquez sur "suivant" et puis sur "Terminer"
 <details>
 <summary>5.4 Faites de même pour la seconde VM </summary>
 
-![image](https://github.com/a-kalin0/Admin-3/assets/71372332/76675cfe-1c67-44ee-aa6b-886830826fca)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/370d49fd-0ed6-45cf-84a8-ad1dcc3820e2)
 
 </details>
+<details>
+<summary>5.5 Retournez sur vos machine virtuelle  dans le menu de gauche et faites un click droit --> "Mode de Maintenance" --> "Quitter le mode maintenance" sinon, vous ne saurez pas migrez vos VM</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/02747097-da99-49e7-a69a-518ebda8da16)
+
+</details>
+<details>
+<summary>5.6 Vérifiez que le SSH est activé sur les 2 VM dans le Vcenter en faisant un click droit sur une VM dans le menu de gauche--> sous menu "Configurer"--> descendez jusqu'au sous-menu "Système"--> "Services" --> cochez le SSH si nécessaire --> "Démarrer" </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/e781a125-2b8e-4165-b0a5-661ad0fc6498)
+
+</details>
+<details>
+<summary> 5.7 Si l'affichage du SSH n'est pas correcte (SSH reste décoché, Allez dans l'interface ESXi pour vérifiez que le SSH est activé sur les 2 VM : dans le menu de gauche "Hôte"--> sous menu "Gérer" --> Onglet "Services" --> click droit sur "SSH" --> "Démarrer" </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/860e5f8c-38de-47a1-857d-69ada821a247)
+
+</details>
+
 ### 6. Validez que vous pouvez migrer vos VM d’un hôte à l’autre
+
+<details>
+<summary> 6.1 Cliquez sur une de vos VM de l'ESXi (le client Windows par exemple) dans le menu de gauche du vCenter --> "Migrer"</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/83009a40-d1fd-47d7-95ac-e80110f3c390)
+
+</details>
+<details>
+<summary> 6.2 Choisiissez la première possibilité comme vous voulez juste migrer vos VM sans migrer le stockage</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/8693783d-6b88-49cc-b368-57d96b62b864)
+
+</details>
+<details>
+<summary> 6.3 Dans la fenêtre suivantes, choisissez la VM de destination (la .121 dans notre cas) </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/17af0334-663d-46c0-825b-9b9e497fe564)
+
+</details>
+<details>
+<summary> 6.4 Dans la fenêtre suivantes, choisissez l'adaptateur réseaux qui est lié à la VM que l'on veut migrer (1seul choix possible normalement). </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/5c12318f-0309-47b2-9019-37620068c2c1)
+
+</details>
+<details>
+<summary> 6.5 Validez la migration dans la dernière fenêtre </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/341366af-eb1a-410f-8934-f26faa476822)
+
+</details>
+<details>
+<summary> 6.6 Vous pouvez bien voir que la migration a fonctionné dans l'interface ESXi des 2 VM (le Client Windows a bien été transféré de la .21 ou esx211(première image) à la .121 ou esx212(seconde image)) </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/40bc12c9-f2b8-4264-9810-e0b63c73befa)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/77942cee-dfac-420c-a2be-95793e53af68)
+
+</details>
+<details>
+<summary> 6.7 On peut également le constater dans le vCenter en allant sur notre cluster sur une de nos VM -->"VM". La VM "Client Windows" apparait bien</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7c7feeb9-7e5b-4e4b-bada-ff2c96bef10e)
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/267d6e09-e074-4e0e-a1d6-1b636ff9561f)
+
+</details>
 
 # Sources
