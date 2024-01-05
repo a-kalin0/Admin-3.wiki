@@ -238,7 +238,39 @@ Cliquez sur "suivant" et puis sur "Terminer"
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/5fd73a42-5d94-49f8-862f-d713035b7ff8)
 
 </details>
+<details>
+<summary>4.8. Dans la première VM (.21), revenez sur vos VM dans l'interface ESXi et allez dans dans "Mise en réseaux"--> "NIC VMkernel" et supprimer le vmk1 "vMotion".</summary>
 
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/88295c7e-208d-410d-8398-07a4bb30d239)
+ 
+</details>
+
+<details>
+<summary>4.9. Dans la nouvelle VM (.121), toujours dans le menu "Mise en réseau", allez dans "Groupe de ports" et pour tous les groupes de ports sauf poue celui nommé "VMs", modifier l'ID du VLAN pour le mettre à 0. </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/7d005323-c868-442c-93f3-c004e201eb12)
+
+</details>
+
+<details>
+<summary> 4.10. Dans la nouvelle VM (.121), toujours dans le menu "Mise en réseau", retournez dans "NIC VMkernel", modifiez l'adresse du VMkernel SAN pour lui attribuer la 10.0.2.21 </summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/d14d6c56-7047-4795-af42-bca23ab0030f)
+
+</details>
+
+<details>
+<summary> 4.11. Dans la nouvelle VM (.121), toujours dans le menu "Mise en réseau", allez dans "Commutateur Virtuel" et modifiez les paramètres du switch "VM" et déroulez l'onglet "Sécurité" et cochez "Accepter" pour les 3 paramètres.</summary>
+
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/6cfd1c1c-ddf6-4fa4-9d96-f7f242107535)
+
+</details>
+
+<details>
+<summary>4.12 Attendez quelques minutes et vérifiez bien dans le menu "Stockage" --> "Bande de donnée" que les 2 datastores sont visible ("ISO" et le "datastore1" dans notre cas). </summary>
+![image](https://github.com/a-kalin0/Admin-3/assets/71372332/2523aa3e-e6ab-4522-968c-468ee4f92dc0)
+</details>
+ 
 ### 5. Activez le vMotion sur le vmKernel ‘Management Network’
 
 <details>
