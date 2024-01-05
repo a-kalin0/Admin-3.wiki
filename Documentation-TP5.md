@@ -268,7 +268,9 @@ Cliquez sur "suivant" et puis sur "Terminer"
 
 <details>
 <summary>4.12 Attendez quelques minutes et vérifiez bien dans le menu "Stockage" --> "Bande de donnée" que les 2 datastores sont visible ("ISO" et le "datastore1" dans notre cas). </summary>
+
 ![image](https://github.com/a-kalin0/Admin-3/assets/71372332/2523aa3e-e6ab-4522-968c-468ee4f92dc0)
+
 </details>
  
 ### 5. Activez le vMotion sur le vmKernel ‘Management Network’
