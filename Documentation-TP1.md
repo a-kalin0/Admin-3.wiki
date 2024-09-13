@@ -14,7 +14,7 @@ Si vous suivez les différentes étapes, vous devriez être capable de vous en s
 
 <details>
 <summary>
-[1.1 Lancer VMWare et cliquer sur “create a new Virtual Machine”](https://github.com/a-kalin0/Admin-3/wiki)
+<a href="https://github.com/a-kalin0/Admin-3/wiki">1.1 Lancer VMWare et cliquer sur “create a new Virtual Machine”</a>
 </summary> 
 
 ![image](https://github.com/a-kalin0/Admin-3/assets/114411228/83686788-e8a0-4310-9a0f-0e46bc09f8bc)
